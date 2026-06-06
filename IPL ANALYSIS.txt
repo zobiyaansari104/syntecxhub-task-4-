@@ -1,0 +1,85 @@
+
+WEEK 4 - PROJECT 2: IPL / Sports Data Analysis
+Syntecxhub Data Science Internship
+
+
+DATASET OVERVIEW
+----------------
+  Seasons   : 2016 - 2023  (8 seasons)
+  Matches   : 456 total matches
+  Teams     : 8 franchises
+  Players   : 24 batters, 22 bowlers
+
+TEAM PERFORMANCE SUMMARY
+-------------------------
+  Most Successful Team  : Royal Challengers Bangalore (54.9% win rate)
+  Most Matches Won      : Royal Challengers Bangalore (67 wins)
+  Most Consistent Team  : Royal Challengers Bangalore (top win rate across 8 seasons)
+
+  Team Win Rates:
+                             played  wins  win_rate
+Royal Challengers Bangalore     122    67      54.9
+Mumbai Indians                   94    50      53.2
+Sunrisers Hyderabad             122    64      52.5
+Punjab Kings                    115    60      52.2
+Chennai Super Kings             127    61      48.0
+Kolkata Knight Riders           123    59      48.0
+Rajasthan Royals                109    50      45.9
+Delhi Capitals                  100    45      45.0
+
+TOP BATTING PERFORMERS
+----------------------
+  All-time Top Scorer   : Virat Kohli (5,464 runs)
+  Highest Batting Avg   : Virat Kohli (44.8)
+  Highest Strike Rate   : Andre Russell (SR: 180.7)
+  Most Sixes            : Virat Kohli (265 sixes)
+
+  Top 5 Run Scorers:
+         player                        team  total_runs  avg  strike_rate
+    Virat Kohli Royal Challengers Bangalore        5464 44.8        130.7
+   David Warner         Sunrisers Hyderabad        5384 44.1        141.6
+ AB de Villiers Royal Challengers Bangalore        4979 40.8        164.4
+       KL Rahul                Punjab Kings        4899 42.6        137.1
+Ruturaj Gaikwad         Chennai Super Kings        4781 37.6        131.7
+
+TOP BOWLING PERFORMERS
+----------------------
+  All-time Top Wicket Taker : Yuzvendra Chahal (927 wickets)
+  Best Economy Rate         : Rashid Khan (Econ: 6.25)
+
+  Top 5 Wicket Takers:
+            player                        team  total_wickets  economy  avg
+  Yuzvendra Chahal            Rajasthan Royals            927     7.26  6.2
+       Trent Boult            Rajasthan Royals            734     7.89  7.7
+     Harshal Patel Royal Challengers Bangalore            527     8.84  6.9
+       Rashid Khan         Sunrisers Hyderabad            449     6.25  5.7
+Varun Chakravarthy       Kolkata Knight Riders            442     6.94  6.5
+
+MATCH INSIGHTS
+--------------
+  Avg Score (Bat First) : 167.1 runs
+  Avg Score (Chasing)   : 162.3 runs
+  Teams prefer fielding  : 66.7% of toss winners choose to field
+
+KEY FINDINGS
+------------
+1. Royal Challengers Bangalore has the highest win rate (54.9%) across 2016-2023.
+2. Virat Kohli leads all-time runs with 5,464 across 8 seasons.
+3. Yuzvendra Chahal is the most feared bowler with 927 wickets.
+4. Teams winning the toss prefer fielding (~65% of decisions), showing
+   the advantage of chasing in T20 cricket.
+5. Average first innings score has increased each season — 
+   showing batters are dominating modern T20 cricket.
+6. Six-hitting has increased significantly from 2016 to 2023,
+   reflecting the aggressive batting evolution in IPL.
+
+CHARTS GENERATED
+----------------
+  01_team_win_rates.png          - Win % bar + season-wise stacked wins
+  02_top_scorers_strike_rates.png- Top 10 scorers + avg vs SR scatter
+  03_player_season_comparison.png- Season trends for top 5 batters
+  04_bowling_analysis.png        - Top wicket takers + economy scatter
+  05_season_dashboard.png        - Toss impact, POTM, boundaries, venues
+  06_player_deep_dive.png        - Kohli & Bumrah 4-panel career view
+  ipl_analysis_report.xlsx       - 5-sheet Excel report
+=================================================================

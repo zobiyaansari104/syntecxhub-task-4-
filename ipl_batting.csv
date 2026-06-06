@@ -1,0 +1,2737 @@
+match_id,season,team,player,runs,balls,strike_rate,fours,sixes,not_out
+1,2016,Chennai Super Kings,MS Dhoni,35,21,166.7,4,2,0
+1,2016,Chennai Super Kings,Faf du Plessis,61,54,113.0,4,3,1
+1,2016,Chennai Super Kings,Ruturaj Gaikwad,41,29,141.4,5,2,0
+1,2016,Rajasthan Royals,Jos Buttler,56,43,130.2,6,3,0
+1,2016,Rajasthan Royals,Sanju Samson,44,28,157.1,3,2,0
+1,2016,Rajasthan Royals,Shimron Hetmyer,0,1,0.0,0,0,0
+2,2016,Chennai Super Kings,MS Dhoni,40,28,142.9,5,2,0
+2,2016,Chennai Super Kings,Faf du Plessis,26,19,136.8,4,0,0
+2,2016,Chennai Super Kings,Ruturaj Gaikwad,14,11,127.3,0,1,0
+2,2016,Royal Challengers Bangalore,Virat Kohli,44,37,118.9,7,2,1
+2,2016,Royal Challengers Bangalore,AB de Villiers,55,42,131.0,8,3,0
+2,2016,Royal Challengers Bangalore,Glenn Maxwell,11,7,157.1,1,0,0
+3,2016,Rajasthan Royals,Jos Buttler,32,20,160.0,4,1,0
+3,2016,Rajasthan Royals,Sanju Samson,35,24,145.8,5,1,0
+3,2016,Rajasthan Royals,Shimron Hetmyer,21,13,161.5,3,0,0
+3,2016,Chennai Super Kings,MS Dhoni,51,40,127.5,5,3,0
+3,2016,Chennai Super Kings,Faf du Plessis,25,18,138.9,3,1,0
+3,2016,Chennai Super Kings,Ruturaj Gaikwad,38,28,135.7,5,1,0
+4,2016,Royal Challengers Bangalore,Virat Kohli,64,45,142.2,8,4,1
+4,2016,Royal Challengers Bangalore,AB de Villiers,46,26,176.9,7,2,0
+4,2016,Royal Challengers Bangalore,Glenn Maxwell,45,26,173.1,4,2,0
+4,2016,Delhi Capitals,Rishabh Pant,5,3,166.7,1,0,0
+4,2016,Delhi Capitals,Shikhar Dhawan,39,26,150.0,6,2,1
+4,2016,Delhi Capitals,Prithvi Shaw,29,20,145.0,4,1,0
+5,2016,Rajasthan Royals,Jos Buttler,42,25,168.0,5,2,0
+5,2016,Rajasthan Royals,Sanju Samson,21,16,131.2,3,0,0
+5,2016,Rajasthan Royals,Shimron Hetmyer,35,30,116.7,4,2,0
+5,2016,Kolkata Knight Riders,Andre Russell,33,15,220.0,4,1,0
+5,2016,Kolkata Knight Riders,Shubman Gill,35,28,125.0,3,2,0
+5,2016,Kolkata Knight Riders,Venkatesh Iyer,20,15,133.3,1,0,0
+6,2016,Mumbai Indians,Rohit Sharma,33,27,122.2,6,1,1
+6,2016,Mumbai Indians,Ishan Kishan,35,26,134.6,6,2,0
+6,2016,Mumbai Indians,Suryakumar Yadav,43,28,153.6,5,3,0
+6,2016,Chennai Super Kings,MS Dhoni,21,12,175.0,2,1,0
+6,2016,Chennai Super Kings,Faf du Plessis,22,19,115.8,1,1,0
+6,2016,Chennai Super Kings,Ruturaj Gaikwad,67,52,128.8,8,3,1
+7,2016,Punjab Kings,KL Rahul,6,4,150.0,0,0,1
+7,2016,Punjab Kings,Mayank Agarwal,41,29,141.4,4,3,0
+7,2016,Punjab Kings,Liam Livingstone,48,34,141.2,5,3,0
+7,2016,Royal Challengers Bangalore,Virat Kohli,38,30,126.7,5,2,1
+7,2016,Royal Challengers Bangalore,AB de Villiers,20,10,200.0,1,1,0
+7,2016,Royal Challengers Bangalore,Glenn Maxwell,3,2,150.0,0,0,0
+8,2016,Rajasthan Royals,Jos Buttler,49,33,148.5,8,3,0
+8,2016,Rajasthan Royals,Sanju Samson,68,44,154.5,9,4,1
+8,2016,Rajasthan Royals,Shimron Hetmyer,26,18,144.4,1,1,0
+8,2016,Royal Challengers Bangalore,Virat Kohli,43,35,122.9,5,2,1
+8,2016,Royal Challengers Bangalore,AB de Villiers,44,30,146.7,4,2,0
+8,2016,Royal Challengers Bangalore,Glenn Maxwell,39,25,156.0,6,2,0
+9,2016,Kolkata Knight Riders,Andre Russell,0,1,0.0,0,0,0
+9,2016,Kolkata Knight Riders,Shubman Gill,42,36,116.7,2,2,0
+9,2016,Kolkata Knight Riders,Venkatesh Iyer,49,37,132.4,6,3,0
+9,2016,Mumbai Indians,Rohit Sharma,66,42,157.1,6,3,0
+9,2016,Mumbai Indians,Ishan Kishan,34,25,136.0,5,1,0
+9,2016,Mumbai Indians,Suryakumar Yadav,43,23,187.0,4,2,0
+10,2016,Royal Challengers Bangalore,Virat Kohli,57,41,139.0,6,3,0
+10,2016,Royal Challengers Bangalore,AB de Villiers,37,17,217.6,2,2,0
+10,2016,Royal Challengers Bangalore,Glenn Maxwell,46,26,176.9,5,3,0
+10,2016,Sunrisers Hyderabad,David Warner,20,14,142.9,2,0,0
+10,2016,Sunrisers Hyderabad,Kane Williamson,30,29,103.4,5,2,0
+10,2016,Sunrisers Hyderabad,Nicholas Pooran,52,40,130.0,4,2,0
+11,2016,Royal Challengers Bangalore,Virat Kohli,35,28,125.0,3,1,0
+11,2016,Royal Challengers Bangalore,AB de Villiers,35,21,166.7,2,2,0
+11,2016,Royal Challengers Bangalore,Glenn Maxwell,33,18,183.3,3,2,0
+11,2016,Delhi Capitals,Rishabh Pant,54,38,142.1,5,3,0
+11,2016,Delhi Capitals,Shikhar Dhawan,50,39,128.2,6,3,0
+11,2016,Delhi Capitals,Prithvi Shaw,37,26,142.3,3,1,0
+12,2016,Chennai Super Kings,MS Dhoni,16,11,145.5,1,1,0
+12,2016,Chennai Super Kings,Faf du Plessis,52,44,118.2,5,3,0
+12,2016,Chennai Super Kings,Ruturaj Gaikwad,37,34,108.8,4,2,0
+12,2016,Royal Challengers Bangalore,Virat Kohli,65,55,118.2,6,4,0
+12,2016,Royal Challengers Bangalore,AB de Villiers,15,10,150.0,2,0,0
+12,2016,Royal Challengers Bangalore,Glenn Maxwell,36,29,124.1,4,2,0
+13,2016,Royal Challengers Bangalore,Virat Kohli,41,34,120.6,6,2,0
+13,2016,Royal Challengers Bangalore,AB de Villiers,38,20,190.0,4,2,0
+13,2016,Royal Challengers Bangalore,Glenn Maxwell,46,29,158.6,6,1,0
+13,2016,Chennai Super Kings,MS Dhoni,16,9,177.8,3,0,0
+13,2016,Chennai Super Kings,Faf du Plessis,73,52,140.4,9,4,0
+13,2016,Chennai Super Kings,Ruturaj Gaikwad,53,37,143.2,8,4,0
+14,2016,Rajasthan Royals,Jos Buttler,43,28,153.6,5,2,0
+14,2016,Rajasthan Royals,Sanju Samson,32,21,152.4,4,2,0
+14,2016,Rajasthan Royals,Shimron Hetmyer,52,29,179.3,5,2,0
+14,2016,Delhi Capitals,Rishabh Pant,11,7,157.1,0,1,0
+14,2016,Delhi Capitals,Shikhar Dhawan,13,9,144.4,2,0,0
+14,2016,Delhi Capitals,Prithvi Shaw,24,16,150.0,3,0,0
+15,2016,Royal Challengers Bangalore,Virat Kohli,55,37,148.6,9,3,0
+15,2016,Royal Challengers Bangalore,AB de Villiers,63,37,170.3,5,3,0
+15,2016,Royal Challengers Bangalore,Glenn Maxwell,30,21,142.9,3,2,0
+15,2016,Sunrisers Hyderabad,David Warner,49,31,158.1,3,2,0
+15,2016,Sunrisers Hyderabad,Kane Williamson,59,44,134.1,6,4,1
+15,2016,Sunrisers Hyderabad,Nicholas Pooran,25,15,166.7,3,2,0
+16,2016,Rajasthan Royals,Jos Buttler,48,31,154.8,6,2,0
+16,2016,Rajasthan Royals,Sanju Samson,50,33,151.5,6,2,0
+16,2016,Rajasthan Royals,Shimron Hetmyer,12,8,150.0,1,0,0
+16,2016,Kolkata Knight Riders,Andre Russell,31,17,182.4,4,1,1
+16,2016,Kolkata Knight Riders,Shubman Gill,74,53,139.6,8,3,1
+16,2016,Kolkata Knight Riders,Venkatesh Iyer,36,20,180.0,2,2,0
+17,2016,Sunrisers Hyderabad,David Warner,36,25,144.0,3,1,0
+17,2016,Sunrisers Hyderabad,Kane Williamson,22,18,122.2,2,1,0
+17,2016,Sunrisers Hyderabad,Nicholas Pooran,65,45,144.4,6,3,0
+17,2016,Chennai Super Kings,MS Dhoni,26,18,144.4,3,1,1
+17,2016,Chennai Super Kings,Faf du Plessis,53,40,132.5,8,3,0
+17,2016,Chennai Super Kings,Ruturaj Gaikwad,44,36,122.2,6,2,0
+18,2016,Mumbai Indians,Rohit Sharma,53,33,160.6,7,3,1
+18,2016,Mumbai Indians,Ishan Kishan,38,31,122.6,4,2,0
+18,2016,Mumbai Indians,Suryakumar Yadav,40,25,160.0,4,2,0
+18,2016,Punjab Kings,KL Rahul,34,29,117.2,2,0,0
+18,2016,Punjab Kings,Mayank Agarwal,45,35,128.6,6,3,0
+18,2016,Punjab Kings,Liam Livingstone,41,24,170.8,6,1,0
+19,2016,Mumbai Indians,Rohit Sharma,36,26,138.5,3,2,0
+19,2016,Mumbai Indians,Ishan Kishan,59,48,122.9,7,2,0
+19,2016,Mumbai Indians,Suryakumar Yadav,44,24,183.3,6,1,0
+19,2016,Rajasthan Royals,Jos Buttler,27,18,150.0,3,1,0
+19,2016,Rajasthan Royals,Sanju Samson,43,35,122.9,4,2,0
+19,2016,Rajasthan Royals,Shimron Hetmyer,12,7,171.4,3,1,0
+20,2016,Delhi Capitals,Rishabh Pant,26,17,152.9,2,0,0
+20,2016,Delhi Capitals,Shikhar Dhawan,65,57,114.0,10,3,0
+20,2016,Delhi Capitals,Prithvi Shaw,55,37,148.6,6,3,1
+20,2016,Mumbai Indians,Rohit Sharma,49,34,144.1,7,2,0
+20,2016,Mumbai Indians,Ishan Kishan,48,36,133.3,8,3,0
+20,2016,Mumbai Indians,Suryakumar Yadav,31,18,172.2,5,1,0
+21,2016,Rajasthan Royals,Jos Buttler,66,37,178.4,9,4,1
+21,2016,Rajasthan Royals,Sanju Samson,16,12,133.3,2,0,1
+21,2016,Rajasthan Royals,Shimron Hetmyer,53,38,139.5,4,2,0
+21,2016,Punjab Kings,KL Rahul,18,14,128.6,3,1,0
+21,2016,Punjab Kings,Mayank Agarwal,52,37,140.5,7,4,1
+21,2016,Punjab Kings,Liam Livingstone,13,8,162.5,1,0,0
+22,2016,Kolkata Knight Riders,Andre Russell,42,24,175.0,4,2,0
+22,2016,Kolkata Knight Riders,Shubman Gill,52,44,118.2,6,2,0
+22,2016,Kolkata Knight Riders,Venkatesh Iyer,20,14,142.9,3,1,0
+22,2016,Sunrisers Hyderabad,David Warner,39,31,125.8,4,2,0
+22,2016,Sunrisers Hyderabad,Kane Williamson,15,10,150.0,0,1,0
+22,2016,Sunrisers Hyderabad,Nicholas Pooran,20,11,181.8,4,1,0
+23,2016,Delhi Capitals,Rishabh Pant,36,25,144.0,3,1,0
+23,2016,Delhi Capitals,Shikhar Dhawan,32,24,133.3,4,3,0
+23,2016,Delhi Capitals,Prithvi Shaw,30,22,136.4,2,1,0
+23,2016,Mumbai Indians,Rohit Sharma,32,24,133.3,2,2,0
+23,2016,Mumbai Indians,Ishan Kishan,55,38,144.7,6,3,0
+23,2016,Mumbai Indians,Suryakumar Yadav,39,24,162.5,4,2,0
+24,2016,Delhi Capitals,Rishabh Pant,72,39,184.6,8,3,0
+24,2016,Delhi Capitals,Shikhar Dhawan,48,33,145.5,6,2,1
+24,2016,Delhi Capitals,Prithvi Shaw,23,14,164.3,4,1,0
+24,2016,Sunrisers Hyderabad,David Warner,56,34,164.7,5,4,0
+24,2016,Sunrisers Hyderabad,Kane Williamson,52,36,144.4,7,3,0
+24,2016,Sunrisers Hyderabad,Nicholas Pooran,32,19,168.4,4,1,0
+25,2016,Chennai Super Kings,MS Dhoni,0,1,0.0,0,0,0
+25,2016,Chennai Super Kings,Faf du Plessis,36,26,138.5,4,2,0
+25,2016,Chennai Super Kings,Ruturaj Gaikwad,19,14,135.7,1,0,0
+25,2016,Mumbai Indians,Rohit Sharma,41,32,128.1,5,2,0
+25,2016,Mumbai Indians,Ishan Kishan,43,32,134.4,4,2,0
+25,2016,Mumbai Indians,Suryakumar Yadav,46,25,184.0,5,2,0
+26,2016,Royal Challengers Bangalore,Virat Kohli,1,1,100.0,0,0,0
+26,2016,Royal Challengers Bangalore,AB de Villiers,64,44,145.5,7,4,1
+26,2016,Royal Challengers Bangalore,Glenn Maxwell,25,15,166.7,2,1,1
+26,2016,Kolkata Knight Riders,Andre Russell,12,6,200.0,1,1,0
+26,2016,Kolkata Knight Riders,Shubman Gill,18,11,163.6,2,1,0
+26,2016,Kolkata Knight Riders,Venkatesh Iyer,31,22,140.9,3,1,0
+27,2016,Mumbai Indians,Rohit Sharma,49,35,140.0,6,3,0
+27,2016,Mumbai Indians,Ishan Kishan,32,21,152.4,3,1,0
+27,2016,Mumbai Indians,Suryakumar Yadav,37,25,148.0,3,1,0
+27,2016,Royal Challengers Bangalore,Virat Kohli,43,33,130.3,5,2,0
+27,2016,Royal Challengers Bangalore,AB de Villiers,45,28,160.7,4,3,0
+27,2016,Royal Challengers Bangalore,Glenn Maxwell,52,34,152.9,6,2,1
+28,2016,Mumbai Indians,Rohit Sharma,36,24,150.0,3,1,0
+28,2016,Mumbai Indians,Ishan Kishan,43,31,138.7,4,2,0
+28,2016,Mumbai Indians,Suryakumar Yadav,42,27,155.6,5,2,0
+28,2016,Sunrisers Hyderabad,David Warner,31,24,129.2,5,2,1
+28,2016,Sunrisers Hyderabad,Kane Williamson,25,21,119.0,2,1,0
+28,2016,Sunrisers Hyderabad,Nicholas Pooran,15,7,214.3,2,1,0
+29,2016,Punjab Kings,KL Rahul,40,29,137.9,4,2,0
+29,2016,Punjab Kings,Mayank Agarwal,14,9,155.6,1,0,0
+29,2016,Punjab Kings,Liam Livingstone,57,32,178.1,7,3,0
+29,2016,Delhi Capitals,Rishabh Pant,62,49,126.5,9,4,0
+29,2016,Delhi Capitals,Shikhar Dhawan,51,38,134.2,5,3,1
+29,2016,Delhi Capitals,Prithvi Shaw,46,29,158.6,6,3,0
+30,2016,Royal Challengers Bangalore,Virat Kohli,62,39,159.0,6,3,0
+30,2016,Royal Challengers Bangalore,AB de Villiers,44,22,200.0,5,2,0
+30,2016,Royal Challengers Bangalore,Glenn Maxwell,49,30,163.3,5,3,0
+30,2016,Chennai Super Kings,MS Dhoni,23,15,153.3,3,1,0
+30,2016,Chennai Super Kings,Faf du Plessis,25,17,147.1,1,0,0
+30,2016,Chennai Super Kings,Ruturaj Gaikwad,27,20,135.0,4,2,0
+31,2016,Royal Challengers Bangalore,Virat Kohli,46,37,124.3,4,2,0
+31,2016,Royal Challengers Bangalore,AB de Villiers,30,17,176.5,3,2,0
+31,2016,Royal Challengers Bangalore,Glenn Maxwell,29,18,161.1,3,2,1
+31,2016,Kolkata Knight Riders,Andre Russell,37,25,148.0,4,1,0
+31,2016,Kolkata Knight Riders,Shubman Gill,26,19,136.8,2,1,0
+31,2016,Kolkata Knight Riders,Venkatesh Iyer,24,15,160.0,3,2,0
+32,2016,Rajasthan Royals,Jos Buttler,34,21,161.9,3,1,0
+32,2016,Rajasthan Royals,Sanju Samson,21,13,161.5,1,1,0
+32,2016,Rajasthan Royals,Shimron Hetmyer,0,1,0.0,0,0,0
+32,2016,Delhi Capitals,Rishabh Pant,50,31,161.3,6,2,0
+32,2016,Delhi Capitals,Shikhar Dhawan,39,32,121.9,5,2,0
+32,2016,Delhi Capitals,Prithvi Shaw,17,12,141.7,1,1,1
+33,2016,Punjab Kings,KL Rahul,67,48,139.6,9,4,0
+33,2016,Punjab Kings,Mayank Agarwal,34,27,125.9,4,2,1
+33,2016,Punjab Kings,Liam Livingstone,14,9,155.6,1,0,0
+33,2016,Sunrisers Hyderabad,David Warner,56,41,136.6,5,2,0
+33,2016,Sunrisers Hyderabad,Kane Williamson,20,15,133.3,3,1,0
+33,2016,Sunrisers Hyderabad,Nicholas Pooran,29,18,161.1,3,1,0
+34,2016,Sunrisers Hyderabad,David Warner,55,35,157.1,5,3,0
+34,2016,Sunrisers Hyderabad,Kane Williamson,29,25,116.0,4,2,0
+34,2016,Sunrisers Hyderabad,Nicholas Pooran,21,11,190.9,3,0,0
+34,2016,Chennai Super Kings,MS Dhoni,2,1,200.0,1,0,0
+34,2016,Chennai Super Kings,Faf du Plessis,37,31,119.4,6,2,0
+34,2016,Chennai Super Kings,Ruturaj Gaikwad,22,18,122.2,1,1,0
+35,2016,Rajasthan Royals,Jos Buttler,59,40,147.5,6,3,0
+35,2016,Rajasthan Royals,Sanju Samson,14,9,155.6,1,0,0
+35,2016,Rajasthan Royals,Shimron Hetmyer,19,13,146.2,2,1,0
+35,2016,Punjab Kings,KL Rahul,55,35,157.1,7,2,0
+35,2016,Punjab Kings,Mayank Agarwal,46,34,135.3,5,3,0
+35,2016,Punjab Kings,Liam Livingstone,40,26,153.8,4,1,0
+36,2016,Delhi Capitals,Rishabh Pant,0,1,0.0,0,0,0
+36,2016,Delhi Capitals,Shikhar Dhawan,31,26,119.2,5,1,1
+36,2016,Delhi Capitals,Prithvi Shaw,45,29,155.2,4,2,0
+36,2016,Chennai Super Kings,MS Dhoni,2,1,200.0,1,0,0
+36,2016,Chennai Super Kings,Faf du Plessis,23,16,143.8,1,1,0
+36,2016,Chennai Super Kings,Ruturaj Gaikwad,23,17,135.3,2,1,0
+37,2016,Chennai Super Kings,MS Dhoni,23,15,153.3,2,1,0
+37,2016,Chennai Super Kings,Faf du Plessis,12,8,150.0,1,0,0
+37,2016,Chennai Super Kings,Ruturaj Gaikwad,55,44,125.0,6,3,0
+37,2016,Sunrisers Hyderabad,David Warner,52,40,130.0,6,2,0
+37,2016,Sunrisers Hyderabad,Kane Williamson,44,34,129.4,4,2,0
+37,2016,Sunrisers Hyderabad,Nicholas Pooran,22,14,157.1,3,1,0
+38,2016,Kolkata Knight Riders,Andre Russell,18,11,163.6,2,0,0
+38,2016,Kolkata Knight Riders,Shubman Gill,52,39,133.3,4,3,0
+38,2016,Kolkata Knight Riders,Venkatesh Iyer,41,27,151.9,5,1,0
+38,2016,Mumbai Indians,Rohit Sharma,26,17,152.9,2,1,1
+38,2016,Mumbai Indians,Ishan Kishan,48,36,133.3,5,3,0
+38,2016,Mumbai Indians,Suryakumar Yadav,54,34,158.8,7,2,0
+39,2016,Rajasthan Royals,Jos Buttler,13,8,162.5,1,0,0
+39,2016,Rajasthan Royals,Sanju Samson,33,23,143.5,3,1,0
+39,2016,Rajasthan Royals,Shimron Hetmyer,16,9,177.8,2,0,0
+39,2016,Punjab Kings,KL Rahul,62,45,137.8,9,4,0
+39,2016,Punjab Kings,Mayank Agarwal,12,8,150.0,0,0,0
+39,2016,Punjab Kings,Liam Livingstone,21,14,150.0,3,1,0
+40,2016,Sunrisers Hyderabad,David Warner,55,39,141.0,7,3,1
+40,2016,Sunrisers Hyderabad,Kane Williamson,43,33,130.3,4,2,1
+40,2016,Sunrisers Hyderabad,Nicholas Pooran,35,22,159.1,4,1,0
+40,2016,Punjab Kings,KL Rahul,46,29,158.6,7,2,0
+40,2016,Punjab Kings,Mayank Agarwal,41,31,132.3,6,2,0
+40,2016,Punjab Kings,Liam Livingstone,30,17,176.5,3,1,0
+41,2016,Mumbai Indians,Rohit Sharma,38,29,131.0,5,2,1
+41,2016,Mumbai Indians,Ishan Kishan,56,37,151.4,5,3,0
+41,2016,Mumbai Indians,Suryakumar Yadav,26,15,173.3,1,0,0
+41,2016,Royal Challengers Bangalore,Virat Kohli,50,42,119.0,7,3,0
+41,2016,Royal Challengers Bangalore,AB de Villiers,27,15,180.0,3,1,0
+41,2016,Royal Challengers Bangalore,Glenn Maxwell,23,14,164.3,3,2,0
+42,2016,Sunrisers Hyderabad,David Warner,40,23,173.9,5,2,1
+42,2016,Sunrisers Hyderabad,Kane Williamson,22,21,104.8,1,1,0
+42,2016,Sunrisers Hyderabad,Nicholas Pooran,22,14,157.1,3,1,0
+42,2016,Punjab Kings,KL Rahul,7,5,140.0,0,0,0
+42,2016,Punjab Kings,Mayank Agarwal,0,1,0.0,0,0,0
+42,2016,Punjab Kings,Liam Livingstone,44,25,176.0,4,2,1
+43,2016,Chennai Super Kings,MS Dhoni,36,26,138.5,5,1,0
+43,2016,Chennai Super Kings,Faf du Plessis,40,26,153.8,4,2,0
+43,2016,Chennai Super Kings,Ruturaj Gaikwad,51,38,134.2,6,3,0
+43,2016,Delhi Capitals,Rishabh Pant,41,23,178.3,6,1,0
+43,2016,Delhi Capitals,Shikhar Dhawan,40,28,142.9,4,2,0
+43,2016,Delhi Capitals,Prithvi Shaw,6,4,150.0,1,1,0
+44,2016,Delhi Capitals,Rishabh Pant,25,18,138.9,3,2,0
+44,2016,Delhi Capitals,Shikhar Dhawan,37,31,119.4,6,3,0
+44,2016,Delhi Capitals,Prithvi Shaw,27,17,158.8,2,1,0
+44,2016,Rajasthan Royals,Jos Buttler,16,10,160.0,3,0,0
+44,2016,Rajasthan Royals,Sanju Samson,29,18,161.1,4,0,0
+44,2016,Rajasthan Royals,Shimron Hetmyer,29,16,181.2,2,2,0
+45,2016,Chennai Super Kings,MS Dhoni,33,23,143.5,4,2,0
+45,2016,Chennai Super Kings,Faf du Plessis,31,25,124.0,2,1,0
+45,2016,Chennai Super Kings,Ruturaj Gaikwad,44,37,118.9,5,3,0
+45,2016,Delhi Capitals,Rishabh Pant,51,35,145.7,6,2,0
+45,2016,Delhi Capitals,Shikhar Dhawan,44,41,107.3,2,3,0
+45,2016,Delhi Capitals,Prithvi Shaw,14,9,155.6,1,0,0
+46,2016,Royal Challengers Bangalore,Virat Kohli,48,41,117.1,5,2,1
+46,2016,Royal Challengers Bangalore,AB de Villiers,60,33,181.8,7,3,0
+46,2016,Royal Challengers Bangalore,Glenn Maxwell,25,16,156.2,3,1,0
+46,2016,Delhi Capitals,Rishabh Pant,25,19,131.6,1,0,0
+46,2016,Delhi Capitals,Shikhar Dhawan,38,25,152.0,3,1,0
+46,2016,Delhi Capitals,Prithvi Shaw,31,22,140.9,3,1,1
+47,2016,Rajasthan Royals,Jos Buttler,42,27,155.6,4,1,0
+47,2016,Rajasthan Royals,Sanju Samson,52,35,148.6,6,2,0
+47,2016,Rajasthan Royals,Shimron Hetmyer,15,9,166.7,2,0,0
+47,2016,Sunrisers Hyderabad,David Warner,48,33,145.5,4,2,0
+47,2016,Sunrisers Hyderabad,Kane Williamson,60,47,127.7,8,4,1
+47,2016,Sunrisers Hyderabad,Nicholas Pooran,37,24,154.2,4,2,0
+48,2016,Punjab Kings,KL Rahul,58,44,131.8,10,3,1
+48,2016,Punjab Kings,Mayank Agarwal,30,24,125.0,5,1,0
+48,2016,Punjab Kings,Liam Livingstone,37,19,194.7,3,1,1
+48,2016,Chennai Super Kings,MS Dhoni,32,22,145.5,3,2,0
+48,2016,Chennai Super Kings,Faf du Plessis,23,16,143.8,5,2,0
+48,2016,Chennai Super Kings,Ruturaj Gaikwad,53,39,135.9,5,3,0
+49,2016,Rajasthan Royals,Jos Buttler,25,17,147.1,2,1,0
+49,2016,Rajasthan Royals,Sanju Samson,29,19,152.6,4,2,0
+49,2016,Rajasthan Royals,Shimron Hetmyer,23,15,153.3,1,1,0
+49,2016,Kolkata Knight Riders,Andre Russell,48,21,228.6,6,3,0
+49,2016,Kolkata Knight Riders,Shubman Gill,0,1,0.0,0,0,0
+49,2016,Kolkata Knight Riders,Venkatesh Iyer,35,23,152.2,3,1,1
+50,2016,Kolkata Knight Riders,Andre Russell,27,17,158.8,4,1,0
+50,2016,Kolkata Knight Riders,Shubman Gill,41,30,136.7,4,2,1
+50,2016,Kolkata Knight Riders,Venkatesh Iyer,50,34,147.1,5,3,1
+50,2016,Chennai Super Kings,MS Dhoni,1,1,100.0,0,0,0
+50,2016,Chennai Super Kings,Faf du Plessis,37,26,142.3,6,2,0
+50,2016,Chennai Super Kings,Ruturaj Gaikwad,47,32,146.9,5,2,0
+51,2016,Rajasthan Royals,Jos Buttler,69,51,135.3,8,3,0
+51,2016,Rajasthan Royals,Sanju Samson,23,15,153.3,1,0,0
+51,2016,Rajasthan Royals,Shimron Hetmyer,40,24,166.7,3,2,1
+51,2016,Delhi Capitals,Rishabh Pant,13,9,144.4,0,0,0
+51,2016,Delhi Capitals,Shikhar Dhawan,46,31,148.4,6,2,0
+51,2016,Delhi Capitals,Prithvi Shaw,40,29,137.9,3,3,0
+52,2016,Chennai Super Kings,MS Dhoni,19,13,146.2,3,0,0
+52,2016,Chennai Super Kings,Faf du Plessis,24,18,133.3,2,1,0
+52,2016,Chennai Super Kings,Ruturaj Gaikwad,10,8,125.0,0,0,1
+52,2016,Sunrisers Hyderabad,David Warner,38,31,122.6,3,3,0
+52,2016,Sunrisers Hyderabad,Kane Williamson,45,37,121.6,5,2,0
+52,2016,Sunrisers Hyderabad,Nicholas Pooran,39,27,144.4,4,2,0
+53,2016,Kolkata Knight Riders,Andre Russell,25,12,208.3,4,1,0
+53,2016,Kolkata Knight Riders,Shubman Gill,42,32,131.2,5,3,0
+53,2016,Kolkata Knight Riders,Venkatesh Iyer,22,16,137.5,2,1,0
+53,2016,Sunrisers Hyderabad,David Warner,41,29,141.4,4,2,0
+53,2016,Sunrisers Hyderabad,Kane Williamson,38,33,115.2,4,2,0
+53,2016,Sunrisers Hyderabad,Nicholas Pooran,27,16,168.8,3,1,0
+54,2016,Rajasthan Royals,Jos Buttler,26,16,162.5,2,1,0
+54,2016,Rajasthan Royals,Sanju Samson,29,20,145.0,4,1,1
+54,2016,Rajasthan Royals,Shimron Hetmyer,41,24,170.8,3,2,0
+54,2016,Chennai Super Kings,MS Dhoni,38,30,126.7,5,2,0
+54,2016,Chennai Super Kings,Faf du Plessis,45,27,166.7,5,3,0
+54,2016,Chennai Super Kings,Ruturaj Gaikwad,63,48,131.2,4,3,0
+55,2016,Mumbai Indians,Rohit Sharma,28,19,147.4,3,1,0
+55,2016,Mumbai Indians,Ishan Kishan,18,13,138.5,3,0,0
+55,2016,Mumbai Indians,Suryakumar Yadav,39,21,185.7,5,2,0
+55,2016,Sunrisers Hyderabad,David Warner,23,16,143.8,1,0,0
+55,2016,Sunrisers Hyderabad,Kane Williamson,37,32,115.6,5,2,0
+55,2016,Sunrisers Hyderabad,Nicholas Pooran,31,23,134.8,4,1,0
+56,2016,Royal Challengers Bangalore,Virat Kohli,48,34,141.2,4,2,0
+56,2016,Royal Challengers Bangalore,AB de Villiers,35,24,145.8,3,2,0
+56,2016,Royal Challengers Bangalore,Glenn Maxwell,45,25,180.0,6,2,0
+56,2016,Chennai Super Kings,MS Dhoni,11,6,183.3,1,0,0
+56,2016,Chennai Super Kings,Faf du Plessis,23,18,127.8,3,0,0
+56,2016,Chennai Super Kings,Ruturaj Gaikwad,5,3,166.7,0,0,0
+57,2017,Sunrisers Hyderabad,David Warner,47,36,130.6,4,2,0
+57,2017,Sunrisers Hyderabad,Kane Williamson,32,30,106.7,3,2,0
+57,2017,Sunrisers Hyderabad,Nicholas Pooran,24,16,150.0,2,1,0
+57,2017,Delhi Capitals,Rishabh Pant,19,12,158.3,2,1,1
+57,2017,Delhi Capitals,Shikhar Dhawan,51,46,110.9,4,3,0
+57,2017,Delhi Capitals,Prithvi Shaw,30,20,150.0,5,1,0
+58,2017,Sunrisers Hyderabad,David Warner,15,9,166.7,1,1,0
+58,2017,Sunrisers Hyderabad,Kane Williamson,13,11,118.2,0,1,0
+58,2017,Sunrisers Hyderabad,Nicholas Pooran,28,20,140.0,2,0,0
+58,2017,Rajasthan Royals,Jos Buttler,49,34,144.1,5,1,0
+58,2017,Rajasthan Royals,Sanju Samson,38,27,140.7,4,2,0
+58,2017,Rajasthan Royals,Shimron Hetmyer,10,6,166.7,1,0,0
+59,2017,Chennai Super Kings,MS Dhoni,21,14,150.0,1,1,0
+59,2017,Chennai Super Kings,Faf du Plessis,22,16,137.5,2,1,0
+59,2017,Chennai Super Kings,Ruturaj Gaikwad,64,50,128.0,7,4,0
+59,2017,Sunrisers Hyderabad,David Warner,47,32,146.9,2,2,0
+59,2017,Sunrisers Hyderabad,Kane Williamson,9,7,128.6,0,0,0
+59,2017,Sunrisers Hyderabad,Nicholas Pooran,48,31,154.8,6,3,0
+60,2017,Rajasthan Royals,Jos Buttler,37,24,154.2,5,1,0
+60,2017,Rajasthan Royals,Sanju Samson,33,21,157.1,5,2,0
+60,2017,Rajasthan Royals,Shimron Hetmyer,22,13,169.2,2,1,1
+60,2017,Royal Challengers Bangalore,Virat Kohli,68,55,123.6,8,3,0
+60,2017,Royal Challengers Bangalore,AB de Villiers,39,22,177.3,4,2,0
+60,2017,Royal Challengers Bangalore,Glenn Maxwell,28,17,164.7,3,1,0
+61,2017,Mumbai Indians,Rohit Sharma,36,27,133.3,4,1,0
+61,2017,Mumbai Indians,Ishan Kishan,42,26,161.5,5,2,0
+61,2017,Mumbai Indians,Suryakumar Yadav,22,12,183.3,1,1,0
+61,2017,Sunrisers Hyderabad,David Warner,38,26,146.2,5,2,0
+61,2017,Sunrisers Hyderabad,Kane Williamson,28,24,116.7,5,1,0
+61,2017,Sunrisers Hyderabad,Nicholas Pooran,2,1,200.0,1,0,0
+62,2017,Chennai Super Kings,MS Dhoni,43,30,143.3,6,1,0
+62,2017,Chennai Super Kings,Faf du Plessis,64,53,120.8,5,4,0
+62,2017,Chennai Super Kings,Ruturaj Gaikwad,26,21,123.8,2,1,0
+62,2017,Rajasthan Royals,Jos Buttler,27,17,158.8,3,1,0
+62,2017,Rajasthan Royals,Sanju Samson,35,27,129.6,4,2,0
+62,2017,Rajasthan Royals,Shimron Hetmyer,62,38,163.2,7,4,0
+63,2017,Royal Challengers Bangalore,Virat Kohli,32,24,133.3,3,1,0
+63,2017,Royal Challengers Bangalore,AB de Villiers,40,17,235.3,5,2,0
+63,2017,Royal Challengers Bangalore,Glenn Maxwell,18,10,180.0,2,0,1
+63,2017,Chennai Super Kings,MS Dhoni,25,16,156.2,2,1,0
+63,2017,Chennai Super Kings,Faf du Plessis,39,30,130.0,5,2,0
+63,2017,Chennai Super Kings,Ruturaj Gaikwad,57,46,123.9,5,2,0
+64,2017,Punjab Kings,KL Rahul,74,49,151.0,8,4,1
+64,2017,Punjab Kings,Mayank Agarwal,74,50,148.0,8,4,1
+64,2017,Punjab Kings,Liam Livingstone,34,18,188.9,2,2,0
+64,2017,Rajasthan Royals,Jos Buttler,47,35,134.3,4,3,0
+64,2017,Rajasthan Royals,Sanju Samson,15,10,150.0,2,1,0
+64,2017,Rajasthan Royals,Shimron Hetmyer,22,13,169.2,3,1,0
+65,2017,Kolkata Knight Riders,Andre Russell,0,1,0.0,0,0,0
+65,2017,Kolkata Knight Riders,Shubman Gill,9,5,180.0,0,1,0
+65,2017,Kolkata Knight Riders,Venkatesh Iyer,34,25,136.0,6,1,0
+65,2017,Royal Challengers Bangalore,Virat Kohli,48,41,117.1,6,2,0
+65,2017,Royal Challengers Bangalore,AB de Villiers,43,24,179.2,4,2,0
+65,2017,Royal Challengers Bangalore,Glenn Maxwell,32,20,160.0,5,1,1
+66,2017,Royal Challengers Bangalore,Virat Kohli,36,30,120.0,4,1,0
+66,2017,Royal Challengers Bangalore,AB de Villiers,33,20,165.0,4,2,0
+66,2017,Royal Challengers Bangalore,Glenn Maxwell,29,15,193.3,3,2,0
+66,2017,Kolkata Knight Riders,Andre Russell,35,21,166.7,4,1,0
+66,2017,Kolkata Knight Riders,Shubman Gill,57,37,154.1,5,3,0
+66,2017,Kolkata Knight Riders,Venkatesh Iyer,47,32,146.9,4,2,0
+67,2017,Kolkata Knight Riders,Andre Russell,32,18,177.8,3,1,0
+67,2017,Kolkata Knight Riders,Shubman Gill,53,46,115.2,6,1,0
+67,2017,Kolkata Knight Riders,Venkatesh Iyer,33,25,132.0,3,2,0
+67,2017,Sunrisers Hyderabad,David Warner,61,40,152.5,7,3,0
+67,2017,Sunrisers Hyderabad,Kane Williamson,12,8,150.0,0,1,0
+67,2017,Sunrisers Hyderabad,Nicholas Pooran,55,29,189.7,7,3,0
+68,2017,Sunrisers Hyderabad,David Warner,16,10,160.0,3,1,0
+68,2017,Sunrisers Hyderabad,Kane Williamson,73,51,143.1,7,4,0
+68,2017,Sunrisers Hyderabad,Nicholas Pooran,29,18,161.1,3,2,0
+68,2017,Royal Challengers Bangalore,Virat Kohli,31,25,124.0,2,0,0
+68,2017,Royal Challengers Bangalore,AB de Villiers,37,22,168.2,3,2,1
+68,2017,Royal Challengers Bangalore,Glenn Maxwell,23,15,153.3,1,1,0
+69,2017,Kolkata Knight Riders,Andre Russell,17,9,188.9,1,1,0
+69,2017,Kolkata Knight Riders,Shubman Gill,47,39,120.5,5,2,0
+69,2017,Kolkata Knight Riders,Venkatesh Iyer,8,6,133.3,0,0,0
+69,2017,Delhi Capitals,Rishabh Pant,40,26,153.8,3,2,1
+69,2017,Delhi Capitals,Shikhar Dhawan,40,35,114.3,3,2,0
+69,2017,Delhi Capitals,Prithvi Shaw,18,13,138.5,0,0,0
+70,2017,Kolkata Knight Riders,Andre Russell,36,19,189.5,4,2,0
+70,2017,Kolkata Knight Riders,Shubman Gill,13,8,162.5,1,0,1
+70,2017,Kolkata Knight Riders,Venkatesh Iyer,19,12,158.3,2,1,0
+70,2017,Mumbai Indians,Rohit Sharma,24,19,126.3,2,0,1
+70,2017,Mumbai Indians,Ishan Kishan,22,15,146.7,1,1,0
+70,2017,Mumbai Indians,Suryakumar Yadav,32,20,160.0,4,2,0
+71,2017,Delhi Capitals,Rishabh Pant,56,37,151.4,6,3,0
+71,2017,Delhi Capitals,Shikhar Dhawan,46,37,124.3,5,2,1
+71,2017,Delhi Capitals,Prithvi Shaw,6,4,150.0,0,0,0
+71,2017,Chennai Super Kings,MS Dhoni,36,24,150.0,2,1,0
+71,2017,Chennai Super Kings,Faf du Plessis,0,1,0.0,0,0,0
+71,2017,Chennai Super Kings,Ruturaj Gaikwad,35,27,129.6,5,2,0
+72,2017,Mumbai Indians,Rohit Sharma,36,23,156.5,3,2,1
+72,2017,Mumbai Indians,Ishan Kishan,37,25,148.0,4,2,1
+72,2017,Mumbai Indians,Suryakumar Yadav,5,3,166.7,2,0,0
+72,2017,Rajasthan Royals,Jos Buttler,56,39,143.6,7,3,0
+72,2017,Rajasthan Royals,Sanju Samson,36,24,150.0,4,1,0
+72,2017,Rajasthan Royals,Shimron Hetmyer,33,21,157.1,4,1,0
+73,2017,Sunrisers Hyderabad,David Warner,30,20,150.0,3,1,0
+73,2017,Sunrisers Hyderabad,Kane Williamson,37,34,108.8,5,2,0
+73,2017,Sunrisers Hyderabad,Nicholas Pooran,53,34,155.9,5,2,0
+73,2017,Mumbai Indians,Rohit Sharma,53,44,120.5,6,2,1
+73,2017,Mumbai Indians,Ishan Kishan,16,9,177.8,1,0,0
+73,2017,Mumbai Indians,Suryakumar Yadav,46,27,170.4,5,2,1
+74,2017,Mumbai Indians,Rohit Sharma,59,51,115.7,6,4,0
+74,2017,Mumbai Indians,Ishan Kishan,32,19,168.4,3,2,1
+74,2017,Mumbai Indians,Suryakumar Yadav,33,21,157.1,2,2,1
+74,2017,Royal Challengers Bangalore,Virat Kohli,55,40,137.5,5,3,0
+74,2017,Royal Challengers Bangalore,AB de Villiers,66,43,153.5,7,3,0
+74,2017,Royal Challengers Bangalore,Glenn Maxwell,20,14,142.9,1,1,0
+75,2017,Rajasthan Royals,Jos Buttler,44,32,137.5,5,2,0
+75,2017,Rajasthan Royals,Sanju Samson,53,36,147.2,7,2,0
+75,2017,Rajasthan Royals,Shimron Hetmyer,48,32,150.0,6,3,0
+75,2017,Punjab Kings,KL Rahul,36,33,109.1,4,2,1
+75,2017,Punjab Kings,Mayank Agarwal,0,1,0.0,1,0,0
+75,2017,Punjab Kings,Liam Livingstone,32,20,160.0,5,2,0
+76,2017,Delhi Capitals,Rishabh Pant,52,34,152.9,7,2,1
+76,2017,Delhi Capitals,Shikhar Dhawan,48,40,120.0,5,2,0
+76,2017,Delhi Capitals,Prithvi Shaw,34,27,125.9,2,2,0
+76,2017,Sunrisers Hyderabad,David Warner,34,25,136.0,4,1,0
+76,2017,Sunrisers Hyderabad,Kane Williamson,17,14,121.4,3,0,0
+76,2017,Sunrisers Hyderabad,Nicholas Pooran,35,23,152.2,4,2,0
+77,2017,Royal Challengers Bangalore,Virat Kohli,14,10,140.0,0,0,0
+77,2017,Royal Challengers Bangalore,AB de Villiers,42,25,168.0,4,3,1
+77,2017,Royal Challengers Bangalore,Glenn Maxwell,34,22,154.5,2,2,0
+77,2017,Rajasthan Royals,Jos Buttler,44,29,151.7,6,2,0
+77,2017,Rajasthan Royals,Sanju Samson,7,4,175.0,1,1,0
+77,2017,Rajasthan Royals,Shimron Hetmyer,21,12,175.0,4,0,0
+78,2017,Rajasthan Royals,Jos Buttler,27,17,158.8,3,0,0
+78,2017,Rajasthan Royals,Sanju Samson,33,22,150.0,4,1,1
+78,2017,Rajasthan Royals,Shimron Hetmyer,33,21,157.1,4,2,0
+78,2017,Sunrisers Hyderabad,David Warner,23,16,143.8,1,1,0
+78,2017,Sunrisers Hyderabad,Kane Williamson,33,30,110.0,2,2,0
+78,2017,Sunrisers Hyderabad,Nicholas Pooran,14,9,155.6,0,0,0
+79,2017,Royal Challengers Bangalore,Virat Kohli,47,38,123.7,6,2,0
+79,2017,Royal Challengers Bangalore,AB de Villiers,60,33,181.8,7,3,0
+79,2017,Royal Challengers Bangalore,Glenn Maxwell,31,18,172.2,2,1,0
+79,2017,Rajasthan Royals,Jos Buttler,59,36,163.9,8,2,0
+79,2017,Rajasthan Royals,Sanju Samson,23,17,135.3,2,1,0
+79,2017,Rajasthan Royals,Shimron Hetmyer,21,11,190.9,1,1,0
+80,2017,Kolkata Knight Riders,Andre Russell,0,1,0.0,0,0,0
+80,2017,Kolkata Knight Riders,Shubman Gill,50,37,135.1,6,2,0
+80,2017,Kolkata Knight Riders,Venkatesh Iyer,4,2,200.0,1,0,0
+80,2017,Delhi Capitals,Rishabh Pant,32,22,145.5,3,2,0
+80,2017,Delhi Capitals,Shikhar Dhawan,38,33,115.2,3,2,0
+80,2017,Delhi Capitals,Prithvi Shaw,22,15,146.7,4,0,0
+81,2017,Mumbai Indians,Rohit Sharma,31,19,163.2,2,1,0
+81,2017,Mumbai Indians,Ishan Kishan,42,21,200.0,4,1,1
+81,2017,Mumbai Indians,Suryakumar Yadav,35,22,159.1,5,2,1
+81,2017,Royal Challengers Bangalore,Virat Kohli,61,51,119.6,7,3,0
+81,2017,Royal Challengers Bangalore,AB de Villiers,48,29,165.5,5,2,0
+81,2017,Royal Challengers Bangalore,Glenn Maxwell,37,22,168.2,4,1,0
+82,2017,Delhi Capitals,Rishabh Pant,20,13,153.8,2,0,0
+82,2017,Delhi Capitals,Shikhar Dhawan,43,31,138.7,5,4,0
+82,2017,Delhi Capitals,Prithvi Shaw,22,16,137.5,2,0,1
+82,2017,Mumbai Indians,Rohit Sharma,59,47,125.5,6,3,0
+82,2017,Mumbai Indians,Ishan Kishan,37,24,154.2,3,2,0
+82,2017,Mumbai Indians,Suryakumar Yadav,15,8,187.5,3,0,0
+83,2017,Mumbai Indians,Rohit Sharma,45,32,140.6,4,2,0
+83,2017,Mumbai Indians,Ishan Kishan,25,16,156.2,2,2,1
+83,2017,Mumbai Indians,Suryakumar Yadav,41,25,164.0,5,1,0
+83,2017,Chennai Super Kings,MS Dhoni,20,13,153.8,2,0,0
+83,2017,Chennai Super Kings,Faf du Plessis,40,26,153.8,3,1,0
+83,2017,Chennai Super Kings,Ruturaj Gaikwad,44,36,122.2,5,2,0
+84,2017,Royal Challengers Bangalore,Virat Kohli,40,30,133.3,4,3,0
+84,2017,Royal Challengers Bangalore,AB de Villiers,23,15,153.3,2,1,1
+84,2017,Royal Challengers Bangalore,Glenn Maxwell,45,32,140.6,6,1,0
+84,2017,Kolkata Knight Riders,Andre Russell,7,4,175.0,1,0,1
+84,2017,Kolkata Knight Riders,Shubman Gill,52,43,120.9,6,3,0
+84,2017,Kolkata Knight Riders,Venkatesh Iyer,37,24,154.2,3,2,0
+85,2017,Kolkata Knight Riders,Andre Russell,16,8,200.0,1,1,0
+85,2017,Kolkata Knight Riders,Shubman Gill,9,5,180.0,1,0,0
+85,2017,Kolkata Knight Riders,Venkatesh Iyer,25,15,166.7,3,0,0
+85,2017,Punjab Kings,KL Rahul,59,47,125.5,7,3,0
+85,2017,Punjab Kings,Mayank Agarwal,44,31,141.9,4,2,0
+85,2017,Punjab Kings,Liam Livingstone,29,16,181.2,3,1,0
+86,2017,Royal Challengers Bangalore,Virat Kohli,57,46,123.9,6,3,0
+86,2017,Royal Challengers Bangalore,AB de Villiers,44,27,163.0,5,2,0
+86,2017,Royal Challengers Bangalore,Glenn Maxwell,21,14,150.0,2,0,0
+86,2017,Delhi Capitals,Rishabh Pant,48,32,150.0,5,3,0
+86,2017,Delhi Capitals,Shikhar Dhawan,36,29,124.1,2,2,0
+86,2017,Delhi Capitals,Prithvi Shaw,15,10,150.0,0,1,1
+87,2017,Mumbai Indians,Rohit Sharma,38,24,158.3,3,2,0
+87,2017,Mumbai Indians,Ishan Kishan,19,12,158.3,2,1,0
+87,2017,Mumbai Indians,Suryakumar Yadav,30,17,176.5,3,2,0
+87,2017,Royal Challengers Bangalore,Virat Kohli,46,35,131.4,4,3,1
+87,2017,Royal Challengers Bangalore,AB de Villiers,48,29,165.5,7,3,0
+87,2017,Royal Challengers Bangalore,Glenn Maxwell,55,30,183.3,6,3,0
+88,2017,Delhi Capitals,Rishabh Pant,47,29,162.1,4,2,0
+88,2017,Delhi Capitals,Shikhar Dhawan,40,32,125.0,3,2,0
+88,2017,Delhi Capitals,Prithvi Shaw,21,15,140.0,2,0,0
+88,2017,Royal Challengers Bangalore,Virat Kohli,28,21,133.3,1,2,1
+88,2017,Royal Challengers Bangalore,AB de Villiers,56,36,155.6,5,2,0
+88,2017,Royal Challengers Bangalore,Glenn Maxwell,42,29,144.8,5,2,0
+89,2017,Kolkata Knight Riders,Andre Russell,22,13,169.2,2,1,0
+89,2017,Kolkata Knight Riders,Shubman Gill,24,14,171.4,3,1,0
+89,2017,Kolkata Knight Riders,Venkatesh Iyer,22,16,137.5,2,1,0
+89,2017,Mumbai Indians,Rohit Sharma,38,35,108.6,4,1,0
+89,2017,Mumbai Indians,Ishan Kishan,31,23,134.8,3,2,0
+89,2017,Mumbai Indians,Suryakumar Yadav,21,12,175.0,1,1,0
+90,2017,Delhi Capitals,Rishabh Pant,35,21,166.7,4,1,0
+90,2017,Delhi Capitals,Shikhar Dhawan,42,33,127.3,5,2,0
+90,2017,Delhi Capitals,Prithvi Shaw,26,19,136.8,3,1,0
+90,2017,Punjab Kings,KL Rahul,37,30,123.3,4,2,0
+90,2017,Punjab Kings,Mayank Agarwal,50,36,138.9,5,3,0
+90,2017,Punjab Kings,Liam Livingstone,25,16,156.2,3,0,0
+91,2017,Royal Challengers Bangalore,Virat Kohli,39,31,125.8,3,2,0
+91,2017,Royal Challengers Bangalore,AB de Villiers,49,35,140.0,6,2,0
+91,2017,Royal Challengers Bangalore,Glenn Maxwell,44,26,169.2,5,3,0
+91,2017,Punjab Kings,KL Rahul,46,31,148.4,6,2,0
+91,2017,Punjab Kings,Mayank Agarwal,16,12,133.3,2,1,1
+91,2017,Punjab Kings,Liam Livingstone,35,22,159.1,4,1,0
+92,2017,Mumbai Indians,Rohit Sharma,51,46,110.9,6,3,0
+92,2017,Mumbai Indians,Ishan Kishan,38,26,146.2,4,1,0
+92,2017,Mumbai Indians,Suryakumar Yadav,49,30,163.3,5,2,0
+92,2017,Kolkata Knight Riders,Andre Russell,49,26,188.5,6,1,0
+92,2017,Kolkata Knight Riders,Shubman Gill,30,24,125.0,3,2,0
+92,2017,Kolkata Knight Riders,Venkatesh Iyer,41,28,146.4,4,2,0
+93,2017,Mumbai Indians,Rohit Sharma,64,50,128.0,7,3,0
+93,2017,Mumbai Indians,Ishan Kishan,39,27,144.4,4,1,0
+93,2017,Mumbai Indians,Suryakumar Yadav,58,38,152.6,4,4,0
+93,2017,Sunrisers Hyderabad,David Warner,34,24,141.7,3,2,0
+93,2017,Sunrisers Hyderabad,Kane Williamson,27,20,135.0,2,0,0
+93,2017,Sunrisers Hyderabad,Nicholas Pooran,0,1,0.0,0,0,0
+94,2017,Delhi Capitals,Rishabh Pant,20,14,142.9,2,1,1
+94,2017,Delhi Capitals,Shikhar Dhawan,40,35,114.3,5,2,0
+94,2017,Delhi Capitals,Prithvi Shaw,0,1,0.0,0,0,0
+94,2017,Royal Challengers Bangalore,Virat Kohli,31,25,124.0,2,1,0
+94,2017,Royal Challengers Bangalore,AB de Villiers,34,24,141.7,4,2,0
+94,2017,Royal Challengers Bangalore,Glenn Maxwell,27,15,180.0,3,2,0
+95,2017,Punjab Kings,KL Rahul,66,54,122.2,7,4,1
+95,2017,Punjab Kings,Mayank Agarwal,33,24,137.5,4,1,1
+95,2017,Punjab Kings,Liam Livingstone,46,23,200.0,6,2,1
+95,2017,Delhi Capitals,Rishabh Pant,21,15,140.0,3,1,0
+95,2017,Delhi Capitals,Shikhar Dhawan,39,32,121.9,4,1,0
+95,2017,Delhi Capitals,Prithvi Shaw,42,27,155.6,4,2,1
+96,2017,Rajasthan Royals,Jos Buttler,14,10,140.0,1,0,0
+96,2017,Rajasthan Royals,Sanju Samson,26,17,152.9,1,0,0
+96,2017,Rajasthan Royals,Shimron Hetmyer,45,25,180.0,5,2,0
+96,2017,Chennai Super Kings,MS Dhoni,45,32,140.6,4,2,0
+96,2017,Chennai Super Kings,Faf du Plessis,40,31,129.0,4,2,0
+96,2017,Chennai Super Kings,Ruturaj Gaikwad,6,5,120.0,0,0,1
+97,2017,Chennai Super Kings,MS Dhoni,54,38,142.1,6,2,1
+97,2017,Chennai Super Kings,Faf du Plessis,62,45,137.8,7,2,0
+97,2017,Chennai Super Kings,Ruturaj Gaikwad,54,41,131.7,7,3,0
+97,2017,Delhi Capitals,Rishabh Pant,29,18,161.1,3,1,0
+97,2017,Delhi Capitals,Shikhar Dhawan,30,26,115.4,4,0,1
+97,2017,Delhi Capitals,Prithvi Shaw,19,15,126.7,2,1,0
+98,2017,Mumbai Indians,Rohit Sharma,51,36,141.7,6,2,0
+98,2017,Mumbai Indians,Ishan Kishan,33,22,150.0,4,1,0
+98,2017,Mumbai Indians,Suryakumar Yadav,50,28,178.6,6,2,1
+98,2017,Chennai Super Kings,MS Dhoni,13,9,144.4,1,2,0
+98,2017,Chennai Super Kings,Faf du Plessis,49,37,132.4,4,1,0
+98,2017,Chennai Super Kings,Ruturaj Gaikwad,14,11,127.3,0,0,0
+99,2017,Chennai Super Kings,MS Dhoni,50,36,138.9,6,2,0
+99,2017,Chennai Super Kings,Faf du Plessis,32,30,106.7,3,2,0
+99,2017,Chennai Super Kings,Ruturaj Gaikwad,51,43,118.6,5,2,0
+99,2017,Rajasthan Royals,Jos Buttler,28,18,155.6,3,3,1
+99,2017,Rajasthan Royals,Sanju Samson,7,4,175.0,3,0,1
+99,2017,Rajasthan Royals,Shimron Hetmyer,39,27,144.4,4,2,0
+100,2017,Kolkata Knight Riders,Andre Russell,34,19,178.9,3,1,0
+100,2017,Kolkata Knight Riders,Shubman Gill,30,23,130.4,2,2,0
+100,2017,Kolkata Knight Riders,Venkatesh Iyer,28,23,121.7,2,0,0
+100,2017,Chennai Super Kings,MS Dhoni,31,18,172.2,2,1,0
+100,2017,Chennai Super Kings,Faf du Plessis,42,33,127.3,4,2,0
+100,2017,Chennai Super Kings,Ruturaj Gaikwad,68,55,123.6,6,4,0
+101,2017,Punjab Kings,KL Rahul,68,45,151.1,8,3,0
+101,2017,Punjab Kings,Mayank Agarwal,35,23,152.2,5,1,0
+101,2017,Punjab Kings,Liam Livingstone,29,18,161.1,3,1,0
+101,2017,Mumbai Indians,Rohit Sharma,32,26,123.1,5,1,0
+101,2017,Mumbai Indians,Ishan Kishan,48,35,137.1,7,3,0
+101,2017,Mumbai Indians,Suryakumar Yadav,46,26,176.9,8,3,0
+102,2017,Delhi Capitals,Rishabh Pant,29,15,193.3,5,2,0
+102,2017,Delhi Capitals,Shikhar Dhawan,36,27,133.3,5,2,0
+102,2017,Delhi Capitals,Prithvi Shaw,17,11,154.5,0,0,0
+102,2017,Rajasthan Royals,Jos Buttler,60,44,136.4,6,3,0
+102,2017,Rajasthan Royals,Sanju Samson,44,34,129.4,5,2,0
+102,2017,Rajasthan Royals,Shimron Hetmyer,51,30,170.0,6,2,0
+103,2017,Sunrisers Hyderabad,David Warner,28,20,140.0,4,0,0
+103,2017,Sunrisers Hyderabad,Kane Williamson,24,16,150.0,3,1,0
+103,2017,Sunrisers Hyderabad,Nicholas Pooran,17,10,170.0,2,0,0
+103,2017,Royal Challengers Bangalore,Virat Kohli,48,42,114.3,5,2,0
+103,2017,Royal Challengers Bangalore,AB de Villiers,31,19,163.2,4,1,0
+103,2017,Royal Challengers Bangalore,Glenn Maxwell,42,28,150.0,4,2,1
+104,2017,Rajasthan Royals,Jos Buttler,22,11,200.0,1,1,0
+104,2017,Rajasthan Royals,Sanju Samson,52,31,167.7,6,2,0
+104,2017,Rajasthan Royals,Shimron Hetmyer,0,1,0.0,0,0,0
+104,2017,Chennai Super Kings,MS Dhoni,38,24,158.3,5,1,0
+104,2017,Chennai Super Kings,Faf du Plessis,34,20,170.0,3,1,1
+104,2017,Chennai Super Kings,Ruturaj Gaikwad,0,1,0.0,0,0,0
+105,2017,Sunrisers Hyderabad,David Warner,30,21,142.9,3,1,0
+105,2017,Sunrisers Hyderabad,Kane Williamson,65,56,116.1,6,3,0
+105,2017,Sunrisers Hyderabad,Nicholas Pooran,35,24,145.8,2,2,1
+105,2017,Chennai Super Kings,MS Dhoni,25,17,147.1,4,1,1
+105,2017,Chennai Super Kings,Faf du Plessis,46,34,135.3,2,2,1
+105,2017,Chennai Super Kings,Ruturaj Gaikwad,30,26,115.4,5,2,0
+106,2017,Punjab Kings,KL Rahul,54,40,135.0,6,3,0
+106,2017,Punjab Kings,Mayank Agarwal,20,10,200.0,2,1,0
+106,2017,Punjab Kings,Liam Livingstone,58,37,156.8,6,3,0
+106,2017,Delhi Capitals,Rishabh Pant,39,24,162.5,5,1,0
+106,2017,Delhi Capitals,Shikhar Dhawan,36,29,124.1,3,2,0
+106,2017,Delhi Capitals,Prithvi Shaw,18,14,128.6,2,0,0
+107,2017,Punjab Kings,KL Rahul,38,22,172.7,4,1,0
+107,2017,Punjab Kings,Mayank Agarwal,68,40,170.0,7,2,1
+107,2017,Punjab Kings,Liam Livingstone,24,11,218.2,2,2,0
+107,2017,Rajasthan Royals,Jos Buttler,59,46,128.3,6,3,1
+107,2017,Rajasthan Royals,Sanju Samson,39,28,139.3,4,1,0
+107,2017,Rajasthan Royals,Shimron Hetmyer,34,20,170.0,4,2,0
+108,2017,Chennai Super Kings,MS Dhoni,26,19,136.8,2,1,0
+108,2017,Chennai Super Kings,Faf du Plessis,45,34,132.4,5,1,0
+108,2017,Chennai Super Kings,Ruturaj Gaikwad,37,25,148.0,5,2,0
+108,2017,Sunrisers Hyderabad,David Warner,25,19,131.6,3,1,0
+108,2017,Sunrisers Hyderabad,Kane Williamson,4,3,133.3,0,0,0
+108,2017,Sunrisers Hyderabad,Nicholas Pooran,0,1,0.0,1,0,1
+109,2017,Royal Challengers Bangalore,Virat Kohli,6,3,200.0,0,0,0
+109,2017,Royal Challengers Bangalore,AB de Villiers,53,35,151.4,6,3,0
+109,2017,Royal Challengers Bangalore,Glenn Maxwell,31,16,193.8,4,1,0
+109,2017,Mumbai Indians,Rohit Sharma,24,17,141.2,4,2,0
+109,2017,Mumbai Indians,Ishan Kishan,29,19,152.6,3,2,1
+109,2017,Mumbai Indians,Suryakumar Yadav,29,17,170.6,1,2,0
+110,2017,Delhi Capitals,Rishabh Pant,28,22,127.3,2,1,0
+110,2017,Delhi Capitals,Shikhar Dhawan,35,21,166.7,2,1,0
+110,2017,Delhi Capitals,Prithvi Shaw,27,18,150.0,4,1,0
+110,2017,Sunrisers Hyderabad,David Warner,45,31,145.2,5,3,1
+110,2017,Sunrisers Hyderabad,Kane Williamson,34,25,136.0,4,1,0
+110,2017,Sunrisers Hyderabad,Nicholas Pooran,16,10,160.0,0,0,0
+111,2017,Punjab Kings,KL Rahul,20,17,117.6,2,0,0
+111,2017,Punjab Kings,Mayank Agarwal,18,13,138.5,2,0,0
+111,2017,Punjab Kings,Liam Livingstone,32,16,200.0,3,2,0
+111,2017,Sunrisers Hyderabad,David Warner,52,34,152.9,5,3,0
+111,2017,Sunrisers Hyderabad,Kane Williamson,17,16,106.2,2,0,0
+111,2017,Sunrisers Hyderabad,Nicholas Pooran,30,21,142.9,3,1,0
+112,2017,Kolkata Knight Riders,Andre Russell,47,24,195.8,7,3,0
+112,2017,Kolkata Knight Riders,Shubman Gill,32,25,128.0,4,1,0
+112,2017,Kolkata Knight Riders,Venkatesh Iyer,39,18,216.7,5,3,0
+112,2017,Sunrisers Hyderabad,David Warner,30,20,150.0,3,1,0
+112,2017,Sunrisers Hyderabad,Kane Williamson,42,30,140.0,5,1,0
+112,2017,Sunrisers Hyderabad,Nicholas Pooran,35,24,145.8,3,1,0
+113,2018,Chennai Super Kings,MS Dhoni,25,16,156.2,3,2,1
+113,2018,Chennai Super Kings,Faf du Plessis,41,34,120.6,5,2,0
+113,2018,Chennai Super Kings,Ruturaj Gaikwad,21,18,116.7,1,0,1
+113,2018,Kolkata Knight Riders,Andre Russell,25,10,250.0,4,1,0
+113,2018,Kolkata Knight Riders,Shubman Gill,37,29,127.6,4,2,0
+113,2018,Kolkata Knight Riders,Venkatesh Iyer,43,25,172.0,5,2,0
+114,2018,Mumbai Indians,Rohit Sharma,43,24,179.2,6,2,0
+114,2018,Mumbai Indians,Ishan Kishan,55,46,119.6,8,3,0
+114,2018,Mumbai Indians,Suryakumar Yadav,38,19,200.0,5,2,0
+114,2018,Kolkata Knight Riders,Andre Russell,14,8,175.0,1,2,0
+114,2018,Kolkata Knight Riders,Shubman Gill,10,7,142.9,1,1,0
+114,2018,Kolkata Knight Riders,Venkatesh Iyer,50,37,135.1,6,2,0
+115,2018,Chennai Super Kings,MS Dhoni,53,34,155.9,5,3,0
+115,2018,Chennai Super Kings,Faf du Plessis,47,38,123.7,6,2,0
+115,2018,Chennai Super Kings,Ruturaj Gaikwad,50,39,128.2,7,2,0
+115,2018,Delhi Capitals,Rishabh Pant,43,26,165.4,5,2,0
+115,2018,Delhi Capitals,Shikhar Dhawan,24,22,109.1,2,0,1
+115,2018,Delhi Capitals,Prithvi Shaw,22,15,146.7,3,1,0
+116,2018,Kolkata Knight Riders,Andre Russell,30,18,166.7,4,2,0
+116,2018,Kolkata Knight Riders,Shubman Gill,40,29,137.9,4,2,0
+116,2018,Kolkata Knight Riders,Venkatesh Iyer,24,18,133.3,4,0,1
+116,2018,Royal Challengers Bangalore,Virat Kohli,45,37,121.6,4,2,0
+116,2018,Royal Challengers Bangalore,AB de Villiers,46,25,184.0,7,2,0
+116,2018,Royal Challengers Bangalore,Glenn Maxwell,22,13,169.2,4,1,0
+117,2018,Chennai Super Kings,MS Dhoni,53,37,143.2,7,3,1
+117,2018,Chennai Super Kings,Faf du Plessis,20,14,142.9,1,1,0
+117,2018,Chennai Super Kings,Ruturaj Gaikwad,41,31,132.3,5,2,1
+117,2018,Royal Challengers Bangalore,Virat Kohli,57,42,135.7,7,4,0
+117,2018,Royal Challengers Bangalore,AB de Villiers,24,15,160.0,2,1,0
+117,2018,Royal Challengers Bangalore,Glenn Maxwell,25,16,156.2,2,0,0
+118,2018,Royal Challengers Bangalore,Virat Kohli,51,38,134.2,6,2,0
+118,2018,Royal Challengers Bangalore,AB de Villiers,36,26,138.5,4,2,0
+118,2018,Royal Challengers Bangalore,Glenn Maxwell,13,9,144.4,0,0,0
+118,2018,Rajasthan Royals,Jos Buttler,31,20,155.0,4,1,0
+118,2018,Rajasthan Royals,Sanju Samson,33,21,157.1,4,1,0
+118,2018,Rajasthan Royals,Shimron Hetmyer,0,1,0.0,0,0,0
+119,2018,Royal Challengers Bangalore,Virat Kohli,52,39,133.3,6,2,0
+119,2018,Royal Challengers Bangalore,AB de Villiers,42,29,144.8,5,1,0
+119,2018,Royal Challengers Bangalore,Glenn Maxwell,45,30,150.0,3,2,1
+119,2018,Punjab Kings,KL Rahul,73,57,128.1,10,3,1
+119,2018,Punjab Kings,Mayank Agarwal,35,23,152.2,5,2,1
+119,2018,Punjab Kings,Liam Livingstone,24,15,160.0,1,0,0
+120,2018,Punjab Kings,KL Rahul,40,22,181.8,4,2,0
+120,2018,Punjab Kings,Mayank Agarwal,47,30,156.7,7,2,0
+120,2018,Punjab Kings,Liam Livingstone,22,13,169.2,3,1,0
+120,2018,Sunrisers Hyderabad,David Warner,25,20,125.0,4,1,0
+120,2018,Sunrisers Hyderabad,Kane Williamson,42,39,107.7,5,2,0
+120,2018,Sunrisers Hyderabad,Nicholas Pooran,26,16,162.5,2,1,0
+121,2018,Kolkata Knight Riders,Andre Russell,24,11,218.2,3,2,1
+121,2018,Kolkata Knight Riders,Shubman Gill,37,30,123.3,5,1,0
+121,2018,Kolkata Knight Riders,Venkatesh Iyer,30,21,142.9,3,2,0
+121,2018,Chennai Super Kings,MS Dhoni,36,25,144.0,2,1,0
+121,2018,Chennai Super Kings,Faf du Plessis,32,26,123.1,5,1,0
+121,2018,Chennai Super Kings,Ruturaj Gaikwad,18,15,120.0,2,0,1
+122,2018,Chennai Super Kings,MS Dhoni,0,1,0.0,0,0,0
+122,2018,Chennai Super Kings,Faf du Plessis,45,32,140.6,5,2,0
+122,2018,Chennai Super Kings,Ruturaj Gaikwad,63,51,123.5,8,3,0
+122,2018,Royal Challengers Bangalore,Virat Kohli,50,39,128.2,6,3,1
+122,2018,Royal Challengers Bangalore,AB de Villiers,38,20,190.0,5,2,0
+122,2018,Royal Challengers Bangalore,Glenn Maxwell,26,16,162.5,3,2,0
+123,2018,Delhi Capitals,Rishabh Pant,15,11,136.4,2,0,0
+123,2018,Delhi Capitals,Shikhar Dhawan,38,31,122.6,4,2,0
+123,2018,Delhi Capitals,Prithvi Shaw,30,21,142.9,2,1,0
+123,2018,Rajasthan Royals,Jos Buttler,43,28,153.6,5,2,0
+123,2018,Rajasthan Royals,Sanju Samson,47,39,120.5,4,1,0
+123,2018,Rajasthan Royals,Shimron Hetmyer,50,35,142.9,5,2,0
+124,2018,Royal Challengers Bangalore,Virat Kohli,62,42,147.6,8,2,1
+124,2018,Royal Challengers Bangalore,AB de Villiers,36,19,189.5,4,2,0
+124,2018,Royal Challengers Bangalore,Glenn Maxwell,25,15,166.7,2,1,0
+124,2018,Punjab Kings,KL Rahul,36,27,133.3,3,1,0
+124,2018,Punjab Kings,Mayank Agarwal,41,29,141.4,4,3,1
+124,2018,Punjab Kings,Liam Livingstone,36,17,211.8,3,1,0
+125,2018,Chennai Super Kings,MS Dhoni,24,15,160.0,2,0,0
+125,2018,Chennai Super Kings,Faf du Plessis,53,33,160.6,5,4,0
+125,2018,Chennai Super Kings,Ruturaj Gaikwad,21,16,131.2,2,1,0
+125,2018,Kolkata Knight Riders,Andre Russell,35,20,175.0,3,2,0
+125,2018,Kolkata Knight Riders,Shubman Gill,44,35,125.7,6,3,1
+125,2018,Kolkata Knight Riders,Venkatesh Iyer,39,29,134.5,5,1,0
+126,2018,Mumbai Indians,Rohit Sharma,28,22,127.3,4,2,0
+126,2018,Mumbai Indians,Ishan Kishan,30,18,166.7,3,1,0
+126,2018,Mumbai Indians,Suryakumar Yadav,25,14,178.6,4,0,0
+126,2018,Kolkata Knight Riders,Andre Russell,26,16,162.5,2,2,1
+126,2018,Kolkata Knight Riders,Shubman Gill,57,47,121.3,7,3,0
+126,2018,Kolkata Knight Riders,Venkatesh Iyer,21,15,140.0,4,1,0
+127,2018,Delhi Capitals,Rishabh Pant,23,15,153.3,3,1,0
+127,2018,Delhi Capitals,Shikhar Dhawan,56,44,127.3,6,3,0
+127,2018,Delhi Capitals,Prithvi Shaw,46,39,117.9,4,2,1
+127,2018,Rajasthan Royals,Jos Buttler,31,23,134.8,5,1,0
+127,2018,Rajasthan Royals,Sanju Samson,56,37,151.4,7,2,1
+127,2018,Rajasthan Royals,Shimron Hetmyer,27,14,192.9,1,1,0
+128,2018,Royal Challengers Bangalore,Virat Kohli,51,39,130.8,6,3,0
+128,2018,Royal Challengers Bangalore,AB de Villiers,54,31,174.2,7,1,0
+128,2018,Royal Challengers Bangalore,Glenn Maxwell,27,14,192.9,3,1,0
+128,2018,Delhi Capitals,Rishabh Pant,22,12,183.3,2,1,0
+128,2018,Delhi Capitals,Shikhar Dhawan,43,36,119.4,6,2,1
+128,2018,Delhi Capitals,Prithvi Shaw,34,23,147.8,5,1,1
+129,2018,Punjab Kings,KL Rahul,25,18,138.9,2,1,0
+129,2018,Punjab Kings,Mayank Agarwal,48,39,123.1,5,2,0
+129,2018,Punjab Kings,Liam Livingstone,6,3,200.0,1,0,0
+129,2018,Delhi Capitals,Rishabh Pant,47,32,146.9,8,2,0
+129,2018,Delhi Capitals,Shikhar Dhawan,38,33,115.2,3,1,0
+129,2018,Delhi Capitals,Prithvi Shaw,14,8,175.0,0,1,0
+130,2018,Punjab Kings,KL Rahul,68,62,109.7,8,3,0
+130,2018,Punjab Kings,Mayank Agarwal,60,40,150.0,7,3,0
+130,2018,Punjab Kings,Liam Livingstone,57,31,183.9,7,2,0
+130,2018,Rajasthan Royals,Jos Buttler,23,14,164.3,1,0,0
+130,2018,Rajasthan Royals,Sanju Samson,37,28,132.1,5,2,0
+130,2018,Rajasthan Royals,Shimron Hetmyer,23,15,153.3,1,0,0
+131,2018,Mumbai Indians,Rohit Sharma,12,7,171.4,1,0,0
+131,2018,Mumbai Indians,Ishan Kishan,61,45,135.6,6,3,0
+131,2018,Mumbai Indians,Suryakumar Yadav,15,9,166.7,1,0,1
+131,2018,Punjab Kings,KL Rahul,41,30,136.7,4,1,0
+131,2018,Punjab Kings,Mayank Agarwal,72,54,133.3,8,4,0
+131,2018,Punjab Kings,Liam Livingstone,43,25,172.0,4,3,0
+132,2018,Rajasthan Royals,Jos Buttler,64,48,133.3,8,3,0
+132,2018,Rajasthan Royals,Sanju Samson,41,27,151.9,5,2,0
+132,2018,Rajasthan Royals,Shimron Hetmyer,0,1,0.0,0,0,0
+132,2018,Sunrisers Hyderabad,David Warner,33,22,150.0,3,1,0
+132,2018,Sunrisers Hyderabad,Kane Williamson,29,23,126.1,3,2,0
+132,2018,Sunrisers Hyderabad,Nicholas Pooran,36,22,163.6,3,2,0
+133,2018,Sunrisers Hyderabad,David Warner,47,33,142.4,7,2,0
+133,2018,Sunrisers Hyderabad,Kane Williamson,0,1,0.0,0,0,0
+133,2018,Sunrisers Hyderabad,Nicholas Pooran,16,9,177.8,3,1,0
+133,2018,Punjab Kings,KL Rahul,16,13,123.1,0,1,1
+133,2018,Punjab Kings,Mayank Agarwal,51,32,159.4,5,2,0
+133,2018,Punjab Kings,Liam Livingstone,17,8,212.5,2,1,0
+134,2018,Mumbai Indians,Rohit Sharma,37,26,142.3,4,1,0
+134,2018,Mumbai Indians,Ishan Kishan,55,39,141.0,6,3,1
+134,2018,Mumbai Indians,Suryakumar Yadav,27,19,142.1,5,2,0
+134,2018,Sunrisers Hyderabad,David Warner,15,9,166.7,1,0,0
+134,2018,Sunrisers Hyderabad,Kane Williamson,28,24,116.7,3,2,1
+134,2018,Sunrisers Hyderabad,Nicholas Pooran,30,20,150.0,2,1,0
+135,2018,Royal Challengers Bangalore,Virat Kohli,46,36,127.8,5,3,0
+135,2018,Royal Challengers Bangalore,AB de Villiers,35,24,145.8,4,1,0
+135,2018,Royal Challengers Bangalore,Glenn Maxwell,31,19,163.2,4,1,1
+135,2018,Mumbai Indians,Rohit Sharma,17,13,130.8,0,1,0
+135,2018,Mumbai Indians,Ishan Kishan,49,36,136.1,6,3,0
+135,2018,Mumbai Indians,Suryakumar Yadav,0,1,0.0,0,0,0
+136,2018,Royal Challengers Bangalore,Virat Kohli,21,18,116.7,3,1,0
+136,2018,Royal Challengers Bangalore,AB de Villiers,0,1,0.0,1,0,0
+136,2018,Royal Challengers Bangalore,Glenn Maxwell,22,14,157.1,3,0,1
+136,2018,Sunrisers Hyderabad,David Warner,48,32,150.0,5,3,0
+136,2018,Sunrisers Hyderabad,Kane Williamson,43,39,110.3,3,2,0
+136,2018,Sunrisers Hyderabad,Nicholas Pooran,26,17,152.9,2,1,0
+137,2018,Royal Challengers Bangalore,Virat Kohli,43,32,134.4,5,2,0
+137,2018,Royal Challengers Bangalore,AB de Villiers,44,31,141.9,5,2,0
+137,2018,Royal Challengers Bangalore,Glenn Maxwell,23,13,176.9,3,1,0
+137,2018,Sunrisers Hyderabad,David Warner,54,41,131.7,5,3,0
+137,2018,Sunrisers Hyderabad,Kane Williamson,4,3,133.3,0,0,1
+137,2018,Sunrisers Hyderabad,Nicholas Pooran,34,21,161.9,4,1,0
+138,2018,Sunrisers Hyderabad,David Warner,57,43,132.6,7,4,0
+138,2018,Sunrisers Hyderabad,Kane Williamson,45,44,102.3,4,1,0
+138,2018,Sunrisers Hyderabad,Nicholas Pooran,34,23,147.8,5,2,0
+138,2018,Mumbai Indians,Rohit Sharma,77,54,142.6,7,4,0
+138,2018,Mumbai Indians,Ishan Kishan,61,43,141.9,5,3,0
+138,2018,Mumbai Indians,Suryakumar Yadav,54,25,216.0,6,4,1
+139,2018,Delhi Capitals,Rishabh Pant,28,15,186.7,4,2,0
+139,2018,Delhi Capitals,Shikhar Dhawan,50,40,125.0,5,2,0
+139,2018,Delhi Capitals,Prithvi Shaw,22,18,122.2,2,1,0
+139,2018,Kolkata Knight Riders,Andre Russell,28,17,164.7,2,1,0
+139,2018,Kolkata Knight Riders,Shubman Gill,33,27,122.2,4,1,0
+139,2018,Kolkata Knight Riders,Venkatesh Iyer,7,5,140.0,0,0,0
+140,2018,Punjab Kings,KL Rahul,72,53,135.8,9,3,0
+140,2018,Punjab Kings,Mayank Agarwal,34,29,117.2,4,2,0
+140,2018,Punjab Kings,Liam Livingstone,22,11,200.0,2,1,0
+140,2018,Sunrisers Hyderabad,David Warner,38,31,122.6,3,2,0
+140,2018,Sunrisers Hyderabad,Kane Williamson,39,36,108.3,4,2,0
+140,2018,Sunrisers Hyderabad,Nicholas Pooran,46,31,148.4,4,3,0
+141,2018,Kolkata Knight Riders,Andre Russell,15,7,214.3,1,1,0
+141,2018,Kolkata Knight Riders,Shubman Gill,13,9,144.4,2,0,0
+141,2018,Kolkata Knight Riders,Venkatesh Iyer,35,27,129.6,5,2,0
+141,2018,Sunrisers Hyderabad,David Warner,45,35,128.6,5,2,0
+141,2018,Sunrisers Hyderabad,Kane Williamson,40,28,142.9,3,3,0
+141,2018,Sunrisers Hyderabad,Nicholas Pooran,28,19,147.4,1,1,0
+142,2018,Rajasthan Royals,Jos Buttler,50,35,142.9,6,2,0
+142,2018,Rajasthan Royals,Sanju Samson,50,36,138.9,8,2,0
+142,2018,Rajasthan Royals,Shimron Hetmyer,20,12,166.7,2,1,0
+142,2018,Punjab Kings,KL Rahul,44,29,151.7,4,2,0
+142,2018,Punjab Kings,Mayank Agarwal,32,22,145.5,3,2,0
+142,2018,Punjab Kings,Liam Livingstone,41,23,178.3,6,2,1
+143,2018,Punjab Kings,KL Rahul,40,26,153.8,6,2,1
+143,2018,Punjab Kings,Mayank Agarwal,54,47,114.9,6,3,0
+143,2018,Punjab Kings,Liam Livingstone,2,1,200.0,0,0,0
+143,2018,Chennai Super Kings,MS Dhoni,30,22,136.4,3,0,0
+143,2018,Chennai Super Kings,Faf du Plessis,36,28,128.6,3,2,1
+143,2018,Chennai Super Kings,Ruturaj Gaikwad,50,33,151.5,6,1,1
+144,2018,Sunrisers Hyderabad,David Warner,57,38,150.0,6,3,0
+144,2018,Sunrisers Hyderabad,Kane Williamson,21,15,140.0,2,0,0
+144,2018,Sunrisers Hyderabad,Nicholas Pooran,22,15,146.7,2,0,0
+144,2018,Royal Challengers Bangalore,Virat Kohli,37,25,148.0,4,1,0
+144,2018,Royal Challengers Bangalore,AB de Villiers,41,24,170.8,6,3,0
+144,2018,Royal Challengers Bangalore,Glenn Maxwell,34,19,178.9,4,2,0
+145,2018,Kolkata Knight Riders,Andre Russell,33,15,220.0,3,1,0
+145,2018,Kolkata Knight Riders,Shubman Gill,36,31,116.1,4,1,0
+145,2018,Kolkata Knight Riders,Venkatesh Iyer,20,12,166.7,0,1,0
+145,2018,Rajasthan Royals,Jos Buttler,20,13,153.8,3,1,0
+145,2018,Rajasthan Royals,Sanju Samson,41,29,141.4,4,2,0
+145,2018,Rajasthan Royals,Shimron Hetmyer,25,14,178.6,2,2,0
+146,2018,Mumbai Indians,Rohit Sharma,23,17,135.3,3,1,0
+146,2018,Mumbai Indians,Ishan Kishan,40,22,181.8,5,2,0
+146,2018,Mumbai Indians,Suryakumar Yadav,45,27,166.7,6,2,0
+146,2018,Kolkata Knight Riders,Andre Russell,24,15,160.0,2,2,0
+146,2018,Kolkata Knight Riders,Shubman Gill,57,35,162.9,4,3,0
+146,2018,Kolkata Knight Riders,Venkatesh Iyer,35,28,125.0,2,1,0
+147,2018,Chennai Super Kings,MS Dhoni,23,16,143.8,2,0,0
+147,2018,Chennai Super Kings,Faf du Plessis,29,20,145.0,4,1,0
+147,2018,Chennai Super Kings,Ruturaj Gaikwad,64,48,133.3,7,4,0
+147,2018,Rajasthan Royals,Jos Buttler,66,42,157.1,10,4,0
+147,2018,Rajasthan Royals,Sanju Samson,29,23,126.1,4,0,0
+147,2018,Rajasthan Royals,Shimron Hetmyer,9,6,150.0,2,1,0
+148,2018,Chennai Super Kings,MS Dhoni,19,14,135.7,1,0,0
+148,2018,Chennai Super Kings,Faf du Plessis,73,44,165.9,7,5,0
+148,2018,Chennai Super Kings,Ruturaj Gaikwad,43,34,126.5,6,2,1
+148,2018,Kolkata Knight Riders,Andre Russell,12,8,150.0,1,0,0
+148,2018,Kolkata Knight Riders,Shubman Gill,57,45,126.7,7,4,0
+148,2018,Kolkata Knight Riders,Venkatesh Iyer,16,11,145.5,1,1,0
+149,2018,Kolkata Knight Riders,Andre Russell,39,22,177.3,4,2,1
+149,2018,Kolkata Knight Riders,Shubman Gill,54,40,135.0,7,3,0
+149,2018,Kolkata Knight Riders,Venkatesh Iyer,35,23,152.2,4,2,0
+149,2018,Chennai Super Kings,MS Dhoni,39,29,134.5,4,1,0
+149,2018,Chennai Super Kings,Faf du Plessis,27,19,142.1,2,1,1
+149,2018,Chennai Super Kings,Ruturaj Gaikwad,59,42,140.5,4,4,0
+150,2018,Punjab Kings,KL Rahul,55,41,134.1,7,3,1
+150,2018,Punjab Kings,Mayank Agarwal,45,31,145.2,5,2,0
+150,2018,Punjab Kings,Liam Livingstone,6,3,200.0,0,0,0
+150,2018,Royal Challengers Bangalore,Virat Kohli,75,56,133.9,9,4,0
+150,2018,Royal Challengers Bangalore,AB de Villiers,23,15,153.3,1,0,0
+150,2018,Royal Challengers Bangalore,Glenn Maxwell,0,1,0.0,2,0,0
+151,2018,Sunrisers Hyderabad,David Warner,53,39,135.9,4,2,0
+151,2018,Sunrisers Hyderabad,Kane Williamson,20,16,125.0,4,1,0
+151,2018,Sunrisers Hyderabad,Nicholas Pooran,31,21,147.6,3,1,0
+151,2018,Royal Challengers Bangalore,Virat Kohli,22,15,146.7,3,0,0
+151,2018,Royal Challengers Bangalore,AB de Villiers,60,40,150.0,7,3,0
+151,2018,Royal Challengers Bangalore,Glenn Maxwell,30,20,150.0,3,1,1
+152,2018,Kolkata Knight Riders,Andre Russell,14,8,175.0,1,0,0
+152,2018,Kolkata Knight Riders,Shubman Gill,15,12,125.0,2,0,0
+152,2018,Kolkata Knight Riders,Venkatesh Iyer,0,1,0.0,1,0,0
+152,2018,Punjab Kings,KL Rahul,43,37,116.2,5,3,0
+152,2018,Punjab Kings,Mayank Agarwal,31,19,163.2,5,2,0
+152,2018,Punjab Kings,Liam Livingstone,24,14,171.4,4,1,0
+153,2018,Royal Challengers Bangalore,Virat Kohli,34,24,141.7,2,2,0
+153,2018,Royal Challengers Bangalore,AB de Villiers,40,29,137.9,5,1,1
+153,2018,Royal Challengers Bangalore,Glenn Maxwell,40,25,160.0,4,2,0
+153,2018,Punjab Kings,KL Rahul,78,56,139.3,9,5,1
+153,2018,Punjab Kings,Mayank Agarwal,19,12,158.3,1,1,0
+153,2018,Punjab Kings,Liam Livingstone,30,20,150.0,3,1,0
+154,2018,Delhi Capitals,Rishabh Pant,24,15,160.0,4,0,0
+154,2018,Delhi Capitals,Shikhar Dhawan,35,33,106.1,2,1,0
+154,2018,Delhi Capitals,Prithvi Shaw,47,32,146.9,5,2,1
+154,2018,Chennai Super Kings,MS Dhoni,40,31,129.0,5,2,0
+154,2018,Chennai Super Kings,Faf du Plessis,59,49,120.4,7,1,0
+154,2018,Chennai Super Kings,Ruturaj Gaikwad,48,38,126.3,5,3,0
+155,2018,Sunrisers Hyderabad,David Warner,33,26,126.9,3,2,0
+155,2018,Sunrisers Hyderabad,Kane Williamson,33,23,143.5,2,1,0
+155,2018,Sunrisers Hyderabad,Nicholas Pooran,36,22,163.6,3,2,1
+155,2018,Punjab Kings,KL Rahul,42,29,144.8,3,2,0
+155,2018,Punjab Kings,Mayank Agarwal,18,10,180.0,2,1,0
+155,2018,Punjab Kings,Liam Livingstone,25,16,156.2,1,0,0
+156,2018,Kolkata Knight Riders,Andre Russell,15,7,214.3,2,0,1
+156,2018,Kolkata Knight Riders,Shubman Gill,20,18,111.1,2,1,0
+156,2018,Kolkata Knight Riders,Venkatesh Iyer,41,29,141.4,6,1,1
+156,2018,Chennai Super Kings,MS Dhoni,3,2,150.0,0,0,0
+156,2018,Chennai Super Kings,Faf du Plessis,29,24,120.8,4,1,0
+156,2018,Chennai Super Kings,Ruturaj Gaikwad,56,43,130.2,9,2,0
+157,2018,Punjab Kings,KL Rahul,49,39,125.6,3,2,1
+157,2018,Punjab Kings,Mayank Agarwal,31,23,134.8,4,0,0
+157,2018,Punjab Kings,Liam Livingstone,52,30,173.3,6,3,0
+157,2018,Chennai Super Kings,MS Dhoni,55,43,127.9,7,3,0
+157,2018,Chennai Super Kings,Faf du Plessis,28,19,147.4,2,1,0
+157,2018,Chennai Super Kings,Ruturaj Gaikwad,18,14,128.6,4,0,0
+158,2018,Mumbai Indians,Rohit Sharma,17,12,141.7,1,0,0
+158,2018,Mumbai Indians,Ishan Kishan,85,64,132.8,9,4,0
+158,2018,Mumbai Indians,Suryakumar Yadav,55,31,177.4,9,3,0
+158,2018,Sunrisers Hyderabad,David Warner,56,35,160.0,5,3,1
+158,2018,Sunrisers Hyderabad,Kane Williamson,37,32,115.6,3,1,1
+158,2018,Sunrisers Hyderabad,Nicholas Pooran,22,13,169.2,1,1,0
+159,2018,Punjab Kings,KL Rahul,37,28,132.1,4,2,0
+159,2018,Punjab Kings,Mayank Agarwal,39,28,139.3,6,2,0
+159,2018,Punjab Kings,Liam Livingstone,33,18,183.3,3,2,0
+159,2018,Kolkata Knight Riders,Andre Russell,45,22,204.5,5,3,0
+159,2018,Kolkata Knight Riders,Shubman Gill,48,28,171.4,4,2,0
+159,2018,Kolkata Knight Riders,Venkatesh Iyer,29,19,152.6,1,2,1
+160,2018,Mumbai Indians,Rohit Sharma,63,58,108.6,7,3,0
+160,2018,Mumbai Indians,Ishan Kishan,29,21,138.1,4,2,0
+160,2018,Mumbai Indians,Suryakumar Yadav,47,27,174.1,6,3,0
+160,2018,Delhi Capitals,Rishabh Pant,42,28,150.0,5,2,0
+160,2018,Delhi Capitals,Shikhar Dhawan,42,35,120.0,4,3,0
+160,2018,Delhi Capitals,Prithvi Shaw,26,17,152.9,3,1,1
+161,2018,Sunrisers Hyderabad,David Warner,46,27,170.4,6,2,0
+161,2018,Sunrisers Hyderabad,Kane Williamson,40,32,125.0,3,1,0
+161,2018,Sunrisers Hyderabad,Nicholas Pooran,29,20,145.0,2,1,0
+161,2018,Delhi Capitals,Rishabh Pant,32,20,160.0,2,1,0
+161,2018,Delhi Capitals,Shikhar Dhawan,33,30,110.0,4,2,0
+161,2018,Delhi Capitals,Prithvi Shaw,27,18,150.0,2,1,0
+162,2018,Delhi Capitals,Rishabh Pant,28,19,147.4,2,2,0
+162,2018,Delhi Capitals,Shikhar Dhawan,29,20,145.0,3,2,0
+162,2018,Delhi Capitals,Prithvi Shaw,27,19,142.1,3,1,0
+162,2018,Punjab Kings,KL Rahul,24,16,150.0,2,2,0
+162,2018,Punjab Kings,Mayank Agarwal,29,20,145.0,2,2,0
+162,2018,Punjab Kings,Liam Livingstone,65,33,197.0,7,3,0
+163,2018,Chennai Super Kings,MS Dhoni,43,26,165.4,4,2,0
+163,2018,Chennai Super Kings,Faf du Plessis,10,7,142.9,0,0,0
+163,2018,Chennai Super Kings,Ruturaj Gaikwad,54,48,112.5,6,3,0
+163,2018,Rajasthan Royals,Jos Buttler,60,37,162.2,6,3,0
+163,2018,Rajasthan Royals,Sanju Samson,22,13,169.2,3,2,0
+163,2018,Rajasthan Royals,Shimron Hetmyer,20,13,153.8,2,1,0
+164,2018,Rajasthan Royals,Jos Buttler,49,33,148.5,6,3,0
+164,2018,Rajasthan Royals,Sanju Samson,53,37,143.2,7,3,0
+164,2018,Rajasthan Royals,Shimron Hetmyer,41,26,157.7,2,2,0
+164,2018,Punjab Kings,KL Rahul,31,22,140.9,2,1,0
+164,2018,Punjab Kings,Mayank Agarwal,2,1,200.0,0,0,0
+164,2018,Punjab Kings,Liam Livingstone,39,22,177.3,4,1,0
+165,2018,Royal Challengers Bangalore,Virat Kohli,39,28,139.3,7,2,0
+165,2018,Royal Challengers Bangalore,AB de Villiers,58,42,138.1,6,2,0
+165,2018,Royal Challengers Bangalore,Glenn Maxwell,27,18,150.0,3,1,0
+165,2018,Sunrisers Hyderabad,David Warner,52,35,148.6,7,2,0
+165,2018,Sunrisers Hyderabad,Kane Williamson,29,26,111.5,4,1,0
+165,2018,Sunrisers Hyderabad,Nicholas Pooran,30,18,166.7,2,2,0
+166,2018,Rajasthan Royals,Jos Buttler,25,17,147.1,3,1,0
+166,2018,Rajasthan Royals,Sanju Samson,53,40,132.5,7,3,0
+166,2018,Rajasthan Royals,Shimron Hetmyer,62,33,187.9,8,4,0
+166,2018,Kolkata Knight Riders,Andre Russell,43,25,172.0,6,2,0
+166,2018,Kolkata Knight Riders,Shubman Gill,39,31,125.8,5,1,0
+166,2018,Kolkata Knight Riders,Venkatesh Iyer,35,22,159.1,3,2,0
+167,2018,Royal Challengers Bangalore,Virat Kohli,43,37,116.2,5,2,0
+167,2018,Royal Challengers Bangalore,AB de Villiers,29,17,170.6,3,1,0
+167,2018,Royal Challengers Bangalore,Glenn Maxwell,22,14,157.1,2,1,0
+167,2018,Rajasthan Royals,Jos Buttler,56,40,140.0,6,2,0
+167,2018,Rajasthan Royals,Sanju Samson,42,28,150.0,4,2,0
+167,2018,Rajasthan Royals,Shimron Hetmyer,0,1,0.0,0,0,0
+168,2018,Punjab Kings,KL Rahul,51,40,127.5,6,3,0
+168,2018,Punjab Kings,Mayank Agarwal,28,20,140.0,3,2,0
+168,2018,Punjab Kings,Liam Livingstone,50,33,151.5,7,2,0
+168,2018,Chennai Super Kings,MS Dhoni,24,18,133.3,4,1,0
+168,2018,Chennai Super Kings,Faf du Plessis,25,16,156.2,3,2,0
+168,2018,Chennai Super Kings,Ruturaj Gaikwad,47,35,134.3,6,2,1
+169,2019,Kolkata Knight Riders,Andre Russell,27,14,192.9,4,0,0
+169,2019,Kolkata Knight Riders,Shubman Gill,38,27,140.7,6,1,0
+169,2019,Kolkata Knight Riders,Venkatesh Iyer,43,25,172.0,3,3,0
+169,2019,Chennai Super Kings,MS Dhoni,43,25,172.0,4,2,0
+169,2019,Chennai Super Kings,Faf du Plessis,25,19,131.6,3,1,0
+169,2019,Chennai Super Kings,Ruturaj Gaikwad,48,37,129.7,5,2,0
+170,2019,Royal Challengers Bangalore,Virat Kohli,20,12,166.7,2,1,0
+170,2019,Royal Challengers Bangalore,AB de Villiers,62,37,167.6,6,3,0
+170,2019,Royal Challengers Bangalore,Glenn Maxwell,34,18,188.9,5,2,0
+170,2019,Sunrisers Hyderabad,David Warner,42,30,140.0,6,1,0
+170,2019,Sunrisers Hyderabad,Kane Williamson,35,29,120.7,2,2,0
+170,2019,Sunrisers Hyderabad,Nicholas Pooran,23,14,164.3,2,2,0
+171,2019,Chennai Super Kings,MS Dhoni,26,18,144.4,2,1,0
+171,2019,Chennai Super Kings,Faf du Plessis,50,44,113.6,6,2,0
+171,2019,Chennai Super Kings,Ruturaj Gaikwad,21,16,131.2,1,1,0
+171,2019,Kolkata Knight Riders,Andre Russell,28,14,200.0,3,1,0
+171,2019,Kolkata Knight Riders,Shubman Gill,43,37,116.2,3,2,0
+171,2019,Kolkata Knight Riders,Venkatesh Iyer,53,45,117.8,6,3,0
+172,2019,Mumbai Indians,Rohit Sharma,39,26,150.0,4,2,0
+172,2019,Mumbai Indians,Ishan Kishan,60,38,157.9,7,3,0
+172,2019,Mumbai Indians,Suryakumar Yadav,39,21,185.7,4,2,0
+172,2019,Delhi Capitals,Rishabh Pant,30,17,176.5,4,2,0
+172,2019,Delhi Capitals,Shikhar Dhawan,37,24,154.2,4,2,1
+172,2019,Delhi Capitals,Prithvi Shaw,37,22,168.2,5,2,0
+173,2019,Kolkata Knight Riders,Andre Russell,31,16,193.8,5,2,0
+173,2019,Kolkata Knight Riders,Shubman Gill,49,34,144.1,5,2,0
+173,2019,Kolkata Knight Riders,Venkatesh Iyer,34,22,154.5,5,2,0
+173,2019,Chennai Super Kings,MS Dhoni,42,34,123.5,4,3,0
+173,2019,Chennai Super Kings,Faf du Plessis,57,42,135.7,5,2,0
+173,2019,Chennai Super Kings,Ruturaj Gaikwad,66,46,143.5,6,3,0
+174,2019,Mumbai Indians,Rohit Sharma,47,39,120.5,5,2,0
+174,2019,Mumbai Indians,Ishan Kishan,36,23,156.5,4,2,0
+174,2019,Mumbai Indians,Suryakumar Yadav,47,28,167.9,6,3,0
+174,2019,Kolkata Knight Riders,Andre Russell,10,6,166.7,2,0,0
+174,2019,Kolkata Knight Riders,Shubman Gill,29,20,145.0,3,1,0
+174,2019,Kolkata Knight Riders,Venkatesh Iyer,26,20,130.0,3,2,0
+175,2019,Sunrisers Hyderabad,David Warner,82,59,139.0,10,5,1
+175,2019,Sunrisers Hyderabad,Kane Williamson,33,30,110.0,1,1,0
+175,2019,Sunrisers Hyderabad,Nicholas Pooran,31,21,147.6,4,2,0
+175,2019,Royal Challengers Bangalore,Virat Kohli,42,36,116.7,4,2,1
+175,2019,Royal Challengers Bangalore,AB de Villiers,27,16,168.8,2,2,0
+175,2019,Royal Challengers Bangalore,Glenn Maxwell,30,18,166.7,3,2,0
+176,2019,Chennai Super Kings,MS Dhoni,13,9,144.4,2,0,0
+176,2019,Chennai Super Kings,Faf du Plessis,32,27,118.5,3,2,0
+176,2019,Chennai Super Kings,Ruturaj Gaikwad,36,27,133.3,4,2,0
+176,2019,Sunrisers Hyderabad,David Warner,11,7,157.1,2,0,0
+176,2019,Sunrisers Hyderabad,Kane Williamson,44,37,118.9,4,1,0
+176,2019,Sunrisers Hyderabad,Nicholas Pooran,24,19,126.3,3,1,0
+177,2019,Punjab Kings,KL Rahul,59,38,155.3,5,2,0
+177,2019,Punjab Kings,Mayank Agarwal,38,24,158.3,3,2,0
+177,2019,Punjab Kings,Liam Livingstone,41,22,186.4,5,2,1
+177,2019,Kolkata Knight Riders,Andre Russell,39,22,177.3,4,1,1
+177,2019,Kolkata Knight Riders,Shubman Gill,21,15,140.0,2,1,0
+177,2019,Kolkata Knight Riders,Venkatesh Iyer,51,30,170.0,5,3,0
+178,2019,Delhi Capitals,Rishabh Pant,25,15,166.7,0,0,0
+178,2019,Delhi Capitals,Shikhar Dhawan,62,55,112.7,6,4,0
+178,2019,Delhi Capitals,Prithvi Shaw,2,1,200.0,0,0,0
+178,2019,Rajasthan Royals,Jos Buttler,44,26,169.2,4,1,0
+178,2019,Rajasthan Royals,Sanju Samson,24,15,160.0,3,0,0
+178,2019,Rajasthan Royals,Shimron Hetmyer,10,6,166.7,2,0,0
+179,2019,Punjab Kings,KL Rahul,27,18,150.0,3,1,0
+179,2019,Punjab Kings,Mayank Agarwal,17,12,141.7,3,1,0
+179,2019,Punjab Kings,Liam Livingstone,47,25,188.0,7,1,0
+179,2019,Chennai Super Kings,MS Dhoni,38,27,140.7,3,1,0
+179,2019,Chennai Super Kings,Faf du Plessis,60,45,133.3,7,3,0
+179,2019,Chennai Super Kings,Ruturaj Gaikwad,40,28,142.9,4,2,0
+180,2019,Mumbai Indians,Rohit Sharma,41,30,136.7,6,1,0
+180,2019,Mumbai Indians,Ishan Kishan,63,40,157.5,7,4,0
+180,2019,Mumbai Indians,Suryakumar Yadav,29,18,161.1,2,1,0
+180,2019,Punjab Kings,KL Rahul,84,56,150.0,10,5,0
+180,2019,Punjab Kings,Mayank Agarwal,22,16,137.5,3,1,0
+180,2019,Punjab Kings,Liam Livingstone,18,11,163.6,1,0,0
+181,2019,Delhi Capitals,Rishabh Pant,63,43,146.5,6,3,0
+181,2019,Delhi Capitals,Shikhar Dhawan,29,26,111.5,2,1,0
+181,2019,Delhi Capitals,Prithvi Shaw,23,17,135.3,3,1,0
+181,2019,Kolkata Knight Riders,Andre Russell,39,23,169.6,5,2,0
+181,2019,Kolkata Knight Riders,Shubman Gill,30,22,136.4,4,2,0
+181,2019,Kolkata Knight Riders,Venkatesh Iyer,3,2,150.0,0,0,0
+182,2019,Kolkata Knight Riders,Andre Russell,18,9,200.0,3,0,0
+182,2019,Kolkata Knight Riders,Shubman Gill,26,21,123.8,5,1,1
+182,2019,Kolkata Knight Riders,Venkatesh Iyer,54,35,154.3,7,2,0
+182,2019,Punjab Kings,KL Rahul,36,27,133.3,3,1,0
+182,2019,Punjab Kings,Mayank Agarwal,48,37,129.7,7,2,0
+182,2019,Punjab Kings,Liam Livingstone,34,18,188.9,5,2,0
+183,2019,Kolkata Knight Riders,Andre Russell,57,36,158.3,5,3,0
+183,2019,Kolkata Knight Riders,Shubman Gill,18,14,128.6,2,1,0
+183,2019,Kolkata Knight Riders,Venkatesh Iyer,16,13,123.1,1,1,0
+183,2019,Royal Challengers Bangalore,Virat Kohli,66,50,132.0,8,4,0
+183,2019,Royal Challengers Bangalore,AB de Villiers,75,41,182.9,8,4,0
+183,2019,Royal Challengers Bangalore,Glenn Maxwell,27,20,135.0,1,1,0
+184,2019,Rajasthan Royals,Jos Buttler,32,19,168.4,5,1,0
+184,2019,Rajasthan Royals,Sanju Samson,9,7,128.6,1,1,0
+184,2019,Rajasthan Royals,Shimron Hetmyer,19,11,172.7,2,0,0
+184,2019,Royal Challengers Bangalore,Virat Kohli,46,39,117.9,4,2,0
+184,2019,Royal Challengers Bangalore,AB de Villiers,54,38,142.1,3,3,0
+184,2019,Royal Challengers Bangalore,Glenn Maxwell,8,5,160.0,2,0,0
+185,2019,Delhi Capitals,Rishabh Pant,5,3,166.7,0,0,1
+185,2019,Delhi Capitals,Shikhar Dhawan,23,15,153.3,0,0,0
+185,2019,Delhi Capitals,Prithvi Shaw,23,17,135.3,2,1,0
+185,2019,Chennai Super Kings,MS Dhoni,5,3,166.7,1,1,0
+185,2019,Chennai Super Kings,Faf du Plessis,39,30,130.0,4,2,0
+185,2019,Chennai Super Kings,Ruturaj Gaikwad,31,23,134.8,5,1,1
+186,2019,Mumbai Indians,Rohit Sharma,54,41,131.7,6,4,0
+186,2019,Mumbai Indians,Ishan Kishan,18,11,163.6,1,0,0
+186,2019,Mumbai Indians,Suryakumar Yadav,33,21,157.1,5,1,1
+186,2019,Royal Challengers Bangalore,Virat Kohli,70,58,120.7,7,4,1
+186,2019,Royal Challengers Bangalore,AB de Villiers,50,28,178.6,5,3,0
+186,2019,Royal Challengers Bangalore,Glenn Maxwell,48,29,165.5,5,2,1
+187,2019,Rajasthan Royals,Jos Buttler,23,15,153.3,3,1,0
+187,2019,Rajasthan Royals,Sanju Samson,32,21,152.4,1,2,1
+187,2019,Rajasthan Royals,Shimron Hetmyer,29,18,161.1,3,2,0
+187,2019,Kolkata Knight Riders,Andre Russell,30,20,150.0,2,1,0
+187,2019,Kolkata Knight Riders,Shubman Gill,31,24,129.2,5,2,0
+187,2019,Kolkata Knight Riders,Venkatesh Iyer,31,23,134.8,3,1,0
+188,2019,Punjab Kings,KL Rahul,26,19,136.8,4,1,1
+188,2019,Punjab Kings,Mayank Agarwal,18,9,200.0,1,1,0
+188,2019,Punjab Kings,Liam Livingstone,36,24,150.0,3,2,0
+188,2019,Royal Challengers Bangalore,Virat Kohli,68,57,119.3,6,4,0
+188,2019,Royal Challengers Bangalore,AB de Villiers,25,17,147.1,2,0,0
+188,2019,Royal Challengers Bangalore,Glenn Maxwell,27,18,150.0,3,1,0
+189,2019,Chennai Super Kings,MS Dhoni,15,8,187.5,2,1,0
+189,2019,Chennai Super Kings,Faf du Plessis,54,41,131.7,6,3,0
+189,2019,Chennai Super Kings,Ruturaj Gaikwad,26,17,152.9,2,1,0
+189,2019,Rajasthan Royals,Jos Buttler,31,19,163.2,3,1,0
+189,2019,Rajasthan Royals,Sanju Samson,50,36,138.9,4,2,0
+189,2019,Rajasthan Royals,Shimron Hetmyer,44,32,137.5,7,2,0
+190,2019,Sunrisers Hyderabad,David Warner,18,14,128.6,2,0,0
+190,2019,Sunrisers Hyderabad,Kane Williamson,37,31,119.4,3,2,0
+190,2019,Sunrisers Hyderabad,Nicholas Pooran,39,23,169.6,4,2,0
+190,2019,Kolkata Knight Riders,Andre Russell,0,1,0.0,0,0,0
+190,2019,Kolkata Knight Riders,Shubman Gill,45,35,128.6,4,2,0
+190,2019,Kolkata Knight Riders,Venkatesh Iyer,36,24,150.0,5,2,0
+191,2019,Kolkata Knight Riders,Andre Russell,42,21,200.0,5,2,0
+191,2019,Kolkata Knight Riders,Shubman Gill,47,32,146.9,5,2,0
+191,2019,Kolkata Knight Riders,Venkatesh Iyer,21,15,140.0,0,1,0
+191,2019,Punjab Kings,KL Rahul,20,14,142.9,3,2,0
+191,2019,Punjab Kings,Mayank Agarwal,41,32,128.1,4,2,0
+191,2019,Punjab Kings,Liam Livingstone,24,13,184.6,2,0,0
+192,2019,Sunrisers Hyderabad,David Warner,52,34,152.9,6,3,1
+192,2019,Sunrisers Hyderabad,Kane Williamson,13,12,108.3,2,0,0
+192,2019,Sunrisers Hyderabad,Nicholas Pooran,17,11,154.5,2,1,0
+192,2019,Royal Challengers Bangalore,Virat Kohli,34,23,147.8,2,2,0
+192,2019,Royal Challengers Bangalore,AB de Villiers,18,11,163.6,2,1,0
+192,2019,Royal Challengers Bangalore,Glenn Maxwell,47,35,134.3,4,2,0
+193,2019,Mumbai Indians,Rohit Sharma,74,59,125.4,8,4,0
+193,2019,Mumbai Indians,Ishan Kishan,46,37,124.3,5,2,0
+193,2019,Mumbai Indians,Suryakumar Yadav,19,11,172.7,2,1,0
+193,2019,Royal Challengers Bangalore,Virat Kohli,32,23,139.1,4,1,0
+193,2019,Royal Challengers Bangalore,AB de Villiers,72,44,163.6,10,3,1
+193,2019,Royal Challengers Bangalore,Glenn Maxwell,29,18,161.1,3,1,0
+194,2019,Royal Challengers Bangalore,Virat Kohli,50,37,135.1,5,3,0
+194,2019,Royal Challengers Bangalore,AB de Villiers,45,26,173.1,6,1,0
+194,2019,Royal Challengers Bangalore,Glenn Maxwell,36,23,156.5,5,0,0
+194,2019,Punjab Kings,KL Rahul,37,25,148.0,5,1,0
+194,2019,Punjab Kings,Mayank Agarwal,40,26,153.8,6,2,0
+194,2019,Punjab Kings,Liam Livingstone,27,18,150.0,3,1,0
+195,2019,Royal Challengers Bangalore,Virat Kohli,47,33,142.4,7,2,0
+195,2019,Royal Challengers Bangalore,AB de Villiers,15,7,214.3,1,1,0
+195,2019,Royal Challengers Bangalore,Glenn Maxwell,17,10,170.0,1,1,0
+195,2019,Delhi Capitals,Rishabh Pant,44,28,157.1,5,1,0
+195,2019,Delhi Capitals,Shikhar Dhawan,56,50,112.0,7,3,0
+195,2019,Delhi Capitals,Prithvi Shaw,8,6,133.3,1,0,0
+196,2019,Chennai Super Kings,MS Dhoni,35,26,134.6,3,1,0
+196,2019,Chennai Super Kings,Faf du Plessis,32,25,128.0,5,1,0
+196,2019,Chennai Super Kings,Ruturaj Gaikwad,38,24,158.3,4,2,1
+196,2019,Delhi Capitals,Rishabh Pant,50,31,161.3,7,3,1
+196,2019,Delhi Capitals,Shikhar Dhawan,39,32,121.9,6,2,0
+196,2019,Delhi Capitals,Prithvi Shaw,22,15,146.7,3,1,0
+197,2019,Punjab Kings,KL Rahul,34,23,147.8,3,1,0
+197,2019,Punjab Kings,Mayank Agarwal,22,15,146.7,2,1,0
+197,2019,Punjab Kings,Liam Livingstone,62,33,187.9,7,4,0
+197,2019,Chennai Super Kings,MS Dhoni,51,31,164.5,4,2,0
+197,2019,Chennai Super Kings,Faf du Plessis,22,16,137.5,3,0,0
+197,2019,Chennai Super Kings,Ruturaj Gaikwad,49,35,140.0,5,2,0
+198,2019,Mumbai Indians,Rohit Sharma,23,16,143.8,1,1,1
+198,2019,Mumbai Indians,Ishan Kishan,28,15,186.7,2,1,0
+198,2019,Mumbai Indians,Suryakumar Yadav,49,32,153.1,4,3,0
+198,2019,Rajasthan Royals,Jos Buttler,49,26,188.5,5,3,1
+198,2019,Rajasthan Royals,Sanju Samson,21,14,150.0,4,1,0
+198,2019,Rajasthan Royals,Shimron Hetmyer,12,8,150.0,0,1,0
+199,2019,Chennai Super Kings,MS Dhoni,41,24,170.8,3,2,0
+199,2019,Chennai Super Kings,Faf du Plessis,43,28,153.6,5,3,0
+199,2019,Chennai Super Kings,Ruturaj Gaikwad,39,28,139.3,6,2,0
+199,2019,Rajasthan Royals,Jos Buttler,42,24,175.0,4,2,0
+199,2019,Rajasthan Royals,Sanju Samson,29,22,131.8,3,1,0
+199,2019,Rajasthan Royals,Shimron Hetmyer,0,1,0.0,2,0,0
+200,2019,Mumbai Indians,Rohit Sharma,49,30,163.3,5,2,0
+200,2019,Mumbai Indians,Ishan Kishan,19,13,146.2,1,1,0
+200,2019,Mumbai Indians,Suryakumar Yadav,18,11,163.6,3,0,0
+200,2019,Sunrisers Hyderabad,David Warner,59,41,143.9,5,3,0
+200,2019,Sunrisers Hyderabad,Kane Williamson,20,15,133.3,1,1,0
+200,2019,Sunrisers Hyderabad,Nicholas Pooran,29,19,152.6,3,1,1
+201,2019,Chennai Super Kings,MS Dhoni,13,8,162.5,0,0,0
+201,2019,Chennai Super Kings,Faf du Plessis,42,27,155.6,5,3,0
+201,2019,Chennai Super Kings,Ruturaj Gaikwad,49,38,128.9,5,3,0
+201,2019,Mumbai Indians,Rohit Sharma,25,20,125.0,1,2,0
+201,2019,Mumbai Indians,Ishan Kishan,34,22,154.5,3,1,0
+201,2019,Mumbai Indians,Suryakumar Yadav,29,15,193.3,4,1,0
+202,2019,Sunrisers Hyderabad,David Warner,50,40,125.0,5,2,0
+202,2019,Sunrisers Hyderabad,Kane Williamson,39,34,114.7,5,3,0
+202,2019,Sunrisers Hyderabad,Nicholas Pooran,34,25,136.0,3,2,0
+202,2019,Royal Challengers Bangalore,Virat Kohli,51,35,145.7,4,2,0
+202,2019,Royal Challengers Bangalore,AB de Villiers,25,20,125.0,2,0,0
+202,2019,Royal Challengers Bangalore,Glenn Maxwell,53,29,182.8,6,3,0
+203,2019,Royal Challengers Bangalore,Virat Kohli,54,37,145.9,5,3,0
+203,2019,Royal Challengers Bangalore,AB de Villiers,33,17,194.1,3,1,0
+203,2019,Royal Challengers Bangalore,Glenn Maxwell,48,28,171.4,7,2,0
+203,2019,Rajasthan Royals,Jos Buttler,55,37,148.6,6,2,0
+203,2019,Rajasthan Royals,Sanju Samson,55,35,157.1,7,4,0
+203,2019,Rajasthan Royals,Shimron Hetmyer,21,14,150.0,1,1,0
+204,2019,Kolkata Knight Riders,Andre Russell,37,20,185.0,4,1,0
+204,2019,Kolkata Knight Riders,Shubman Gill,46,31,148.4,6,2,0
+204,2019,Kolkata Knight Riders,Venkatesh Iyer,29,26,111.5,1,2,0
+204,2019,Mumbai Indians,Rohit Sharma,46,33,139.4,3,2,0
+204,2019,Mumbai Indians,Ishan Kishan,46,33,139.4,4,2,0
+204,2019,Mumbai Indians,Suryakumar Yadav,33,21,157.1,4,1,0
+205,2019,Punjab Kings,KL Rahul,40,23,173.9,4,2,0
+205,2019,Punjab Kings,Mayank Agarwal,31,21,147.6,2,2,1
+205,2019,Punjab Kings,Liam Livingstone,25,12,208.3,0,0,0
+205,2019,Rajasthan Royals,Jos Buttler,19,13,146.2,2,0,0
+205,2019,Rajasthan Royals,Sanju Samson,15,9,166.7,2,1,0
+205,2019,Rajasthan Royals,Shimron Hetmyer,37,25,148.0,3,2,0
+206,2019,Mumbai Indians,Rohit Sharma,36,28,128.6,5,3,0
+206,2019,Mumbai Indians,Ishan Kishan,23,18,127.8,3,1,0
+206,2019,Mumbai Indians,Suryakumar Yadav,39,20,195.0,3,2,1
+206,2019,Sunrisers Hyderabad,David Warner,35,25,140.0,4,2,0
+206,2019,Sunrisers Hyderabad,Kane Williamson,35,26,134.6,3,1,0
+206,2019,Sunrisers Hyderabad,Nicholas Pooran,46,29,158.6,3,2,0
+207,2019,Delhi Capitals,Rishabh Pant,19,11,172.7,1,1,0
+207,2019,Delhi Capitals,Shikhar Dhawan,0,1,0.0,0,0,0
+207,2019,Delhi Capitals,Prithvi Shaw,6,4,150.0,0,0,0
+207,2019,Kolkata Knight Riders,Andre Russell,7,4,175.0,1,0,1
+207,2019,Kolkata Knight Riders,Shubman Gill,47,29,162.1,6,3,0
+207,2019,Kolkata Knight Riders,Venkatesh Iyer,52,37,140.5,5,2,0
+208,2019,Rajasthan Royals,Jos Buttler,36,27,133.3,4,2,0
+208,2019,Rajasthan Royals,Sanju Samson,17,12,141.7,2,0,0
+208,2019,Rajasthan Royals,Shimron Hetmyer,44,28,157.1,3,3,0
+208,2019,Delhi Capitals,Rishabh Pant,12,8,150.0,1,0,0
+208,2019,Delhi Capitals,Shikhar Dhawan,39,30,130.0,6,1,0
+208,2019,Delhi Capitals,Prithvi Shaw,17,11,154.5,2,0,0
+209,2019,Chennai Super Kings,MS Dhoni,12,8,150.0,1,0,0
+209,2019,Chennai Super Kings,Faf du Plessis,35,25,140.0,4,2,0
+209,2019,Chennai Super Kings,Ruturaj Gaikwad,21,14,150.0,3,1,0
+209,2019,Punjab Kings,KL Rahul,32,23,139.1,1,2,0
+209,2019,Punjab Kings,Mayank Agarwal,35,26,134.6,6,1,1
+209,2019,Punjab Kings,Liam Livingstone,36,21,171.4,4,1,0
+210,2019,Kolkata Knight Riders,Andre Russell,42,24,175.0,6,2,0
+210,2019,Kolkata Knight Riders,Shubman Gill,40,31,129.0,3,2,1
+210,2019,Kolkata Knight Riders,Venkatesh Iyer,23,15,153.3,1,1,1
+210,2019,Punjab Kings,KL Rahul,63,40,157.5,7,3,0
+210,2019,Punjab Kings,Mayank Agarwal,42,32,131.2,4,2,0
+210,2019,Punjab Kings,Liam Livingstone,19,12,158.3,2,0,0
+211,2019,Delhi Capitals,Rishabh Pant,27,19,142.1,2,1,1
+211,2019,Delhi Capitals,Shikhar Dhawan,42,31,135.5,4,1,0
+211,2019,Delhi Capitals,Prithvi Shaw,42,28,150.0,2,2,0
+211,2019,Punjab Kings,KL Rahul,47,33,142.4,4,2,0
+211,2019,Punjab Kings,Mayank Agarwal,9,7,128.6,2,0,0
+211,2019,Punjab Kings,Liam Livingstone,38,19,200.0,3,2,0
+212,2019,Chennai Super Kings,MS Dhoni,30,21,142.9,5,1,0
+212,2019,Chennai Super Kings,Faf du Plessis,39,30,130.0,4,2,0
+212,2019,Chennai Super Kings,Ruturaj Gaikwad,30,20,150.0,4,2,1
+212,2019,Royal Challengers Bangalore,Virat Kohli,16,13,123.1,1,0,0
+212,2019,Royal Challengers Bangalore,AB de Villiers,12,6,200.0,2,0,0
+212,2019,Royal Challengers Bangalore,Glenn Maxwell,53,31,171.0,5,3,0
+213,2019,Delhi Capitals,Rishabh Pant,62,40,155.0,6,3,1
+213,2019,Delhi Capitals,Shikhar Dhawan,49,46,106.5,7,2,0
+213,2019,Delhi Capitals,Prithvi Shaw,47,22,213.6,7,3,0
+213,2019,Royal Challengers Bangalore,Virat Kohli,49,39,125.6,7,3,0
+213,2019,Royal Challengers Bangalore,AB de Villiers,26,18,144.4,3,1,0
+213,2019,Royal Challengers Bangalore,Glenn Maxwell,20,12,166.7,2,1,0
+214,2019,Punjab Kings,KL Rahul,54,43,125.6,5,4,0
+214,2019,Punjab Kings,Mayank Agarwal,46,35,131.4,6,3,0
+214,2019,Punjab Kings,Liam Livingstone,27,17,158.8,2,1,0
+214,2019,Sunrisers Hyderabad,David Warner,48,32,150.0,5,2,0
+214,2019,Sunrisers Hyderabad,Kane Williamson,36,24,150.0,4,1,0
+214,2019,Sunrisers Hyderabad,Nicholas Pooran,26,18,144.4,2,1,1
+215,2019,Delhi Capitals,Rishabh Pant,40,26,153.8,4,1,1
+215,2019,Delhi Capitals,Shikhar Dhawan,60,45,133.3,7,4,0
+215,2019,Delhi Capitals,Prithvi Shaw,77,55,140.0,8,5,0
+215,2019,Royal Challengers Bangalore,Virat Kohli,55,46,119.6,8,3,0
+215,2019,Royal Challengers Bangalore,AB de Villiers,32,20,160.0,3,1,0
+215,2019,Royal Challengers Bangalore,Glenn Maxwell,29,18,161.1,2,1,0
+216,2019,Punjab Kings,KL Rahul,46,34,135.3,4,1,0
+216,2019,Punjab Kings,Mayank Agarwal,31,21,147.6,2,1,0
+216,2019,Punjab Kings,Liam Livingstone,30,15,200.0,2,1,1
+216,2019,Chennai Super Kings,MS Dhoni,22,17,129.4,2,1,1
+216,2019,Chennai Super Kings,Faf du Plessis,36,31,116.1,2,2,0
+216,2019,Chennai Super Kings,Ruturaj Gaikwad,16,12,133.3,2,0,0
+217,2019,Mumbai Indians,Rohit Sharma,35,21,166.7,3,2,0
+217,2019,Mumbai Indians,Ishan Kishan,38,24,158.3,3,2,0
+217,2019,Mumbai Indians,Suryakumar Yadav,51,37,137.8,5,2,0
+217,2019,Chennai Super Kings,MS Dhoni,0,1,0.0,0,0,0
+217,2019,Chennai Super Kings,Faf du Plessis,10,6,166.7,2,0,0
+217,2019,Chennai Super Kings,Ruturaj Gaikwad,48,35,137.1,4,2,0
+218,2019,Sunrisers Hyderabad,David Warner,48,33,145.5,5,3,0
+218,2019,Sunrisers Hyderabad,Kane Williamson,22,16,137.5,2,0,1
+218,2019,Sunrisers Hyderabad,Nicholas Pooran,19,12,158.3,1,1,0
+218,2019,Delhi Capitals,Rishabh Pant,54,39,138.5,5,3,1
+218,2019,Delhi Capitals,Shikhar Dhawan,38,29,131.0,5,2,0
+218,2019,Delhi Capitals,Prithvi Shaw,43,28,153.6,6,2,0
+219,2019,Rajasthan Royals,Jos Buttler,21,15,140.0,2,1,0
+219,2019,Rajasthan Royals,Sanju Samson,17,12,141.7,1,0,0
+219,2019,Rajasthan Royals,Shimron Hetmyer,64,42,152.4,9,4,0
+219,2019,Mumbai Indians,Rohit Sharma,50,42,119.0,4,2,0
+219,2019,Mumbai Indians,Ishan Kishan,17,13,130.8,0,0,0
+219,2019,Mumbai Indians,Suryakumar Yadav,43,27,159.3,4,1,1
+220,2019,Sunrisers Hyderabad,David Warner,38,26,146.2,5,1,0
+220,2019,Sunrisers Hyderabad,Kane Williamson,43,39,110.3,7,2,0
+220,2019,Sunrisers Hyderabad,Nicholas Pooran,37,26,142.3,4,3,0
+220,2019,Kolkata Knight Riders,Andre Russell,29,15,193.3,2,1,0
+220,2019,Kolkata Knight Riders,Shubman Gill,9,7,128.6,0,0,0
+220,2019,Kolkata Knight Riders,Venkatesh Iyer,15,9,166.7,1,0,0
+221,2019,Delhi Capitals,Rishabh Pant,28,17,164.7,3,1,0
+221,2019,Delhi Capitals,Shikhar Dhawan,29,23,126.1,4,1,1
+221,2019,Delhi Capitals,Prithvi Shaw,22,15,146.7,1,1,0
+221,2019,Mumbai Indians,Rohit Sharma,23,16,143.8,2,1,0
+221,2019,Mumbai Indians,Ishan Kishan,35,27,129.6,2,3,0
+221,2019,Mumbai Indians,Suryakumar Yadav,36,20,180.0,4,1,0
+222,2019,Sunrisers Hyderabad,David Warner,38,29,131.0,4,2,0
+222,2019,Sunrisers Hyderabad,Kane Williamson,20,16,125.0,0,0,0
+222,2019,Sunrisers Hyderabad,Nicholas Pooran,18,10,180.0,4,1,0
+222,2019,Rajasthan Royals,Jos Buttler,33,17,194.1,3,2,0
+222,2019,Rajasthan Royals,Sanju Samson,43,32,134.4,6,2,0
+222,2019,Rajasthan Royals,Shimron Hetmyer,6,4,150.0,1,0,0
+223,2019,Royal Challengers Bangalore,Virat Kohli,52,44,118.2,6,1,0
+223,2019,Royal Challengers Bangalore,AB de Villiers,22,16,137.5,0,0,1
+223,2019,Royal Challengers Bangalore,Glenn Maxwell,2,1,200.0,0,0,1
+223,2019,Kolkata Knight Riders,Andre Russell,50,27,185.2,5,2,0
+223,2019,Kolkata Knight Riders,Shubman Gill,17,12,141.7,3,1,0
+223,2019,Kolkata Knight Riders,Venkatesh Iyer,7,5,140.0,1,0,0
+224,2019,Kolkata Knight Riders,Andre Russell,22,10,220.0,4,0,0
+224,2019,Kolkata Knight Riders,Shubman Gill,31,24,129.2,3,2,1
+224,2019,Kolkata Knight Riders,Venkatesh Iyer,24,18,133.3,1,2,0
+224,2019,Royal Challengers Bangalore,Virat Kohli,29,18,161.1,4,1,0
+224,2019,Royal Challengers Bangalore,AB de Villiers,39,22,177.3,5,1,1
+224,2019,Royal Challengers Bangalore,Glenn Maxwell,39,20,195.0,5,1,1
+225,2020,Royal Challengers Bangalore,Virat Kohli,32,23,139.1,4,1,0
+225,2020,Royal Challengers Bangalore,AB de Villiers,38,25,152.0,4,2,0
+225,2020,Royal Challengers Bangalore,Glenn Maxwell,41,28,146.4,3,2,0
+225,2020,Sunrisers Hyderabad,David Warner,68,51,133.3,6,4,0
+225,2020,Sunrisers Hyderabad,Kane Williamson,41,34,120.6,4,2,0
+225,2020,Sunrisers Hyderabad,Nicholas Pooran,2,1,200.0,1,0,0
+226,2020,Mumbai Indians,Rohit Sharma,55,42,131.0,6,3,0
+226,2020,Mumbai Indians,Ishan Kishan,56,37,151.4,5,3,1
+226,2020,Mumbai Indians,Suryakumar Yadav,21,13,161.5,4,1,0
+226,2020,Kolkata Knight Riders,Andre Russell,28,17,164.7,2,1,0
+226,2020,Kolkata Knight Riders,Shubman Gill,47,34,138.2,5,2,1
+226,2020,Kolkata Knight Riders,Venkatesh Iyer,26,20,130.0,2,2,0
+227,2020,Kolkata Knight Riders,Andre Russell,27,11,245.5,3,1,1
+227,2020,Kolkata Knight Riders,Shubman Gill,34,28,121.4,3,2,0
+227,2020,Kolkata Knight Riders,Venkatesh Iyer,26,15,173.3,2,1,1
+227,2020,Rajasthan Royals,Jos Buttler,33,21,157.1,5,1,0
+227,2020,Rajasthan Royals,Sanju Samson,22,15,146.7,2,1,0
+227,2020,Rajasthan Royals,Shimron Hetmyer,32,18,177.8,2,1,0
+228,2020,Mumbai Indians,Rohit Sharma,49,39,125.6,7,3,1
+228,2020,Mumbai Indians,Ishan Kishan,71,52,136.5,7,3,0
+228,2020,Mumbai Indians,Suryakumar Yadav,55,32,171.9,5,2,0
+228,2020,Rajasthan Royals,Jos Buttler,31,20,155.0,5,2,0
+228,2020,Rajasthan Royals,Sanju Samson,34,28,121.4,2,1,0
+228,2020,Rajasthan Royals,Shimron Hetmyer,44,25,176.0,4,2,0
+229,2020,Chennai Super Kings,MS Dhoni,1,1,100.0,0,0,0
+229,2020,Chennai Super Kings,Faf du Plessis,10,8,125.0,0,0,1
+229,2020,Chennai Super Kings,Ruturaj Gaikwad,37,28,132.1,3,1,0
+229,2020,Rajasthan Royals,Jos Buttler,33,23,143.5,3,1,0
+229,2020,Rajasthan Royals,Sanju Samson,42,32,131.2,5,2,0
+229,2020,Rajasthan Royals,Shimron Hetmyer,0,1,0.0,2,0,0
+230,2020,Chennai Super Kings,MS Dhoni,44,31,141.9,4,3,0
+230,2020,Chennai Super Kings,Faf du Plessis,26,18,144.4,1,1,1
+230,2020,Chennai Super Kings,Ruturaj Gaikwad,57,41,139.0,6,2,0
+230,2020,Punjab Kings,KL Rahul,55,45,122.2,6,3,0
+230,2020,Punjab Kings,Mayank Agarwal,51,35,145.7,7,3,0
+230,2020,Punjab Kings,Liam Livingstone,35,21,166.7,4,1,0
+231,2020,Rajasthan Royals,Jos Buttler,53,32,165.6,7,3,0
+231,2020,Rajasthan Royals,Sanju Samson,40,23,173.9,3,2,0
+231,2020,Rajasthan Royals,Shimron Hetmyer,17,10,170.0,2,1,0
+231,2020,Kolkata Knight Riders,Andre Russell,46,20,230.0,6,2,1
+231,2020,Kolkata Knight Riders,Shubman Gill,69,52,132.7,8,4,0
+231,2020,Kolkata Knight Riders,Venkatesh Iyer,42,30,140.0,3,2,0
+232,2020,Kolkata Knight Riders,Andre Russell,30,17,176.5,2,1,0
+232,2020,Kolkata Knight Riders,Shubman Gill,27,22,122.7,1,1,0
+232,2020,Kolkata Knight Riders,Venkatesh Iyer,61,45,135.6,6,3,0
+232,2020,Punjab Kings,KL Rahul,44,30,146.7,4,2,0
+232,2020,Punjab Kings,Mayank Agarwal,30,19,157.9,4,2,0
+232,2020,Punjab Kings,Liam Livingstone,35,19,184.2,4,2,0
+233,2020,Punjab Kings,KL Rahul,43,32,134.4,5,1,0
+233,2020,Punjab Kings,Mayank Agarwal,17,12,141.7,1,1,0
+233,2020,Punjab Kings,Liam Livingstone,38,25,152.0,4,2,0
+233,2020,Rajasthan Royals,Jos Buttler,28,18,155.6,2,1,0
+233,2020,Rajasthan Royals,Sanju Samson,42,23,182.6,5,2,0
+233,2020,Rajasthan Royals,Shimron Hetmyer,47,27,174.1,4,3,0
+234,2020,Kolkata Knight Riders,Andre Russell,29,18,161.1,3,1,0
+234,2020,Kolkata Knight Riders,Shubman Gill,59,58,101.7,7,3,0
+234,2020,Kolkata Knight Riders,Venkatesh Iyer,28,19,147.4,3,1,0
+234,2020,Chennai Super Kings,MS Dhoni,17,12,141.7,1,0,0
+234,2020,Chennai Super Kings,Faf du Plessis,38,31,122.6,4,3,0
+234,2020,Chennai Super Kings,Ruturaj Gaikwad,50,41,122.0,5,2,0
+235,2020,Rajasthan Royals,Jos Buttler,37,23,160.9,3,1,1
+235,2020,Rajasthan Royals,Sanju Samson,37,25,148.0,5,2,0
+235,2020,Rajasthan Royals,Shimron Hetmyer,22,13,169.2,1,1,0
+235,2020,Delhi Capitals,Rishabh Pant,22,12,183.3,2,1,0
+235,2020,Delhi Capitals,Shikhar Dhawan,11,7,157.1,1,0,0
+235,2020,Delhi Capitals,Prithvi Shaw,0,1,0.0,0,0,0
+236,2020,Punjab Kings,KL Rahul,22,17,129.4,2,1,0
+236,2020,Punjab Kings,Mayank Agarwal,29,22,131.8,3,0,0
+236,2020,Punjab Kings,Liam Livingstone,55,35,157.1,7,3,0
+236,2020,Sunrisers Hyderabad,David Warner,54,36,150.0,5,3,0
+236,2020,Sunrisers Hyderabad,Kane Williamson,70,52,134.6,7,3,0
+236,2020,Sunrisers Hyderabad,Nicholas Pooran,51,33,154.5,6,2,0
+237,2020,Kolkata Knight Riders,Andre Russell,17,10,170.0,1,1,1
+237,2020,Kolkata Knight Riders,Shubman Gill,62,46,134.8,6,3,0
+237,2020,Kolkata Knight Riders,Venkatesh Iyer,33,18,183.3,2,1,0
+237,2020,Rajasthan Royals,Jos Buttler,20,12,166.7,2,0,0
+237,2020,Rajasthan Royals,Sanju Samson,39,27,144.4,4,3,0
+237,2020,Rajasthan Royals,Shimron Hetmyer,12,8,150.0,1,1,0
+238,2020,Rajasthan Royals,Jos Buttler,66,39,169.2,6,3,0
+238,2020,Rajasthan Royals,Sanju Samson,40,27,148.1,4,3,0
+238,2020,Rajasthan Royals,Shimron Hetmyer,21,13,161.5,1,0,0
+238,2020,Kolkata Knight Riders,Andre Russell,31,17,182.4,3,2,1
+238,2020,Kolkata Knight Riders,Shubman Gill,38,27,140.7,3,2,0
+238,2020,Kolkata Knight Riders,Venkatesh Iyer,36,26,138.5,4,2,1
+239,2020,Chennai Super Kings,MS Dhoni,10,6,166.7,1,0,0
+239,2020,Chennai Super Kings,Faf du Plessis,0,1,0.0,0,0,1
+239,2020,Chennai Super Kings,Ruturaj Gaikwad,32,23,139.1,3,2,0
+239,2020,Mumbai Indians,Rohit Sharma,49,43,114.0,6,2,0
+239,2020,Mumbai Indians,Ishan Kishan,5,3,166.7,1,0,0
+239,2020,Mumbai Indians,Suryakumar Yadav,21,14,150.0,3,1,1
+240,2020,Royal Challengers Bangalore,Virat Kohli,21,15,140.0,3,1,0
+240,2020,Royal Challengers Bangalore,AB de Villiers,35,18,194.4,4,2,0
+240,2020,Royal Challengers Bangalore,Glenn Maxwell,28,17,164.7,4,1,1
+240,2020,Punjab Kings,KL Rahul,47,29,162.1,6,2,0
+240,2020,Punjab Kings,Mayank Agarwal,30,20,150.0,2,1,0
+240,2020,Punjab Kings,Liam Livingstone,30,20,150.0,2,1,0
+241,2020,Punjab Kings,KL Rahul,58,44,131.8,5,3,0
+241,2020,Punjab Kings,Mayank Agarwal,42,35,120.0,4,2,0
+241,2020,Punjab Kings,Liam Livingstone,66,48,137.5,7,3,0
+241,2020,Mumbai Indians,Rohit Sharma,46,37,124.3,4,3,0
+241,2020,Mumbai Indians,Ishan Kishan,13,8,162.5,1,1,1
+241,2020,Mumbai Indians,Suryakumar Yadav,59,28,210.7,8,4,0
+242,2020,Rajasthan Royals,Jos Buttler,45,26,173.1,6,3,0
+242,2020,Rajasthan Royals,Sanju Samson,56,42,133.3,7,3,0
+242,2020,Rajasthan Royals,Shimron Hetmyer,27,16,168.8,3,1,0
+242,2020,Delhi Capitals,Rishabh Pant,30,21,142.9,5,2,0
+242,2020,Delhi Capitals,Shikhar Dhawan,36,30,120.0,3,1,0
+242,2020,Delhi Capitals,Prithvi Shaw,42,33,127.3,5,3,0
+243,2020,Kolkata Knight Riders,Andre Russell,17,9,188.9,1,2,0
+243,2020,Kolkata Knight Riders,Shubman Gill,45,33,136.4,4,2,0
+243,2020,Kolkata Knight Riders,Venkatesh Iyer,29,21,138.1,3,2,0
+243,2020,Chennai Super Kings,MS Dhoni,37,25,148.0,4,1,0
+243,2020,Chennai Super Kings,Faf du Plessis,25,19,131.6,3,1,0
+243,2020,Chennai Super Kings,Ruturaj Gaikwad,67,61,109.8,8,3,0
+244,2020,Kolkata Knight Riders,Andre Russell,6,4,150.0,0,0,0
+244,2020,Kolkata Knight Riders,Shubman Gill,34,28,121.4,3,1,0
+244,2020,Kolkata Knight Riders,Venkatesh Iyer,40,28,142.9,5,3,0
+244,2020,Delhi Capitals,Rishabh Pant,29,20,145.0,3,1,0
+244,2020,Delhi Capitals,Shikhar Dhawan,18,15,120.0,1,0,0
+244,2020,Delhi Capitals,Prithvi Shaw,6,4,150.0,0,0,1
+245,2020,Royal Challengers Bangalore,Virat Kohli,61,50,122.0,7,3,0
+245,2020,Royal Challengers Bangalore,AB de Villiers,35,23,152.2,2,2,0
+245,2020,Royal Challengers Bangalore,Glenn Maxwell,21,15,140.0,1,0,0
+245,2020,Delhi Capitals,Rishabh Pant,18,10,180.0,2,1,0
+245,2020,Delhi Capitals,Shikhar Dhawan,31,25,124.0,3,1,0
+245,2020,Delhi Capitals,Prithvi Shaw,8,6,133.3,1,0,0
+246,2020,Royal Challengers Bangalore,Virat Kohli,24,21,114.3,4,0,0
+246,2020,Royal Challengers Bangalore,AB de Villiers,30,17,176.5,2,0,0
+246,2020,Royal Challengers Bangalore,Glenn Maxwell,23,13,176.9,0,1,0
+246,2020,Chennai Super Kings,MS Dhoni,33,24,137.5,3,2,0
+246,2020,Chennai Super Kings,Faf du Plessis,6,4,150.0,1,0,0
+246,2020,Chennai Super Kings,Ruturaj Gaikwad,4,3,133.3,0,0,1
+247,2020,Delhi Capitals,Rishabh Pant,28,15,186.7,3,1,0
+247,2020,Delhi Capitals,Shikhar Dhawan,15,9,166.7,1,0,0
+247,2020,Delhi Capitals,Prithvi Shaw,39,33,118.2,5,2,0
+247,2020,Royal Challengers Bangalore,Virat Kohli,67,47,142.6,8,3,0
+247,2020,Royal Challengers Bangalore,AB de Villiers,21,12,175.0,1,1,0
+247,2020,Royal Challengers Bangalore,Glenn Maxwell,46,25,184.0,5,1,0
+248,2020,Chennai Super Kings,MS Dhoni,46,35,131.4,4,3,0
+248,2020,Chennai Super Kings,Faf du Plessis,29,21,138.1,2,1,0
+248,2020,Chennai Super Kings,Ruturaj Gaikwad,41,32,128.1,4,2,0
+248,2020,Rajasthan Royals,Jos Buttler,18,10,180.0,2,2,0
+248,2020,Rajasthan Royals,Sanju Samson,27,21,128.6,3,1,0
+248,2020,Rajasthan Royals,Shimron Hetmyer,41,26,157.7,5,2,0
+249,2020,Royal Challengers Bangalore,Virat Kohli,56,50,112.0,5,3,0
+249,2020,Royal Challengers Bangalore,AB de Villiers,15,10,150.0,1,0,0
+249,2020,Royal Challengers Bangalore,Glenn Maxwell,64,37,173.0,8,3,0
+249,2020,Kolkata Knight Riders,Andre Russell,31,16,193.8,4,2,0
+249,2020,Kolkata Knight Riders,Shubman Gill,0,1,0.0,0,0,0
+249,2020,Kolkata Knight Riders,Venkatesh Iyer,38,21,181.0,4,2,0
+250,2020,Rajasthan Royals,Jos Buttler,26,15,173.3,2,1,0
+250,2020,Rajasthan Royals,Sanju Samson,46,33,139.4,5,2,0
+250,2020,Rajasthan Royals,Shimron Hetmyer,58,38,152.6,6,4,0
+250,2020,Mumbai Indians,Rohit Sharma,35,26,134.6,4,1,0
+250,2020,Mumbai Indians,Ishan Kishan,27,21,128.6,4,2,0
+250,2020,Mumbai Indians,Suryakumar Yadav,41,21,195.2,5,1,0
+251,2020,Chennai Super Kings,MS Dhoni,37,29,127.6,3,1,0
+251,2020,Chennai Super Kings,Faf du Plessis,26,19,136.8,3,0,0
+251,2020,Chennai Super Kings,Ruturaj Gaikwad,34,24,141.7,4,2,0
+251,2020,Sunrisers Hyderabad,David Warner,44,34,129.4,5,2,0
+251,2020,Sunrisers Hyderabad,Kane Williamson,16,13,123.1,2,0,0
+251,2020,Sunrisers Hyderabad,Nicholas Pooran,16,11,145.5,0,1,0
+252,2020,Punjab Kings,KL Rahul,58,40,145.0,7,3,0
+252,2020,Punjab Kings,Mayank Agarwal,32,27,118.5,3,2,0
+252,2020,Punjab Kings,Liam Livingstone,55,34,161.8,6,3,0
+252,2020,Rajasthan Royals,Jos Buttler,26,14,185.7,4,1,0
+252,2020,Rajasthan Royals,Sanju Samson,72,55,130.9,9,4,0
+252,2020,Rajasthan Royals,Shimron Hetmyer,74,46,160.9,9,5,0
+253,2020,Kolkata Knight Riders,Andre Russell,44,23,191.3,6,3,0
+253,2020,Kolkata Knight Riders,Shubman Gill,45,31,145.2,5,2,0
+253,2020,Kolkata Knight Riders,Venkatesh Iyer,6,3,200.0,0,0,0
+253,2020,Chennai Super Kings,MS Dhoni,6,4,150.0,0,0,0
+253,2020,Chennai Super Kings,Faf du Plessis,79,62,127.4,9,4,0
+253,2020,Chennai Super Kings,Ruturaj Gaikwad,56,44,127.3,5,3,0
+254,2020,Sunrisers Hyderabad,David Warner,52,36,144.4,6,3,0
+254,2020,Sunrisers Hyderabad,Kane Williamson,22,18,122.2,2,0,0
+254,2020,Sunrisers Hyderabad,Nicholas Pooran,27,16,168.8,3,1,1
+254,2020,Punjab Kings,KL Rahul,15,10,150.0,1,0,0
+254,2020,Punjab Kings,Mayank Agarwal,53,40,132.5,5,2,0
+254,2020,Punjab Kings,Liam Livingstone,42,25,168.0,7,2,1
+255,2020,Rajasthan Royals,Jos Buttler,57,39,146.2,6,2,0
+255,2020,Rajasthan Royals,Sanju Samson,32,18,177.8,4,2,1
+255,2020,Rajasthan Royals,Shimron Hetmyer,18,11,163.6,1,1,0
+255,2020,Delhi Capitals,Rishabh Pant,27,16,168.8,3,2,0
+255,2020,Delhi Capitals,Shikhar Dhawan,22,16,137.5,4,0,1
+255,2020,Delhi Capitals,Prithvi Shaw,29,20,145.0,4,2,0
+256,2020,Punjab Kings,KL Rahul,19,14,135.7,2,1,0
+256,2020,Punjab Kings,Mayank Agarwal,45,35,128.6,4,3,0
+256,2020,Punjab Kings,Liam Livingstone,36,19,189.5,3,2,0
+256,2020,Delhi Capitals,Rishabh Pant,41,30,136.7,4,2,0
+256,2020,Delhi Capitals,Shikhar Dhawan,61,60,101.7,5,4,1
+256,2020,Delhi Capitals,Prithvi Shaw,31,20,155.0,5,1,0
+257,2020,Sunrisers Hyderabad,David Warner,46,26,176.9,3,2,0
+257,2020,Sunrisers Hyderabad,Kane Williamson,54,43,125.6,6,3,0
+257,2020,Sunrisers Hyderabad,Nicholas Pooran,7,4,175.0,0,0,0
+257,2020,Royal Challengers Bangalore,Virat Kohli,44,31,141.9,5,2,1
+257,2020,Royal Challengers Bangalore,AB de Villiers,52,28,185.7,6,3,0
+257,2020,Royal Challengers Bangalore,Glenn Maxwell,27,19,142.1,5,2,0
+258,2020,Mumbai Indians,Rohit Sharma,16,11,145.5,3,1,0
+258,2020,Mumbai Indians,Ishan Kishan,34,29,117.2,3,2,1
+258,2020,Mumbai Indians,Suryakumar Yadav,31,17,182.4,4,1,0
+258,2020,Royal Challengers Bangalore,Virat Kohli,33,27,122.2,4,2,0
+258,2020,Royal Challengers Bangalore,AB de Villiers,52,26,200.0,5,3,1
+258,2020,Royal Challengers Bangalore,Glenn Maxwell,15,9,166.7,1,1,1
+259,2020,Chennai Super Kings,MS Dhoni,22,15,146.7,2,1,0
+259,2020,Chennai Super Kings,Faf du Plessis,43,28,153.6,6,2,0
+259,2020,Chennai Super Kings,Ruturaj Gaikwad,45,34,132.4,3,1,0
+259,2020,Punjab Kings,KL Rahul,27,18,150.0,2,0,0
+259,2020,Punjab Kings,Mayank Agarwal,44,29,151.7,4,1,1
+259,2020,Punjab Kings,Liam Livingstone,18,10,180.0,1,1,0
+260,2020,Punjab Kings,KL Rahul,47,38,123.7,5,2,0
+260,2020,Punjab Kings,Mayank Agarwal,38,29,131.0,5,2,0
+260,2020,Punjab Kings,Liam Livingstone,34,18,188.9,5,2,0
+260,2020,Rajasthan Royals,Jos Buttler,40,32,125.0,4,2,0
+260,2020,Rajasthan Royals,Sanju Samson,31,20,155.0,5,1,0
+260,2020,Rajasthan Royals,Shimron Hetmyer,36,19,189.5,3,0,0
+261,2020,Punjab Kings,KL Rahul,38,26,146.2,4,1,0
+261,2020,Punjab Kings,Mayank Agarwal,33,17,194.1,2,2,0
+261,2020,Punjab Kings,Liam Livingstone,36,18,200.0,4,2,0
+261,2020,Rajasthan Royals,Jos Buttler,68,53,128.3,8,4,0
+261,2020,Rajasthan Royals,Sanju Samson,35,29,120.7,5,2,0
+261,2020,Rajasthan Royals,Shimron Hetmyer,22,14,157.1,4,1,0
+262,2020,Kolkata Knight Riders,Andre Russell,42,27,155.6,5,2,0
+262,2020,Kolkata Knight Riders,Shubman Gill,21,16,131.2,1,0,0
+262,2020,Kolkata Knight Riders,Venkatesh Iyer,42,28,150.0,5,3,0
+262,2020,Punjab Kings,KL Rahul,38,21,181.0,5,2,0
+262,2020,Punjab Kings,Mayank Agarwal,3,2,150.0,0,0,0
+262,2020,Punjab Kings,Liam Livingstone,21,13,161.5,3,1,0
+263,2020,Kolkata Knight Riders,Andre Russell,28,17,164.7,4,0,0
+263,2020,Kolkata Knight Riders,Shubman Gill,32,24,133.3,3,1,1
+263,2020,Kolkata Knight Riders,Venkatesh Iyer,0,1,0.0,0,1,0
+263,2020,Rajasthan Royals,Jos Buttler,4,2,200.0,0,0,0
+263,2020,Rajasthan Royals,Sanju Samson,50,30,166.7,3,3,1
+263,2020,Rajasthan Royals,Shimron Hetmyer,34,19,178.9,4,1,0
+264,2020,Punjab Kings,KL Rahul,44,26,169.2,7,2,0
+264,2020,Punjab Kings,Mayank Agarwal,41,29,141.4,5,2,0
+264,2020,Punjab Kings,Liam Livingstone,61,36,169.4,7,3,1
+264,2020,Chennai Super Kings,MS Dhoni,27,17,158.8,4,1,0
+264,2020,Chennai Super Kings,Faf du Plessis,40,30,133.3,3,2,0
+264,2020,Chennai Super Kings,Ruturaj Gaikwad,21,19,110.5,4,1,0
+265,2020,Kolkata Knight Riders,Andre Russell,53,37,143.2,7,3,0
+265,2020,Kolkata Knight Riders,Shubman Gill,18,14,128.6,2,1,0
+265,2020,Kolkata Knight Riders,Venkatesh Iyer,17,12,141.7,1,0,1
+265,2020,Punjab Kings,KL Rahul,41,30,136.7,4,2,0
+265,2020,Punjab Kings,Mayank Agarwal,74,53,139.6,10,4,0
+265,2020,Punjab Kings,Liam Livingstone,27,16,168.8,2,1,0
+266,2020,Kolkata Knight Riders,Andre Russell,18,9,200.0,2,1,0
+266,2020,Kolkata Knight Riders,Shubman Gill,17,12,141.7,4,0,0
+266,2020,Kolkata Knight Riders,Venkatesh Iyer,15,10,150.0,0,0,1
+266,2020,Punjab Kings,KL Rahul,27,18,150.0,4,1,0
+266,2020,Punjab Kings,Mayank Agarwal,31,22,140.9,3,2,0
+266,2020,Punjab Kings,Liam Livingstone,19,11,172.7,5,1,0
+267,2020,Kolkata Knight Riders,Andre Russell,30,16,187.5,4,2,0
+267,2020,Kolkata Knight Riders,Shubman Gill,43,32,134.4,4,2,0
+267,2020,Kolkata Knight Riders,Venkatesh Iyer,35,24,145.8,5,2,0
+267,2020,Mumbai Indians,Rohit Sharma,43,35,122.9,4,1,0
+267,2020,Mumbai Indians,Ishan Kishan,17,11,154.5,2,1,0
+267,2020,Mumbai Indians,Suryakumar Yadav,44,25,176.0,5,2,0
+268,2020,Royal Challengers Bangalore,Virat Kohli,48,37,129.7,5,3,0
+268,2020,Royal Challengers Bangalore,AB de Villiers,4,2,200.0,1,0,1
+268,2020,Royal Challengers Bangalore,Glenn Maxwell,45,31,145.2,5,2,0
+268,2020,Mumbai Indians,Rohit Sharma,61,41,148.8,7,3,0
+268,2020,Mumbai Indians,Ishan Kishan,25,17,147.1,1,1,0
+268,2020,Mumbai Indians,Suryakumar Yadav,36,23,156.5,5,1,0
+269,2020,Rajasthan Royals,Jos Buttler,40,24,166.7,5,2,0
+269,2020,Rajasthan Royals,Sanju Samson,27,20,135.0,2,2,1
+269,2020,Rajasthan Royals,Shimron Hetmyer,13,8,162.5,1,0,0
+269,2020,Royal Challengers Bangalore,Virat Kohli,46,33,139.4,6,2,0
+269,2020,Royal Challengers Bangalore,AB de Villiers,39,20,195.0,4,1,0
+269,2020,Royal Challengers Bangalore,Glenn Maxwell,20,12,166.7,2,1,0
+270,2020,Kolkata Knight Riders,Andre Russell,34,18,188.9,4,2,0
+270,2020,Kolkata Knight Riders,Shubman Gill,45,33,136.4,4,3,1
+270,2020,Kolkata Knight Riders,Venkatesh Iyer,10,7,142.9,1,0,0
+270,2020,Royal Challengers Bangalore,Virat Kohli,25,15,166.7,1,2,0
+270,2020,Royal Challengers Bangalore,AB de Villiers,42,25,168.0,4,1,0
+270,2020,Royal Challengers Bangalore,Glenn Maxwell,42,26,161.5,6,2,0
+271,2020,Chennai Super Kings,MS Dhoni,48,34,141.2,6,3,0
+271,2020,Chennai Super Kings,Faf du Plessis,47,35,134.3,5,2,1
+271,2020,Chennai Super Kings,Ruturaj Gaikwad,24,17,141.2,2,1,0
+271,2020,Punjab Kings,KL Rahul,23,17,135.3,4,1,0
+271,2020,Punjab Kings,Mayank Agarwal,42,28,150.0,5,2,0
+271,2020,Punjab Kings,Liam Livingstone,49,28,175.0,6,2,1
+272,2020,Chennai Super Kings,MS Dhoni,38,28,135.7,4,2,0
+272,2020,Chennai Super Kings,Faf du Plessis,35,28,125.0,4,1,0
+272,2020,Chennai Super Kings,Ruturaj Gaikwad,48,38,126.3,7,2,0
+272,2020,Punjab Kings,KL Rahul,58,46,126.1,7,4,0
+272,2020,Punjab Kings,Mayank Agarwal,25,17,147.1,3,1,0
+272,2020,Punjab Kings,Liam Livingstone,39,24,162.5,3,2,0
+273,2020,Chennai Super Kings,MS Dhoni,8,5,160.0,1,0,1
+273,2020,Chennai Super Kings,Faf du Plessis,52,39,133.3,7,2,0
+273,2020,Chennai Super Kings,Ruturaj Gaikwad,54,40,135.0,5,1,0
+273,2020,Punjab Kings,KL Rahul,63,45,140.0,8,3,0
+273,2020,Punjab Kings,Mayank Agarwal,38,25,152.0,4,2,0
+273,2020,Punjab Kings,Liam Livingstone,38,19,200.0,4,2,0
+274,2020,Sunrisers Hyderabad,David Warner,49,37,132.4,7,2,0
+274,2020,Sunrisers Hyderabad,Kane Williamson,36,28,128.6,4,2,0
+274,2020,Sunrisers Hyderabad,Nicholas Pooran,49,26,188.5,7,2,0
+274,2020,Rajasthan Royals,Jos Buttler,63,37,170.3,6,3,0
+274,2020,Rajasthan Royals,Sanju Samson,58,42,138.1,7,4,0
+274,2020,Rajasthan Royals,Shimron Hetmyer,32,21,152.4,3,1,0
+275,2020,Punjab Kings,KL Rahul,26,22,118.2,2,1,0
+275,2020,Punjab Kings,Mayank Agarwal,33,23,143.5,2,1,0
+275,2020,Punjab Kings,Liam Livingstone,19,12,158.3,2,1,0
+275,2020,Sunrisers Hyderabad,David Warner,43,31,138.7,5,1,0
+275,2020,Sunrisers Hyderabad,Kane Williamson,19,15,126.7,1,0,0
+275,2020,Sunrisers Hyderabad,Nicholas Pooran,19,13,146.2,2,0,0
+276,2020,Rajasthan Royals,Jos Buttler,53,40,132.5,5,2,0
+276,2020,Rajasthan Royals,Sanju Samson,63,40,157.5,9,3,0
+276,2020,Rajasthan Royals,Shimron Hetmyer,14,7,200.0,1,1,0
+276,2020,Chennai Super Kings,MS Dhoni,19,14,135.7,1,0,0
+276,2020,Chennai Super Kings,Faf du Plessis,56,46,121.7,4,3,0
+276,2020,Chennai Super Kings,Ruturaj Gaikwad,44,33,133.3,4,2,0
+277,2020,Rajasthan Royals,Jos Buttler,38,20,190.0,4,3,0
+277,2020,Rajasthan Royals,Sanju Samson,29,20,145.0,3,1,0
+277,2020,Rajasthan Royals,Shimron Hetmyer,55,38,144.7,6,2,0
+277,2020,Kolkata Knight Riders,Andre Russell,24,13,184.6,3,1,0
+277,2020,Kolkata Knight Riders,Shubman Gill,6,4,150.0,0,0,0
+277,2020,Kolkata Knight Riders,Venkatesh Iyer,18,11,163.6,2,1,0
+278,2020,Mumbai Indians,Rohit Sharma,43,33,130.3,5,2,0
+278,2020,Mumbai Indians,Ishan Kishan,27,16,168.8,1,2,0
+278,2020,Mumbai Indians,Suryakumar Yadav,49,32,153.1,4,4,0
+278,2020,Delhi Capitals,Rishabh Pant,63,45,140.0,7,3,0
+278,2020,Delhi Capitals,Shikhar Dhawan,39,20,195.0,4,2,0
+278,2020,Delhi Capitals,Prithvi Shaw,25,15,166.7,3,2,1
+279,2020,Chennai Super Kings,MS Dhoni,21,15,140.0,1,1,0
+279,2020,Chennai Super Kings,Faf du Plessis,28,21,133.3,5,1,0
+279,2020,Chennai Super Kings,Ruturaj Gaikwad,17,12,141.7,2,1,0
+279,2020,Delhi Capitals,Rishabh Pant,56,34,164.7,5,3,0
+279,2020,Delhi Capitals,Shikhar Dhawan,36,27,133.3,4,2,0
+279,2020,Delhi Capitals,Prithvi Shaw,27,19,142.1,3,0,0
+280,2020,Rajasthan Royals,Jos Buttler,43,31,138.7,5,2,0
+280,2020,Rajasthan Royals,Sanju Samson,48,36,133.3,7,2,0
+280,2020,Rajasthan Royals,Shimron Hetmyer,9,4,225.0,1,1,0
+280,2020,Sunrisers Hyderabad,David Warner,58,43,134.9,7,2,1
+280,2020,Sunrisers Hyderabad,Kane Williamson,8,6,133.3,0,0,1
+280,2020,Sunrisers Hyderabad,Nicholas Pooran,32,20,160.0,4,1,0
+281,2021,Chennai Super Kings,MS Dhoni,7,5,140.0,1,1,0
+281,2021,Chennai Super Kings,Faf du Plessis,36,29,124.1,4,1,0
+281,2021,Chennai Super Kings,Ruturaj Gaikwad,28,15,186.7,3,1,0
+281,2021,Royal Challengers Bangalore,Virat Kohli,48,38,126.3,5,3,0
+281,2021,Royal Challengers Bangalore,AB de Villiers,41,28,146.4,4,1,1
+281,2021,Royal Challengers Bangalore,Glenn Maxwell,17,12,141.7,2,1,0
+282,2021,Rajasthan Royals,Jos Buttler,35,24,145.8,3,2,0
+282,2021,Rajasthan Royals,Sanju Samson,25,20,125.0,2,1,0
+282,2021,Rajasthan Royals,Shimron Hetmyer,32,20,160.0,4,1,0
+282,2021,Kolkata Knight Riders,Andre Russell,16,9,177.8,1,0,0
+282,2021,Kolkata Knight Riders,Shubman Gill,29,20,145.0,4,1,0
+282,2021,Kolkata Knight Riders,Venkatesh Iyer,42,32,131.2,6,2,0
+283,2021,Sunrisers Hyderabad,David Warner,51,34,150.0,6,2,0
+283,2021,Sunrisers Hyderabad,Kane Williamson,40,31,129.0,4,2,0
+283,2021,Sunrisers Hyderabad,Nicholas Pooran,56,39,143.6,4,2,0
+283,2021,Royal Challengers Bangalore,Virat Kohli,38,26,146.2,5,2,0
+283,2021,Royal Challengers Bangalore,AB de Villiers,33,19,173.7,4,1,1
+283,2021,Royal Challengers Bangalore,Glenn Maxwell,20,13,153.8,1,1,1
+284,2021,Mumbai Indians,Rohit Sharma,45,32,140.6,2,2,0
+284,2021,Mumbai Indians,Ishan Kishan,27,23,117.4,1,1,1
+284,2021,Mumbai Indians,Suryakumar Yadav,8,4,200.0,1,0,0
+284,2021,Sunrisers Hyderabad,David Warner,57,36,158.3,5,3,0
+284,2021,Sunrisers Hyderabad,Kane Williamson,20,17,117.6,2,1,1
+284,2021,Sunrisers Hyderabad,Nicholas Pooran,36,23,156.5,3,2,0
+285,2021,Mumbai Indians,Rohit Sharma,37,25,148.0,4,0,0
+285,2021,Mumbai Indians,Ishan Kishan,50,31,161.3,6,3,1
+285,2021,Mumbai Indians,Suryakumar Yadav,5,2,250.0,1,0,0
+285,2021,Kolkata Knight Riders,Andre Russell,44,23,191.3,5,2,0
+285,2021,Kolkata Knight Riders,Shubman Gill,38,27,140.7,5,1,0
+285,2021,Kolkata Knight Riders,Venkatesh Iyer,33,23,143.5,4,1,0
+286,2021,Kolkata Knight Riders,Andre Russell,22,13,169.2,3,1,0
+286,2021,Kolkata Knight Riders,Shubman Gill,19,13,146.2,1,1,0
+286,2021,Kolkata Knight Riders,Venkatesh Iyer,29,21,138.1,2,2,0
+286,2021,Mumbai Indians,Rohit Sharma,55,42,131.0,6,2,1
+286,2021,Mumbai Indians,Ishan Kishan,32,22,145.5,3,2,0
+286,2021,Mumbai Indians,Suryakumar Yadav,27,14,192.9,2,2,0
+287,2021,Sunrisers Hyderabad,David Warner,28,21,133.3,2,1,1
+287,2021,Sunrisers Hyderabad,Kane Williamson,36,31,116.1,4,2,0
+287,2021,Sunrisers Hyderabad,Nicholas Pooran,53,31,171.0,7,3,1
+287,2021,Delhi Capitals,Rishabh Pant,21,15,140.0,2,0,0
+287,2021,Delhi Capitals,Shikhar Dhawan,43,41,104.9,6,1,0
+287,2021,Delhi Capitals,Prithvi Shaw,45,34,132.4,2,2,0
+288,2021,Punjab Kings,KL Rahul,55,35,157.1,5,3,0
+288,2021,Punjab Kings,Mayank Agarwal,10,8,125.0,0,0,0
+288,2021,Punjab Kings,Liam Livingstone,32,23,139.1,4,0,0
+288,2021,Delhi Capitals,Rishabh Pant,33,23,143.5,4,1,0
+288,2021,Delhi Capitals,Shikhar Dhawan,17,14,121.4,0,1,1
+288,2021,Delhi Capitals,Prithvi Shaw,39,31,125.8,4,2,0
+289,2021,Delhi Capitals,Rishabh Pant,44,32,137.5,6,2,0
+289,2021,Delhi Capitals,Shikhar Dhawan,68,52,130.8,6,3,0
+289,2021,Delhi Capitals,Prithvi Shaw,26,19,136.8,4,0,0
+289,2021,Punjab Kings,KL Rahul,55,48,114.6,5,3,0
+289,2021,Punjab Kings,Mayank Agarwal,71,44,161.4,8,4,0
+289,2021,Punjab Kings,Liam Livingstone,41,26,157.7,4,2,1
+290,2021,Rajasthan Royals,Jos Buttler,22,14,157.1,1,1,0
+290,2021,Rajasthan Royals,Sanju Samson,46,26,176.9,5,3,0
+290,2021,Rajasthan Royals,Shimron Hetmyer,31,20,155.0,3,1,0
+290,2021,Kolkata Knight Riders,Andre Russell,22,10,220.0,2,0,0
+290,2021,Kolkata Knight Riders,Shubman Gill,32,22,145.5,4,2,0
+290,2021,Kolkata Knight Riders,Venkatesh Iyer,35,25,140.0,3,1,0
+291,2021,Chennai Super Kings,MS Dhoni,33,21,157.1,3,2,0
+291,2021,Chennai Super Kings,Faf du Plessis,17,10,170.0,2,0,0
+291,2021,Chennai Super Kings,Ruturaj Gaikwad,37,28,132.1,4,2,1
+291,2021,Punjab Kings,KL Rahul,41,23,178.3,4,2,0
+291,2021,Punjab Kings,Mayank Agarwal,22,17,129.4,3,1,0
+291,2021,Punjab Kings,Liam Livingstone,29,15,193.3,4,0,0
+292,2021,Royal Challengers Bangalore,Virat Kohli,51,39,130.8,6,3,0
+292,2021,Royal Challengers Bangalore,AB de Villiers,60,34,176.5,7,4,0
+292,2021,Royal Challengers Bangalore,Glenn Maxwell,9,6,150.0,1,1,1
+292,2021,Sunrisers Hyderabad,David Warner,48,38,126.3,4,3,0
+292,2021,Sunrisers Hyderabad,Kane Williamson,45,32,140.6,5,1,0
+292,2021,Sunrisers Hyderabad,Nicholas Pooran,32,20,160.0,4,1,0
+293,2021,Royal Challengers Bangalore,Virat Kohli,40,35,114.3,4,2,0
+293,2021,Royal Challengers Bangalore,AB de Villiers,35,20,175.0,3,1,0
+293,2021,Royal Challengers Bangalore,Glenn Maxwell,13,8,162.5,0,0,0
+293,2021,Sunrisers Hyderabad,David Warner,61,40,152.5,8,4,0
+293,2021,Sunrisers Hyderabad,Kane Williamson,44,34,129.4,3,1,0
+293,2021,Sunrisers Hyderabad,Nicholas Pooran,24,14,171.4,2,1,0
+294,2021,Mumbai Indians,Rohit Sharma,32,21,152.4,2,1,0
+294,2021,Mumbai Indians,Ishan Kishan,12,7,171.4,0,0,0
+294,2021,Mumbai Indians,Suryakumar Yadav,27,15,180.0,2,0,0
+294,2021,Chennai Super Kings,MS Dhoni,18,14,128.6,3,0,0
+294,2021,Chennai Super Kings,Faf du Plessis,16,13,123.1,2,1,0
+294,2021,Chennai Super Kings,Ruturaj Gaikwad,28,19,147.4,0,2,0
+295,2021,Mumbai Indians,Rohit Sharma,35,26,134.6,3,2,0
+295,2021,Mumbai Indians,Ishan Kishan,26,16,162.5,2,1,0
+295,2021,Mumbai Indians,Suryakumar Yadav,40,22,181.8,5,2,0
+295,2021,Delhi Capitals,Rishabh Pant,59,39,151.3,6,3,0
+295,2021,Delhi Capitals,Shikhar Dhawan,63,52,121.2,6,4,0
+295,2021,Delhi Capitals,Prithvi Shaw,26,17,152.9,3,1,0
+296,2021,Chennai Super Kings,MS Dhoni,6,4,150.0,1,0,0
+296,2021,Chennai Super Kings,Faf du Plessis,12,9,133.3,0,0,0
+296,2021,Chennai Super Kings,Ruturaj Gaikwad,46,32,143.8,6,3,0
+296,2021,Mumbai Indians,Rohit Sharma,30,20,150.0,3,2,0
+296,2021,Mumbai Indians,Ishan Kishan,38,27,140.7,3,2,0
+296,2021,Mumbai Indians,Suryakumar Yadav,67,39,171.8,8,3,0
+297,2021,Punjab Kings,KL Rahul,50,40,125.0,6,2,1
+297,2021,Punjab Kings,Mayank Agarwal,51,35,145.7,6,3,0
+297,2021,Punjab Kings,Liam Livingstone,29,18,161.1,2,2,1
+297,2021,Mumbai Indians,Rohit Sharma,5,3,166.7,0,0,0
+297,2021,Mumbai Indians,Ishan Kishan,13,7,185.7,3,0,0
+297,2021,Mumbai Indians,Suryakumar Yadav,21,14,150.0,3,1,0
+298,2021,Chennai Super Kings,MS Dhoni,34,24,141.7,4,2,0
+298,2021,Chennai Super Kings,Faf du Plessis,45,34,132.4,5,2,0
+298,2021,Chennai Super Kings,Ruturaj Gaikwad,39,25,156.0,3,2,0
+298,2021,Punjab Kings,KL Rahul,45,39,115.4,5,1,0
+298,2021,Punjab Kings,Mayank Agarwal,24,17,141.2,1,1,1
+298,2021,Punjab Kings,Liam Livingstone,64,43,148.8,6,3,0
+299,2021,Royal Challengers Bangalore,Virat Kohli,45,34,132.4,3,2,0
+299,2021,Royal Challengers Bangalore,AB de Villiers,37,24,154.2,2,2,0
+299,2021,Royal Challengers Bangalore,Glenn Maxwell,31,21,147.6,3,2,0
+299,2021,Chennai Super Kings,MS Dhoni,34,19,178.9,4,1,0
+299,2021,Chennai Super Kings,Faf du Plessis,40,31,129.0,5,2,0
+299,2021,Chennai Super Kings,Ruturaj Gaikwad,24,15,160.0,1,1,0
+300,2021,Rajasthan Royals,Jos Buttler,24,16,150.0,2,2,0
+300,2021,Rajasthan Royals,Sanju Samson,27,19,142.1,3,0,0
+300,2021,Rajasthan Royals,Shimron Hetmyer,38,22,172.7,3,1,0
+300,2021,Mumbai Indians,Rohit Sharma,14,9,155.6,2,1,0
+300,2021,Mumbai Indians,Ishan Kishan,20,14,142.9,1,1,1
+300,2021,Mumbai Indians,Suryakumar Yadav,31,20,155.0,4,1,0
+301,2021,Chennai Super Kings,MS Dhoni,19,13,146.2,4,1,0
+301,2021,Chennai Super Kings,Faf du Plessis,35,26,134.6,5,1,0
+301,2021,Chennai Super Kings,Ruturaj Gaikwad,30,24,125.0,5,1,1
+301,2021,Kolkata Knight Riders,Andre Russell,6,3,200.0,1,0,0
+301,2021,Kolkata Knight Riders,Shubman Gill,46,34,135.3,4,2,0
+301,2021,Kolkata Knight Riders,Venkatesh Iyer,19,15,126.7,3,1,0
+302,2021,Chennai Super Kings,MS Dhoni,49,29,169.0,7,2,0
+302,2021,Chennai Super Kings,Faf du Plessis,45,32,140.6,4,1,1
+302,2021,Chennai Super Kings,Ruturaj Gaikwad,31,22,140.9,4,1,0
+302,2021,Punjab Kings,KL Rahul,14,10,140.0,0,0,0
+302,2021,Punjab Kings,Mayank Agarwal,21,16,131.2,2,2,1
+302,2021,Punjab Kings,Liam Livingstone,32,17,188.2,3,2,0
+303,2021,Sunrisers Hyderabad,David Warner,18,12,150.0,1,1,0
+303,2021,Sunrisers Hyderabad,Kane Williamson,17,13,130.8,3,0,0
+303,2021,Sunrisers Hyderabad,Nicholas Pooran,11,7,157.1,2,0,0
+303,2021,Kolkata Knight Riders,Andre Russell,29,15,193.3,4,2,0
+303,2021,Kolkata Knight Riders,Shubman Gill,60,50,120.0,7,3,0
+303,2021,Kolkata Knight Riders,Venkatesh Iyer,21,14,150.0,2,0,1
+304,2021,Chennai Super Kings,MS Dhoni,19,12,158.3,1,1,0
+304,2021,Chennai Super Kings,Faf du Plessis,39,26,150.0,5,3,0
+304,2021,Chennai Super Kings,Ruturaj Gaikwad,53,41,129.3,7,2,0
+304,2021,Rajasthan Royals,Jos Buttler,81,61,132.8,8,3,0
+304,2021,Rajasthan Royals,Sanju Samson,57,42,135.7,7,3,1
+304,2021,Rajasthan Royals,Shimron Hetmyer,52,38,136.8,6,3,0
+305,2021,Mumbai Indians,Rohit Sharma,55,37,148.6,7,4,0
+305,2021,Mumbai Indians,Ishan Kishan,24,15,160.0,2,1,0
+305,2021,Mumbai Indians,Suryakumar Yadav,59,34,173.5,7,4,0
+305,2021,Punjab Kings,KL Rahul,31,25,124.0,2,1,0
+305,2021,Punjab Kings,Mayank Agarwal,14,10,140.0,0,0,0
+305,2021,Punjab Kings,Liam Livingstone,48,27,177.8,6,2,0
+306,2021,Kolkata Knight Riders,Andre Russell,11,6,183.3,2,1,0
+306,2021,Kolkata Knight Riders,Shubman Gill,25,16,156.2,3,1,0
+306,2021,Kolkata Knight Riders,Venkatesh Iyer,22,16,137.5,3,1,0
+306,2021,Delhi Capitals,Rishabh Pant,29,24,120.8,3,1,0
+306,2021,Delhi Capitals,Shikhar Dhawan,28,24,116.7,0,1,1
+306,2021,Delhi Capitals,Prithvi Shaw,42,28,150.0,4,2,0
+307,2021,Kolkata Knight Riders,Andre Russell,35,20,175.0,3,2,0
+307,2021,Kolkata Knight Riders,Shubman Gill,6,5,120.0,0,0,0
+307,2021,Kolkata Knight Riders,Venkatesh Iyer,42,25,168.0,6,2,0
+307,2021,Mumbai Indians,Rohit Sharma,29,20,145.0,4,1,0
+307,2021,Mumbai Indians,Ishan Kishan,60,34,176.5,8,3,0
+307,2021,Mumbai Indians,Suryakumar Yadav,41,28,146.4,3,1,0
+308,2021,Delhi Capitals,Rishabh Pant,60,43,139.5,5,3,0
+308,2021,Delhi Capitals,Shikhar Dhawan,40,39,102.6,3,2,0
+308,2021,Delhi Capitals,Prithvi Shaw,16,9,177.8,2,1,0
+308,2021,Chennai Super Kings,MS Dhoni,13,7,185.7,0,2,0
+308,2021,Chennai Super Kings,Faf du Plessis,54,35,154.3,4,3,0
+308,2021,Chennai Super Kings,Ruturaj Gaikwad,48,39,123.1,5,2,0
+309,2021,Punjab Kings,KL Rahul,50,35,142.9,4,2,0
+309,2021,Punjab Kings,Mayank Agarwal,33,23,143.5,3,1,0
+309,2021,Punjab Kings,Liam Livingstone,58,39,148.7,6,2,0
+309,2021,Sunrisers Hyderabad,David Warner,67,51,131.4,7,4,1
+309,2021,Sunrisers Hyderabad,Kane Williamson,11,9,122.2,0,0,1
+309,2021,Sunrisers Hyderabad,Nicholas Pooran,0,1,0.0,0,0,0
+310,2021,Mumbai Indians,Rohit Sharma,41,32,128.1,5,1,0
+310,2021,Mumbai Indians,Ishan Kishan,29,17,170.6,2,1,0
+310,2021,Mumbai Indians,Suryakumar Yadav,29,17,170.6,4,1,0
+310,2021,Chennai Super Kings,MS Dhoni,30,19,157.9,4,2,0
+310,2021,Chennai Super Kings,Faf du Plessis,23,19,121.1,1,0,0
+310,2021,Chennai Super Kings,Ruturaj Gaikwad,47,37,127.0,6,3,0
+311,2021,Chennai Super Kings,MS Dhoni,24,14,171.4,3,1,0
+311,2021,Chennai Super Kings,Faf du Plessis,33,27,122.2,5,1,1
+311,2021,Chennai Super Kings,Ruturaj Gaikwad,41,31,132.3,3,3,0
+311,2021,Sunrisers Hyderabad,David Warner,52,34,152.9,6,3,0
+311,2021,Sunrisers Hyderabad,Kane Williamson,26,21,123.8,3,0,0
+311,2021,Sunrisers Hyderabad,Nicholas Pooran,14,8,175.0,2,0,0
+312,2021,Royal Challengers Bangalore,Virat Kohli,52,37,140.5,4,3,0
+312,2021,Royal Challengers Bangalore,AB de Villiers,40,27,148.1,3,3,1
+312,2021,Royal Challengers Bangalore,Glenn Maxwell,57,30,190.0,7,3,0
+312,2021,Punjab Kings,KL Rahul,59,44,134.1,6,3,0
+312,2021,Punjab Kings,Mayank Agarwal,49,38,128.9,6,3,0
+312,2021,Punjab Kings,Liam Livingstone,25,13,192.3,1,1,0
+313,2021,Mumbai Indians,Rohit Sharma,42,32,131.2,5,2,0
+313,2021,Mumbai Indians,Ishan Kishan,5,3,166.7,0,1,1
+313,2021,Mumbai Indians,Suryakumar Yadav,25,14,178.6,3,2,0
+313,2021,Chennai Super Kings,MS Dhoni,30,24,125.0,3,1,0
+313,2021,Chennai Super Kings,Faf du Plessis,44,37,118.9,4,2,0
+313,2021,Chennai Super Kings,Ruturaj Gaikwad,27,23,117.4,3,2,1
+314,2021,Kolkata Knight Riders,Andre Russell,36,23,156.5,5,1,0
+314,2021,Kolkata Knight Riders,Shubman Gill,33,26,126.9,4,2,0
+314,2021,Kolkata Knight Riders,Venkatesh Iyer,36,21,171.4,3,3,0
+314,2021,Royal Challengers Bangalore,Virat Kohli,55,40,137.5,7,3,0
+314,2021,Royal Challengers Bangalore,AB de Villiers,53,31,171.0,4,3,0
+314,2021,Royal Challengers Bangalore,Glenn Maxwell,46,31,148.4,4,2,0
+315,2021,Delhi Capitals,Rishabh Pant,66,45,146.7,7,4,0
+315,2021,Delhi Capitals,Shikhar Dhawan,37,30,123.3,5,1,0
+315,2021,Delhi Capitals,Prithvi Shaw,45,31,145.2,5,2,0
+315,2021,Royal Challengers Bangalore,Virat Kohli,59,42,140.5,7,3,0
+315,2021,Royal Challengers Bangalore,AB de Villiers,26,17,152.9,3,0,1
+315,2021,Royal Challengers Bangalore,Glenn Maxwell,3,2,150.0,0,0,0
+316,2021,Delhi Capitals,Rishabh Pant,53,38,139.5,5,2,0
+316,2021,Delhi Capitals,Shikhar Dhawan,47,42,111.9,6,2,0
+316,2021,Delhi Capitals,Prithvi Shaw,27,19,142.1,4,1,1
+316,2021,Sunrisers Hyderabad,David Warner,50,33,151.5,7,3,0
+316,2021,Sunrisers Hyderabad,Kane Williamson,32,25,128.0,4,2,0
+316,2021,Sunrisers Hyderabad,Nicholas Pooran,54,38,142.1,8,4,0
+317,2021,Punjab Kings,KL Rahul,33,22,150.0,5,2,1
+317,2021,Punjab Kings,Mayank Agarwal,33,25,132.0,4,2,0
+317,2021,Punjab Kings,Liam Livingstone,37,22,168.2,5,1,0
+317,2021,Mumbai Indians,Rohit Sharma,41,31,132.3,5,2,1
+317,2021,Mumbai Indians,Ishan Kishan,34,24,141.7,3,1,0
+317,2021,Mumbai Indians,Suryakumar Yadav,42,23,182.6,5,2,0
+318,2021,Kolkata Knight Riders,Andre Russell,39,19,205.3,4,1,0
+318,2021,Kolkata Knight Riders,Shubman Gill,26,21,123.8,2,1,1
+318,2021,Kolkata Knight Riders,Venkatesh Iyer,62,43,144.2,6,4,0
+318,2021,Sunrisers Hyderabad,David Warner,42,28,150.0,4,2,1
+318,2021,Sunrisers Hyderabad,Kane Williamson,39,38,102.6,4,1,0
+318,2021,Sunrisers Hyderabad,Nicholas Pooran,26,14,185.7,2,1,0
+319,2021,Chennai Super Kings,MS Dhoni,24,15,160.0,0,1,0
+319,2021,Chennai Super Kings,Faf du Plessis,39,28,139.3,5,1,1
+319,2021,Chennai Super Kings,Ruturaj Gaikwad,36,26,138.5,4,2,1
+319,2021,Kolkata Knight Riders,Andre Russell,18,10,180.0,1,0,0
+319,2021,Kolkata Knight Riders,Shubman Gill,33,26,126.9,3,2,0
+319,2021,Kolkata Knight Riders,Venkatesh Iyer,47,37,127.0,6,2,0
+320,2021,Chennai Super Kings,MS Dhoni,9,6,150.0,1,0,0
+320,2021,Chennai Super Kings,Faf du Plessis,63,39,161.5,8,4,0
+320,2021,Chennai Super Kings,Ruturaj Gaikwad,42,30,140.0,4,2,0
+320,2021,Delhi Capitals,Rishabh Pant,67,35,191.4,7,3,0
+320,2021,Delhi Capitals,Shikhar Dhawan,49,41,119.5,6,2,0
+320,2021,Delhi Capitals,Prithvi Shaw,13,8,162.5,0,0,0
+321,2021,Rajasthan Royals,Jos Buttler,47,29,162.1,6,3,1
+321,2021,Rajasthan Royals,Sanju Samson,29,20,145.0,4,1,1
+321,2021,Rajasthan Royals,Shimron Hetmyer,40,23,173.9,6,2,0
+321,2021,Punjab Kings,KL Rahul,29,18,161.1,1,0,0
+321,2021,Punjab Kings,Mayank Agarwal,56,40,140.0,7,3,1
+321,2021,Punjab Kings,Liam Livingstone,27,16,168.8,3,2,0
+322,2021,Sunrisers Hyderabad,David Warner,22,14,157.1,3,0,0
+322,2021,Sunrisers Hyderabad,Kane Williamson,54,49,110.2,5,3,0
+322,2021,Sunrisers Hyderabad,Nicholas Pooran,62,45,137.8,8,3,0
+322,2021,Chennai Super Kings,MS Dhoni,25,16,156.2,2,1,0
+322,2021,Chennai Super Kings,Faf du Plessis,40,30,133.3,2,2,0
+322,2021,Chennai Super Kings,Ruturaj Gaikwad,31,22,140.9,4,1,0
+323,2021,Punjab Kings,KL Rahul,50,39,128.2,7,3,1
+323,2021,Punjab Kings,Mayank Agarwal,8,5,160.0,1,0,0
+323,2021,Punjab Kings,Liam Livingstone,27,17,158.8,4,2,1
+323,2021,Rajasthan Royals,Jos Buttler,48,30,160.0,4,2,0
+323,2021,Rajasthan Royals,Sanju Samson,47,32,146.9,5,3,0
+323,2021,Rajasthan Royals,Shimron Hetmyer,10,5,200.0,2,0,0
+324,2021,Kolkata Knight Riders,Andre Russell,40,25,160.0,5,2,0
+324,2021,Kolkata Knight Riders,Shubman Gill,41,30,136.7,4,2,0
+324,2021,Kolkata Knight Riders,Venkatesh Iyer,26,18,144.4,3,1,0
+324,2021,Punjab Kings,KL Rahul,50,37,135.1,5,3,0
+324,2021,Punjab Kings,Mayank Agarwal,52,40,130.0,7,2,0
+324,2021,Punjab Kings,Liam Livingstone,46,26,176.9,5,2,0
+325,2021,Sunrisers Hyderabad,David Warner,56,48,116.7,7,2,0
+325,2021,Sunrisers Hyderabad,Kane Williamson,39,32,121.9,2,3,0
+325,2021,Sunrisers Hyderabad,Nicholas Pooran,17,12,141.7,4,1,0
+325,2021,Rajasthan Royals,Jos Buttler,64,43,148.8,6,3,0
+325,2021,Rajasthan Royals,Sanju Samson,21,15,140.0,2,1,0
+325,2021,Rajasthan Royals,Shimron Hetmyer,13,8,162.5,1,0,0
+326,2021,Delhi Capitals,Rishabh Pant,41,30,136.7,6,2,0
+326,2021,Delhi Capitals,Shikhar Dhawan,41,36,113.9,5,1,0
+326,2021,Delhi Capitals,Prithvi Shaw,14,10,140.0,2,0,0
+326,2021,Royal Challengers Bangalore,Virat Kohli,56,48,116.7,6,3,0
+326,2021,Royal Challengers Bangalore,AB de Villiers,59,38,155.3,5,4,0
+326,2021,Royal Challengers Bangalore,Glenn Maxwell,56,40,140.0,5,3,0
+327,2021,Delhi Capitals,Rishabh Pant,37,26,142.3,3,1,0
+327,2021,Delhi Capitals,Shikhar Dhawan,64,56,114.3,5,4,0
+327,2021,Delhi Capitals,Prithvi Shaw,28,17,164.7,4,1,0
+327,2021,Rajasthan Royals,Jos Buttler,54,33,163.6,7,2,1
+327,2021,Rajasthan Royals,Sanju Samson,30,19,157.9,3,1,1
+327,2021,Rajasthan Royals,Shimron Hetmyer,34,22,154.5,3,1,0
+328,2021,Chennai Super Kings,MS Dhoni,36,24,150.0,3,2,0
+328,2021,Chennai Super Kings,Faf du Plessis,48,43,111.6,7,2,0
+328,2021,Chennai Super Kings,Ruturaj Gaikwad,37,27,137.0,4,2,0
+328,2021,Sunrisers Hyderabad,David Warner,32,20,160.0,4,1,0
+328,2021,Sunrisers Hyderabad,Kane Williamson,36,28,128.6,0,2,0
+328,2021,Sunrisers Hyderabad,Nicholas Pooran,10,7,142.9,0,0,0
+329,2021,Punjab Kings,KL Rahul,37,25,148.0,3,2,0
+329,2021,Punjab Kings,Mayank Agarwal,25,21,119.0,1,2,0
+329,2021,Punjab Kings,Liam Livingstone,19,10,190.0,1,0,1
+329,2021,Chennai Super Kings,MS Dhoni,21,12,175.0,3,1,1
+329,2021,Chennai Super Kings,Faf du Plessis,49,31,158.1,5,3,0
+329,2021,Chennai Super Kings,Ruturaj Gaikwad,57,45,126.7,6,3,0
+330,2021,Delhi Capitals,Rishabh Pant,42,24,175.0,4,2,0
+330,2021,Delhi Capitals,Shikhar Dhawan,22,14,157.1,3,0,0
+330,2021,Delhi Capitals,Prithvi Shaw,22,16,137.5,3,1,0
+330,2021,Sunrisers Hyderabad,David Warner,40,29,137.9,6,2,1
+330,2021,Sunrisers Hyderabad,Kane Williamson,36,26,138.5,4,1,0
+330,2021,Sunrisers Hyderabad,Nicholas Pooran,45,32,140.6,4,2,0
+331,2021,Rajasthan Royals,Jos Buttler,14,9,155.6,2,1,1
+331,2021,Rajasthan Royals,Sanju Samson,52,39,133.3,6,2,1
+331,2021,Rajasthan Royals,Shimron Hetmyer,37,24,154.2,3,2,0
+331,2021,Sunrisers Hyderabad,David Warner,38,26,146.2,6,2,0
+331,2021,Sunrisers Hyderabad,Kane Williamson,57,44,129.5,8,4,1
+331,2021,Sunrisers Hyderabad,Nicholas Pooran,12,9,133.3,1,0,0
+332,2021,Mumbai Indians,Rohit Sharma,63,46,137.0,7,4,0
+332,2021,Mumbai Indians,Ishan Kishan,37,28,132.1,5,3,1
+332,2021,Mumbai Indians,Suryakumar Yadav,53,25,212.0,6,3,0
+332,2021,Sunrisers Hyderabad,David Warner,45,32,140.6,4,2,0
+332,2021,Sunrisers Hyderabad,Kane Williamson,58,50,116.0,8,3,0
+332,2021,Sunrisers Hyderabad,Nicholas Pooran,19,12,158.3,1,0,0
+333,2021,Royal Challengers Bangalore,Virat Kohli,58,42,138.1,6,3,0
+333,2021,Royal Challengers Bangalore,AB de Villiers,36,24,150.0,2,1,0
+333,2021,Royal Challengers Bangalore,Glenn Maxwell,45,28,160.7,5,3,0
+333,2021,Punjab Kings,KL Rahul,47,36,130.6,5,3,0
+333,2021,Punjab Kings,Mayank Agarwal,4,3,133.3,0,0,0
+333,2021,Punjab Kings,Liam Livingstone,31,22,140.9,4,2,0
+334,2021,Sunrisers Hyderabad,David Warner,58,45,128.9,5,3,0
+334,2021,Sunrisers Hyderabad,Kane Williamson,59,51,115.7,7,3,0
+334,2021,Sunrisers Hyderabad,Nicholas Pooran,53,38,139.5,6,3,0
+334,2021,Kolkata Knight Riders,Andre Russell,24,11,218.2,3,1,0
+334,2021,Kolkata Knight Riders,Shubman Gill,35,23,152.2,4,3,0
+334,2021,Kolkata Knight Riders,Venkatesh Iyer,28,21,133.3,3,1,0
+335,2021,Chennai Super Kings,MS Dhoni,28,18,155.6,3,1,0
+335,2021,Chennai Super Kings,Faf du Plessis,27,22,122.7,2,2,0
+335,2021,Chennai Super Kings,Ruturaj Gaikwad,49,38,128.9,6,3,0
+335,2021,Kolkata Knight Riders,Andre Russell,21,11,190.9,1,1,0
+335,2021,Kolkata Knight Riders,Shubman Gill,59,46,128.3,5,3,0
+335,2021,Kolkata Knight Riders,Venkatesh Iyer,29,24,120.8,4,2,0
+336,2021,Sunrisers Hyderabad,David Warner,76,58,131.0,7,4,0
+336,2021,Sunrisers Hyderabad,Kane Williamson,22,21,104.8,0,2,0
+336,2021,Sunrisers Hyderabad,Nicholas Pooran,49,31,158.1,6,3,0
+336,2021,Punjab Kings,KL Rahul,49,34,144.1,6,2,0
+336,2021,Punjab Kings,Mayank Agarwal,24,19,126.3,3,1,1
+336,2021,Punjab Kings,Liam Livingstone,32,19,168.4,5,1,1
+337,2022,Sunrisers Hyderabad,David Warner,23,13,176.9,4,1,0
+337,2022,Sunrisers Hyderabad,Kane Williamson,9,7,128.6,0,0,0
+337,2022,Sunrisers Hyderabad,Nicholas Pooran,22,14,157.1,1,1,0
+337,2022,Chennai Super Kings,MS Dhoni,29,21,138.1,4,1,0
+337,2022,Chennai Super Kings,Faf du Plessis,5,3,166.7,0,0,0
+337,2022,Chennai Super Kings,Ruturaj Gaikwad,0,1,0.0,0,0,0
+338,2022,Sunrisers Hyderabad,David Warner,53,48,110.4,5,3,1
+338,2022,Sunrisers Hyderabad,Kane Williamson,36,27,133.3,4,3,0
+338,2022,Sunrisers Hyderabad,Nicholas Pooran,52,43,120.9,6,2,0
+338,2022,Mumbai Indians,Rohit Sharma,14,9,155.6,2,1,0
+338,2022,Mumbai Indians,Ishan Kishan,38,26,146.2,4,2,0
+338,2022,Mumbai Indians,Suryakumar Yadav,44,27,163.0,5,2,1
+339,2022,Delhi Capitals,Rishabh Pant,49,36,136.1,5,3,0
+339,2022,Delhi Capitals,Shikhar Dhawan,42,34,123.5,3,2,0
+339,2022,Delhi Capitals,Prithvi Shaw,25,17,147.1,2,2,1
+339,2022,Rajasthan Royals,Jos Buttler,32,22,145.5,3,0,0
+339,2022,Rajasthan Royals,Sanju Samson,51,35,145.7,7,2,0
+339,2022,Rajasthan Royals,Shimron Hetmyer,24,17,141.2,2,1,0
+340,2022,Sunrisers Hyderabad,David Warner,58,39,148.7,5,3,0
+340,2022,Sunrisers Hyderabad,Kane Williamson,20,16,125.0,2,1,0
+340,2022,Sunrisers Hyderabad,Nicholas Pooran,31,22,140.9,1,2,0
+340,2022,Rajasthan Royals,Jos Buttler,42,29,144.8,3,2,0
+340,2022,Rajasthan Royals,Sanju Samson,54,34,158.8,8,1,0
+340,2022,Rajasthan Royals,Shimron Hetmyer,24,15,160.0,3,2,0
+341,2022,Sunrisers Hyderabad,David Warner,49,35,140.0,4,3,0
+341,2022,Sunrisers Hyderabad,Kane Williamson,49,43,114.0,5,2,0
+341,2022,Sunrisers Hyderabad,Nicholas Pooran,11,7,157.1,1,0,0
+341,2022,Delhi Capitals,Rishabh Pant,56,37,151.4,5,3,0
+341,2022,Delhi Capitals,Shikhar Dhawan,6,4,150.0,1,1,0
+341,2022,Delhi Capitals,Prithvi Shaw,18,10,180.0,1,0,0
+342,2022,Chennai Super Kings,MS Dhoni,36,26,138.5,3,1,0
+342,2022,Chennai Super Kings,Faf du Plessis,48,40,120.0,6,2,0
+342,2022,Chennai Super Kings,Ruturaj Gaikwad,40,28,142.9,6,2,1
+342,2022,Kolkata Knight Riders,Andre Russell,24,13,184.6,2,2,0
+342,2022,Kolkata Knight Riders,Shubman Gill,28,21,133.3,2,1,0
+342,2022,Kolkata Knight Riders,Venkatesh Iyer,21,16,131.2,2,1,0
+343,2022,Royal Challengers Bangalore,Virat Kohli,50,39,128.2,6,3,1
+343,2022,Royal Challengers Bangalore,AB de Villiers,42,25,168.0,3,1,0
+343,2022,Royal Challengers Bangalore,Glenn Maxwell,30,20,150.0,0,1,0
+343,2022,Kolkata Knight Riders,Andre Russell,29,16,181.2,2,2,0
+343,2022,Kolkata Knight Riders,Shubman Gill,32,24,133.3,3,2,1
+343,2022,Kolkata Knight Riders,Venkatesh Iyer,33,27,122.2,4,2,0
+344,2022,Chennai Super Kings,MS Dhoni,33,22,150.0,4,1,0
+344,2022,Chennai Super Kings,Faf du Plessis,42,30,140.0,4,2,0
+344,2022,Chennai Super Kings,Ruturaj Gaikwad,17,13,130.8,1,0,0
+344,2022,Kolkata Knight Riders,Andre Russell,44,23,191.3,8,3,1
+344,2022,Kolkata Knight Riders,Shubman Gill,21,14,150.0,1,0,1
+344,2022,Kolkata Knight Riders,Venkatesh Iyer,10,8,125.0,1,1,0
+345,2022,Sunrisers Hyderabad,David Warner,29,22,131.8,3,2,0
+345,2022,Sunrisers Hyderabad,Kane Williamson,36,26,138.5,3,2,0
+345,2022,Sunrisers Hyderabad,Nicholas Pooran,37,27,137.0,2,3,0
+345,2022,Kolkata Knight Riders,Andre Russell,25,13,192.3,2,0,0
+345,2022,Kolkata Knight Riders,Shubman Gill,67,51,131.4,10,4,1
+345,2022,Kolkata Knight Riders,Venkatesh Iyer,45,33,136.4,5,2,1
+346,2022,Kolkata Knight Riders,Andre Russell,11,5,220.0,1,0,0
+346,2022,Kolkata Knight Riders,Shubman Gill,42,36,116.7,4,1,0
+346,2022,Kolkata Knight Riders,Venkatesh Iyer,55,42,131.0,7,2,0
+346,2022,Rajasthan Royals,Jos Buttler,49,32,153.1,5,3,0
+346,2022,Rajasthan Royals,Sanju Samson,38,27,140.7,4,2,0
+346,2022,Rajasthan Royals,Shimron Hetmyer,30,13,230.8,3,2,0
+347,2022,Rajasthan Royals,Jos Buttler,34,20,170.0,3,1,0
+347,2022,Rajasthan Royals,Sanju Samson,61,45,135.6,8,4,1
+347,2022,Rajasthan Royals,Shimron Hetmyer,11,6,183.3,0,0,0
+347,2022,Kolkata Knight Riders,Andre Russell,19,9,211.1,2,0,0
+347,2022,Kolkata Knight Riders,Shubman Gill,68,48,141.7,7,3,0
+347,2022,Kolkata Knight Riders,Venkatesh Iyer,32,22,145.5,3,2,1
+348,2022,Delhi Capitals,Rishabh Pant,28,18,155.6,3,3,0
+348,2022,Delhi Capitals,Shikhar Dhawan,45,34,132.4,5,3,0
+348,2022,Delhi Capitals,Prithvi Shaw,55,37,148.6,5,3,0
+348,2022,Rajasthan Royals,Jos Buttler,36,18,200.0,4,2,0
+348,2022,Rajasthan Royals,Sanju Samson,24,14,171.4,3,1,0
+348,2022,Rajasthan Royals,Shimron Hetmyer,24,16,150.0,3,0,0
+349,2022,Sunrisers Hyderabad,David Warner,0,1,0.0,0,0,0
+349,2022,Sunrisers Hyderabad,Kane Williamson,50,38,131.6,6,3,0
+349,2022,Sunrisers Hyderabad,Nicholas Pooran,42,27,155.6,5,1,0
+349,2022,Kolkata Knight Riders,Andre Russell,22,14,157.1,2,0,0
+349,2022,Kolkata Knight Riders,Shubman Gill,35,27,129.6,4,2,0
+349,2022,Kolkata Knight Riders,Venkatesh Iyer,0,1,0.0,0,0,0
+350,2022,Kolkata Knight Riders,Andre Russell,31,17,182.4,3,1,1
+350,2022,Kolkata Knight Riders,Shubman Gill,47,33,142.4,6,2,0
+350,2022,Kolkata Knight Riders,Venkatesh Iyer,36,22,163.6,6,1,0
+350,2022,Mumbai Indians,Rohit Sharma,62,44,140.9,6,4,0
+350,2022,Mumbai Indians,Ishan Kishan,36,26,138.5,5,2,0
+350,2022,Mumbai Indians,Suryakumar Yadav,36,23,156.5,4,1,0
+351,2022,Mumbai Indians,Rohit Sharma,45,33,136.4,5,2,0
+351,2022,Mumbai Indians,Ishan Kishan,53,40,132.5,5,3,0
+351,2022,Mumbai Indians,Suryakumar Yadav,42,29,144.8,4,3,1
+351,2022,Punjab Kings,KL Rahul,44,31,141.9,6,3,0
+351,2022,Punjab Kings,Mayank Agarwal,48,29,165.5,4,2,0
+351,2022,Punjab Kings,Liam Livingstone,28,16,175.0,3,2,0
+352,2022,Royal Challengers Bangalore,Virat Kohli,38,26,146.2,3,1,0
+352,2022,Royal Challengers Bangalore,AB de Villiers,55,27,203.7,4,3,1
+352,2022,Royal Challengers Bangalore,Glenn Maxwell,11,7,157.1,1,0,0
+352,2022,Kolkata Knight Riders,Andre Russell,19,11,172.7,1,1,0
+352,2022,Kolkata Knight Riders,Shubman Gill,44,33,133.3,6,2,0
+352,2022,Kolkata Knight Riders,Venkatesh Iyer,34,21,161.9,4,2,0
+353,2022,Rajasthan Royals,Jos Buttler,41,28,146.4,3,2,0
+353,2022,Rajasthan Royals,Sanju Samson,28,20,140.0,4,1,0
+353,2022,Rajasthan Royals,Shimron Hetmyer,24,16,150.0,3,0,0
+353,2022,Royal Challengers Bangalore,Virat Kohli,7,5,140.0,0,0,1
+353,2022,Royal Challengers Bangalore,AB de Villiers,60,33,181.8,6,3,0
+353,2022,Royal Challengers Bangalore,Glenn Maxwell,24,16,150.0,2,2,0
+354,2022,Mumbai Indians,Rohit Sharma,61,41,148.8,8,4,0
+354,2022,Mumbai Indians,Ishan Kishan,33,25,132.0,4,2,0
+354,2022,Mumbai Indians,Suryakumar Yadav,60,35,171.4,7,3,0
+354,2022,Sunrisers Hyderabad,David Warner,46,33,139.4,3,2,0
+354,2022,Sunrisers Hyderabad,Kane Williamson,22,20,110.0,3,2,0
+354,2022,Sunrisers Hyderabad,Nicholas Pooran,38,29,131.0,5,2,0
+355,2022,Mumbai Indians,Rohit Sharma,43,30,143.3,4,2,0
+355,2022,Mumbai Indians,Ishan Kishan,25,16,156.2,2,1,0
+355,2022,Mumbai Indians,Suryakumar Yadav,46,29,158.6,5,3,0
+355,2022,Sunrisers Hyderabad,David Warner,53,36,147.2,6,2,0
+355,2022,Sunrisers Hyderabad,Kane Williamson,14,10,140.0,3,1,0
+355,2022,Sunrisers Hyderabad,Nicholas Pooran,73,50,146.0,7,4,0
+356,2022,Punjab Kings,KL Rahul,30,22,136.4,4,1,0
+356,2022,Punjab Kings,Mayank Agarwal,4,2,200.0,0,0,0
+356,2022,Punjab Kings,Liam Livingstone,22,12,183.3,3,0,0
+356,2022,Chennai Super Kings,MS Dhoni,35,25,140.0,4,2,0
+356,2022,Chennai Super Kings,Faf du Plessis,45,38,118.4,5,2,0
+356,2022,Chennai Super Kings,Ruturaj Gaikwad,25,21,119.0,3,1,0
+357,2022,Punjab Kings,KL Rahul,30,23,130.4,5,1,0
+357,2022,Punjab Kings,Mayank Agarwal,41,26,157.7,6,3,0
+357,2022,Punjab Kings,Liam Livingstone,40,22,181.8,5,2,0
+357,2022,Rajasthan Royals,Jos Buttler,24,16,150.0,3,2,0
+357,2022,Rajasthan Royals,Sanju Samson,11,7,157.1,1,0,0
+357,2022,Rajasthan Royals,Shimron Hetmyer,10,6,166.7,0,0,0
+358,2022,Royal Challengers Bangalore,Virat Kohli,47,38,123.7,5,1,0
+358,2022,Royal Challengers Bangalore,AB de Villiers,35,24,145.8,3,2,0
+358,2022,Royal Challengers Bangalore,Glenn Maxwell,17,12,141.7,2,1,0
+358,2022,Mumbai Indians,Rohit Sharma,36,28,128.6,3,1,0
+358,2022,Mumbai Indians,Ishan Kishan,56,35,160.0,7,2,0
+358,2022,Mumbai Indians,Suryakumar Yadav,71,35,202.9,7,4,0
+359,2022,Kolkata Knight Riders,Andre Russell,2,1,200.0,0,0,1
+359,2022,Kolkata Knight Riders,Shubman Gill,20,14,142.9,2,0,0
+359,2022,Kolkata Knight Riders,Venkatesh Iyer,21,16,131.2,2,1,0
+359,2022,Royal Challengers Bangalore,Virat Kohli,29,19,152.6,4,1,0
+359,2022,Royal Challengers Bangalore,AB de Villiers,28,18,155.6,2,1,0
+359,2022,Royal Challengers Bangalore,Glenn Maxwell,17,9,188.9,2,0,0
+360,2022,Rajasthan Royals,Jos Buttler,44,27,163.0,4,3,0
+360,2022,Rajasthan Royals,Sanju Samson,29,20,145.0,1,1,1
+360,2022,Rajasthan Royals,Shimron Hetmyer,21,11,190.9,2,0,0
+360,2022,Sunrisers Hyderabad,David Warner,85,55,154.5,9,5,0
+360,2022,Sunrisers Hyderabad,Kane Williamson,30,25,120.0,3,2,0
+360,2022,Sunrisers Hyderabad,Nicholas Pooran,46,33,139.4,5,2,0
+361,2022,Royal Challengers Bangalore,Virat Kohli,32,22,145.5,3,1,1
+361,2022,Royal Challengers Bangalore,AB de Villiers,52,26,200.0,4,2,0
+361,2022,Royal Challengers Bangalore,Glenn Maxwell,29,18,161.1,4,1,0
+361,2022,Delhi Capitals,Rishabh Pant,47,33,142.4,4,3,0
+361,2022,Delhi Capitals,Shikhar Dhawan,31,29,106.9,5,1,0
+361,2022,Delhi Capitals,Prithvi Shaw,2,1,200.0,0,0,0
+362,2022,Punjab Kings,KL Rahul,40,32,125.0,3,2,0
+362,2022,Punjab Kings,Mayank Agarwal,30,25,120.0,3,1,0
+362,2022,Punjab Kings,Liam Livingstone,3,1,300.0,0,0,0
+362,2022,Sunrisers Hyderabad,David Warner,61,39,156.4,6,4,0
+362,2022,Sunrisers Hyderabad,Kane Williamson,44,32,137.5,4,2,1
+362,2022,Sunrisers Hyderabad,Nicholas Pooran,47,27,174.1,4,3,0
+363,2022,Chennai Super Kings,MS Dhoni,43,27,159.3,5,2,0
+363,2022,Chennai Super Kings,Faf du Plessis,16,11,145.5,3,0,0
+363,2022,Chennai Super Kings,Ruturaj Gaikwad,27,24,112.5,3,2,0
+363,2022,Punjab Kings,KL Rahul,30,24,125.0,2,2,0
+363,2022,Punjab Kings,Mayank Agarwal,30,18,166.7,4,2,0
+363,2022,Punjab Kings,Liam Livingstone,29,17,170.6,4,1,0
+364,2022,Kolkata Knight Riders,Andre Russell,45,24,187.5,5,3,0
+364,2022,Kolkata Knight Riders,Shubman Gill,31,23,134.8,4,1,1
+364,2022,Kolkata Knight Riders,Venkatesh Iyer,29,21,138.1,2,1,0
+364,2022,Delhi Capitals,Rishabh Pant,26,16,162.5,4,1,1
+364,2022,Delhi Capitals,Shikhar Dhawan,17,14,121.4,2,0,0
+364,2022,Delhi Capitals,Prithvi Shaw,42,23,182.6,5,2,1
+365,2022,Mumbai Indians,Rohit Sharma,43,31,138.7,5,3,0
+365,2022,Mumbai Indians,Ishan Kishan,26,21,123.8,4,1,0
+365,2022,Mumbai Indians,Suryakumar Yadav,31,19,163.2,6,1,1
+365,2022,Chennai Super Kings,MS Dhoni,58,45,128.9,7,3,0
+365,2022,Chennai Super Kings,Faf du Plessis,51,37,137.8,4,3,0
+365,2022,Chennai Super Kings,Ruturaj Gaikwad,20,17,117.6,1,1,0
+366,2022,Mumbai Indians,Rohit Sharma,63,52,121.2,7,3,0
+366,2022,Mumbai Indians,Ishan Kishan,64,40,160.0,7,4,0
+366,2022,Mumbai Indians,Suryakumar Yadav,20,12,166.7,3,0,1
+366,2022,Rajasthan Royals,Jos Buttler,68,52,130.8,8,3,0
+366,2022,Rajasthan Royals,Sanju Samson,46,26,176.9,4,1,0
+366,2022,Rajasthan Royals,Shimron Hetmyer,33,18,183.3,2,2,0
+367,2022,Punjab Kings,KL Rahul,51,45,113.3,4,2,0
+367,2022,Punjab Kings,Mayank Agarwal,40,29,137.9,4,2,0
+367,2022,Punjab Kings,Liam Livingstone,20,10,200.0,2,0,0
+367,2022,Delhi Capitals,Rishabh Pant,20,14,142.9,3,2,0
+367,2022,Delhi Capitals,Shikhar Dhawan,51,42,121.4,6,2,1
+367,2022,Delhi Capitals,Prithvi Shaw,32,21,152.4,3,1,0
+368,2022,Kolkata Knight Riders,Andre Russell,42,27,155.6,4,2,1
+368,2022,Kolkata Knight Riders,Shubman Gill,33,22,150.0,4,1,0
+368,2022,Kolkata Knight Riders,Venkatesh Iyer,31,23,134.8,4,1,0
+368,2022,Punjab Kings,KL Rahul,21,16,131.2,2,1,0
+368,2022,Punjab Kings,Mayank Agarwal,43,27,159.3,3,2,0
+368,2022,Punjab Kings,Liam Livingstone,24,13,184.6,5,0,1
+369,2022,Chennai Super Kings,MS Dhoni,43,33,130.3,5,1,0
+369,2022,Chennai Super Kings,Faf du Plessis,50,44,113.6,6,2,0
+369,2022,Chennai Super Kings,Ruturaj Gaikwad,51,38,134.2,5,3,0
+369,2022,Sunrisers Hyderabad,David Warner,37,28,132.1,4,2,1
+369,2022,Sunrisers Hyderabad,Kane Williamson,43,32,134.4,6,3,0
+369,2022,Sunrisers Hyderabad,Nicholas Pooran,34,23,147.8,4,2,0
+370,2022,Rajasthan Royals,Jos Buttler,47,27,174.1,5,3,0
+370,2022,Rajasthan Royals,Sanju Samson,18,13,138.5,2,1,0
+370,2022,Rajasthan Royals,Shimron Hetmyer,26,14,185.7,3,2,0
+370,2022,Sunrisers Hyderabad,David Warner,43,24,179.2,6,2,0
+370,2022,Sunrisers Hyderabad,Kane Williamson,50,41,122.0,7,2,0
+370,2022,Sunrisers Hyderabad,Nicholas Pooran,21,11,190.9,1,0,0
+371,2022,Sunrisers Hyderabad,David Warner,57,38,150.0,7,4,1
+371,2022,Sunrisers Hyderabad,Kane Williamson,26,21,123.8,2,1,0
+371,2022,Sunrisers Hyderabad,Nicholas Pooran,0,1,0.0,0,0,0
+371,2022,Punjab Kings,KL Rahul,52,37,140.5,4,3,0
+371,2022,Punjab Kings,Mayank Agarwal,35,25,140.0,4,2,1
+371,2022,Punjab Kings,Liam Livingstone,31,14,221.4,3,1,0
+372,2022,Sunrisers Hyderabad,David Warner,56,41,136.6,8,3,0
+372,2022,Sunrisers Hyderabad,Kane Williamson,50,44,113.6,7,2,0
+372,2022,Sunrisers Hyderabad,Nicholas Pooran,28,20,140.0,3,1,0
+372,2022,Kolkata Knight Riders,Andre Russell,35,20,175.0,4,1,0
+372,2022,Kolkata Knight Riders,Shubman Gill,40,28,142.9,5,1,0
+372,2022,Kolkata Knight Riders,Venkatesh Iyer,26,19,136.8,3,1,0
+373,2022,Kolkata Knight Riders,Andre Russell,40,23,173.9,4,2,0
+373,2022,Kolkata Knight Riders,Shubman Gill,36,24,150.0,4,2,0
+373,2022,Kolkata Knight Riders,Venkatesh Iyer,17,11,154.5,2,0,0
+373,2022,Delhi Capitals,Rishabh Pant,40,26,153.8,4,1,0
+373,2022,Delhi Capitals,Shikhar Dhawan,57,47,121.3,7,2,0
+373,2022,Delhi Capitals,Prithvi Shaw,14,8,175.0,2,1,0
+374,2022,Kolkata Knight Riders,Andre Russell,20,10,200.0,3,0,0
+374,2022,Kolkata Knight Riders,Shubman Gill,26,23,113.0,3,1,0
+374,2022,Kolkata Knight Riders,Venkatesh Iyer,35,29,120.7,3,1,0
+374,2022,Royal Challengers Bangalore,Virat Kohli,7,5,140.0,0,0,0
+374,2022,Royal Challengers Bangalore,AB de Villiers,57,31,183.9,6,2,1
+374,2022,Royal Challengers Bangalore,Glenn Maxwell,34,22,154.5,4,1,0
+375,2022,Sunrisers Hyderabad,David Warner,85,66,128.8,9,4,0
+375,2022,Sunrisers Hyderabad,Kane Williamson,34,25,136.0,3,2,0
+375,2022,Sunrisers Hyderabad,Nicholas Pooran,53,35,151.4,5,2,0
+375,2022,Royal Challengers Bangalore,Virat Kohli,36,24,150.0,4,2,1
+375,2022,Royal Challengers Bangalore,AB de Villiers,36,23,156.5,4,2,0
+375,2022,Royal Challengers Bangalore,Glenn Maxwell,36,21,171.4,3,2,0
+376,2022,Royal Challengers Bangalore,Virat Kohli,16,15,106.7,2,0,0
+376,2022,Royal Challengers Bangalore,AB de Villiers,27,17,158.8,3,1,0
+376,2022,Royal Challengers Bangalore,Glenn Maxwell,28,18,155.6,4,1,1
+376,2022,Sunrisers Hyderabad,David Warner,51,36,141.7,6,3,1
+376,2022,Sunrisers Hyderabad,Kane Williamson,33,21,157.1,5,1,0
+376,2022,Sunrisers Hyderabad,Nicholas Pooran,52,35,148.6,6,2,0
+377,2022,Punjab Kings,KL Rahul,84,60,140.0,11,4,0
+377,2022,Punjab Kings,Mayank Agarwal,50,34,147.1,5,3,0
+377,2022,Punjab Kings,Liam Livingstone,33,21,157.1,5,1,0
+377,2022,Rajasthan Royals,Jos Buttler,36,24,150.0,4,2,0
+377,2022,Rajasthan Royals,Sanju Samson,50,35,142.9,7,3,0
+377,2022,Rajasthan Royals,Shimron Hetmyer,17,12,141.7,1,0,0
+378,2022,Delhi Capitals,Rishabh Pant,46,29,158.6,5,2,0
+378,2022,Delhi Capitals,Shikhar Dhawan,14,10,140.0,1,1,0
+378,2022,Delhi Capitals,Prithvi Shaw,17,12,141.7,1,0,0
+378,2022,Royal Challengers Bangalore,Virat Kohli,45,34,132.4,5,2,0
+378,2022,Royal Challengers Bangalore,AB de Villiers,44,28,157.1,6,2,1
+378,2022,Royal Challengers Bangalore,Glenn Maxwell,50,33,151.5,6,3,0
+379,2022,Chennai Super Kings,MS Dhoni,30,22,136.4,1,1,1
+379,2022,Chennai Super Kings,Faf du Plessis,50,38,131.6,7,3,1
+379,2022,Chennai Super Kings,Ruturaj Gaikwad,36,24,150.0,4,2,0
+379,2022,Punjab Kings,KL Rahul,61,45,135.6,7,3,0
+379,2022,Punjab Kings,Mayank Agarwal,21,16,131.2,2,1,0
+379,2022,Punjab Kings,Liam Livingstone,18,12,150.0,2,0,0
+380,2022,Sunrisers Hyderabad,David Warner,43,31,138.7,5,2,1
+380,2022,Sunrisers Hyderabad,Kane Williamson,8,6,133.3,1,0,0
+380,2022,Sunrisers Hyderabad,Nicholas Pooran,33,18,183.3,4,2,0
+380,2022,Mumbai Indians,Rohit Sharma,38,21,181.0,3,2,0
+380,2022,Mumbai Indians,Ishan Kishan,10,6,166.7,2,0,0
+380,2022,Mumbai Indians,Suryakumar Yadav,24,16,150.0,1,0,0
+381,2022,Royal Challengers Bangalore,Virat Kohli,35,23,152.2,2,2,0
+381,2022,Royal Challengers Bangalore,AB de Villiers,59,32,184.4,7,3,0
+381,2022,Royal Challengers Bangalore,Glenn Maxwell,44,35,125.7,4,2,0
+381,2022,Punjab Kings,KL Rahul,41,31,132.3,4,2,0
+381,2022,Punjab Kings,Mayank Agarwal,6,4,150.0,0,0,1
+381,2022,Punjab Kings,Liam Livingstone,42,22,190.9,4,2,0
+382,2022,Rajasthan Royals,Jos Buttler,48,28,171.4,4,2,0
+382,2022,Rajasthan Royals,Sanju Samson,20,15,133.3,3,0,0
+382,2022,Rajasthan Royals,Shimron Hetmyer,35,22,159.1,3,2,1
+382,2022,Delhi Capitals,Rishabh Pant,57,37,154.1,7,4,0
+382,2022,Delhi Capitals,Shikhar Dhawan,59,45,131.1,8,3,0
+382,2022,Delhi Capitals,Prithvi Shaw,44,26,169.2,4,2,0
+383,2022,Chennai Super Kings,MS Dhoni,47,29,162.1,6,3,0
+383,2022,Chennai Super Kings,Faf du Plessis,42,33,127.3,6,2,1
+383,2022,Chennai Super Kings,Ruturaj Gaikwad,51,38,134.2,5,2,0
+383,2022,Rajasthan Royals,Jos Buttler,50,34,147.1,7,2,0
+383,2022,Rajasthan Royals,Sanju Samson,45,34,132.4,4,3,0
+383,2022,Rajasthan Royals,Shimron Hetmyer,20,12,166.7,1,0,1
+384,2022,Punjab Kings,KL Rahul,37,27,137.0,1,1,0
+384,2022,Punjab Kings,Mayank Agarwal,22,14,157.1,1,0,0
+384,2022,Punjab Kings,Liam Livingstone,0,1,0.0,0,0,0
+384,2022,Sunrisers Hyderabad,David Warner,55,39,141.0,6,3,0
+384,2022,Sunrisers Hyderabad,Kane Williamson,22,18,122.2,1,2,0
+384,2022,Sunrisers Hyderabad,Nicholas Pooran,2,1,200.0,0,0,0
+385,2022,Chennai Super Kings,MS Dhoni,26,17,152.9,3,1,0
+385,2022,Chennai Super Kings,Faf du Plessis,33,23,143.5,3,1,0
+385,2022,Chennai Super Kings,Ruturaj Gaikwad,61,42,145.2,6,3,0
+385,2022,Delhi Capitals,Rishabh Pant,17,12,141.7,1,1,0
+385,2022,Delhi Capitals,Shikhar Dhawan,53,46,115.2,6,2,0
+385,2022,Delhi Capitals,Prithvi Shaw,31,20,155.0,2,1,0
+386,2022,Delhi Capitals,Rishabh Pant,59,44,134.1,6,3,1
+386,2022,Delhi Capitals,Shikhar Dhawan,35,26,134.6,4,1,0
+386,2022,Delhi Capitals,Prithvi Shaw,35,22,159.1,4,2,1
+386,2022,Chennai Super Kings,MS Dhoni,33,22,150.0,3,1,1
+386,2022,Chennai Super Kings,Faf du Plessis,62,55,112.7,8,3,0
+386,2022,Chennai Super Kings,Ruturaj Gaikwad,40,33,121.2,5,2,0
+387,2022,Mumbai Indians,Rohit Sharma,47,34,138.2,2,2,0
+387,2022,Mumbai Indians,Ishan Kishan,37,20,185.0,5,2,0
+387,2022,Mumbai Indians,Suryakumar Yadav,26,14,185.7,5,0,0
+387,2022,Punjab Kings,KL Rahul,35,23,152.2,3,2,0
+387,2022,Punjab Kings,Mayank Agarwal,25,12,208.3,2,1,0
+387,2022,Punjab Kings,Liam Livingstone,54,31,174.2,5,3,1
+388,2022,Mumbai Indians,Rohit Sharma,43,31,138.7,5,2,1
+388,2022,Mumbai Indians,Ishan Kishan,47,38,123.7,6,3,1
+388,2022,Mumbai Indians,Suryakumar Yadav,29,20,145.0,2,1,0
+388,2022,Kolkata Knight Riders,Andre Russell,3,1,300.0,1,0,0
+388,2022,Kolkata Knight Riders,Shubman Gill,51,40,127.5,5,2,0
+388,2022,Kolkata Knight Riders,Venkatesh Iyer,18,13,138.5,2,1,0
+389,2022,Punjab Kings,KL Rahul,74,45,164.4,9,4,0
+389,2022,Punjab Kings,Mayank Agarwal,77,55,140.0,10,4,0
+389,2022,Punjab Kings,Liam Livingstone,48,29,165.5,5,2,0
+389,2022,Royal Challengers Bangalore,Virat Kohli,80,63,127.0,10,4,0
+389,2022,Royal Challengers Bangalore,AB de Villiers,60,32,187.5,6,3,0
+389,2022,Royal Challengers Bangalore,Glenn Maxwell,23,15,153.3,3,1,0
+390,2022,Punjab Kings,KL Rahul,39,23,169.6,5,2,1
+390,2022,Punjab Kings,Mayank Agarwal,26,18,144.4,2,2,0
+390,2022,Punjab Kings,Liam Livingstone,45,25,180.0,6,2,1
+390,2022,Kolkata Knight Riders,Andre Russell,23,13,176.9,0,0,0
+390,2022,Kolkata Knight Riders,Shubman Gill,39,31,125.8,5,2,0
+390,2022,Kolkata Knight Riders,Venkatesh Iyer,33,26,126.9,3,1,0
+391,2022,Royal Challengers Bangalore,Virat Kohli,40,35,114.3,4,1,1
+391,2022,Royal Challengers Bangalore,AB de Villiers,43,29,148.3,4,2,0
+391,2022,Royal Challengers Bangalore,Glenn Maxwell,9,6,150.0,0,0,1
+391,2022,Delhi Capitals,Rishabh Pant,23,15,153.3,1,1,0
+391,2022,Delhi Capitals,Shikhar Dhawan,38,30,126.7,4,2,0
+391,2022,Delhi Capitals,Prithvi Shaw,35,23,152.2,3,2,0
+392,2022,Chennai Super Kings,MS Dhoni,22,13,169.2,1,0,0
+392,2022,Chennai Super Kings,Faf du Plessis,57,44,129.5,7,3,0
+392,2022,Chennai Super Kings,Ruturaj Gaikwad,11,7,157.1,1,0,0
+392,2022,Punjab Kings,KL Rahul,50,31,161.3,6,3,0
+392,2022,Punjab Kings,Mayank Agarwal,62,43,144.2,7,3,0
+392,2022,Punjab Kings,Liam Livingstone,33,20,165.0,6,1,0
+393,2022,Sunrisers Hyderabad,David Warner,58,47,123.4,5,2,0
+393,2022,Sunrisers Hyderabad,Kane Williamson,45,34,132.4,4,3,0
+393,2022,Sunrisers Hyderabad,Nicholas Pooran,38,27,140.7,4,2,0
+393,2022,Royal Challengers Bangalore,Virat Kohli,38,29,131.0,6,1,0
+393,2022,Royal Challengers Bangalore,AB de Villiers,29,16,181.2,3,1,0
+393,2022,Royal Challengers Bangalore,Glenn Maxwell,25,12,208.3,4,2,0
+394,2022,Sunrisers Hyderabad,David Warner,48,36,133.3,6,3,1
+394,2022,Sunrisers Hyderabad,Kane Williamson,50,38,131.6,6,3,0
+394,2022,Sunrisers Hyderabad,Nicholas Pooran,31,24,129.2,3,2,0
+394,2022,Kolkata Knight Riders,Andre Russell,40,24,166.7,4,2,0
+394,2022,Kolkata Knight Riders,Shubman Gill,33,22,150.0,3,1,0
+394,2022,Kolkata Knight Riders,Venkatesh Iyer,44,25,176.0,4,2,1
+395,2022,Chennai Super Kings,MS Dhoni,22,14,157.1,2,1,0
+395,2022,Chennai Super Kings,Faf du Plessis,46,35,131.4,4,2,0
+395,2022,Chennai Super Kings,Ruturaj Gaikwad,31,23,134.8,3,1,0
+395,2022,Delhi Capitals,Rishabh Pant,27,17,158.8,2,2,0
+395,2022,Delhi Capitals,Shikhar Dhawan,26,22,118.2,4,1,0
+395,2022,Delhi Capitals,Prithvi Shaw,52,38,136.8,6,3,0
+396,2022,Rajasthan Royals,Jos Buttler,50,36,138.9,5,2,0
+396,2022,Rajasthan Royals,Sanju Samson,38,27,140.7,3,1,0
+396,2022,Rajasthan Royals,Shimron Hetmyer,30,18,166.7,4,1,0
+396,2022,Royal Challengers Bangalore,Virat Kohli,62,49,126.5,6,4,0
+396,2022,Royal Challengers Bangalore,AB de Villiers,38,21,181.0,5,2,1
+396,2022,Royal Challengers Bangalore,Glenn Maxwell,26,16,162.5,1,1,0
+397,2023,Kolkata Knight Riders,Andre Russell,23,16,143.8,2,1,0
+397,2023,Kolkata Knight Riders,Shubman Gill,31,26,119.2,5,1,0
+397,2023,Kolkata Knight Riders,Venkatesh Iyer,40,33,121.2,3,2,1
+397,2023,Sunrisers Hyderabad,David Warner,38,27,140.7,5,1,0
+397,2023,Sunrisers Hyderabad,Kane Williamson,38,32,118.8,4,1,0
+397,2023,Sunrisers Hyderabad,Nicholas Pooran,20,11,181.8,3,1,0
+398,2023,Chennai Super Kings,MS Dhoni,35,24,145.8,4,1,0
+398,2023,Chennai Super Kings,Faf du Plessis,50,37,135.1,5,3,0
+398,2023,Chennai Super Kings,Ruturaj Gaikwad,30,22,136.4,3,1,0
+398,2023,Sunrisers Hyderabad,David Warner,31,25,124.0,5,0,0
+398,2023,Sunrisers Hyderabad,Kane Williamson,21,17,123.5,4,1,0
+398,2023,Sunrisers Hyderabad,Nicholas Pooran,18,12,150.0,2,2,0
+399,2023,Kolkata Knight Riders,Andre Russell,37,25,148.0,1,1,0
+399,2023,Kolkata Knight Riders,Shubman Gill,57,33,172.7,7,3,0
+399,2023,Kolkata Knight Riders,Venkatesh Iyer,57,46,123.9,6,3,0
+399,2023,Sunrisers Hyderabad,David Warner,41,26,157.7,4,1,0
+399,2023,Sunrisers Hyderabad,Kane Williamson,43,35,122.9,5,2,0
+399,2023,Sunrisers Hyderabad,Nicholas Pooran,11,7,157.1,2,1,0
+400,2023,Mumbai Indians,Rohit Sharma,30,22,136.4,1,2,0
+400,2023,Mumbai Indians,Ishan Kishan,23,18,127.8,1,0,0
+400,2023,Mumbai Indians,Suryakumar Yadav,18,10,180.0,1,1,0
+400,2023,Chennai Super Kings,MS Dhoni,26,20,130.0,4,1,0
+400,2023,Chennai Super Kings,Faf du Plessis,39,33,118.2,5,1,0
+400,2023,Chennai Super Kings,Ruturaj Gaikwad,24,19,126.3,1,2,0
+401,2023,Mumbai Indians,Rohit Sharma,30,19,157.9,3,2,0
+401,2023,Mumbai Indians,Ishan Kishan,16,10,160.0,5,2,0
+401,2023,Mumbai Indians,Suryakumar Yadav,23,12,191.7,3,1,0
+401,2023,Rajasthan Royals,Jos Buttler,44,28,157.1,6,2,0
+401,2023,Rajasthan Royals,Sanju Samson,31,18,172.2,4,2,0
+401,2023,Rajasthan Royals,Shimron Hetmyer,36,24,150.0,4,0,0
+402,2023,Mumbai Indians,Rohit Sharma,27,21,128.6,3,1,0
+402,2023,Mumbai Indians,Ishan Kishan,12,7,171.4,0,1,0
+402,2023,Mumbai Indians,Suryakumar Yadav,30,21,142.9,3,1,1
+402,2023,Punjab Kings,KL Rahul,35,27,129.6,2,1,0
+402,2023,Punjab Kings,Mayank Agarwal,41,26,157.7,5,2,0
+402,2023,Punjab Kings,Liam Livingstone,35,16,218.8,6,2,0
+403,2023,Kolkata Knight Riders,Andre Russell,52,28,185.7,6,2,0
+403,2023,Kolkata Knight Riders,Shubman Gill,38,28,135.7,4,1,0
+403,2023,Kolkata Knight Riders,Venkatesh Iyer,25,18,138.9,1,2,0
+403,2023,Chennai Super Kings,MS Dhoni,54,39,138.5,8,4,0
+403,2023,Chennai Super Kings,Faf du Plessis,49,41,119.5,7,3,0
+403,2023,Chennai Super Kings,Ruturaj Gaikwad,43,37,116.2,4,2,0
+404,2023,Rajasthan Royals,Jos Buttler,44,29,151.7,5,2,0
+404,2023,Rajasthan Royals,Sanju Samson,50,42,119.0,7,2,0
+404,2023,Rajasthan Royals,Shimron Hetmyer,46,36,127.8,5,3,1
+404,2023,Royal Challengers Bangalore,Virat Kohli,52,40,130.0,5,3,0
+404,2023,Royal Challengers Bangalore,AB de Villiers,41,28,146.4,5,2,0
+404,2023,Royal Challengers Bangalore,Glenn Maxwell,27,18,150.0,2,2,0
+405,2023,Royal Challengers Bangalore,Virat Kohli,44,34,129.4,5,1,1
+405,2023,Royal Challengers Bangalore,AB de Villiers,60,44,136.4,7,3,1
+405,2023,Royal Challengers Bangalore,Glenn Maxwell,24,15,160.0,3,0,0
+405,2023,Sunrisers Hyderabad,David Warner,64,40,160.0,9,3,0
+405,2023,Sunrisers Hyderabad,Kane Williamson,28,27,103.7,2,1,0
+405,2023,Sunrisers Hyderabad,Nicholas Pooran,35,26,134.6,3,2,1
+406,2023,Sunrisers Hyderabad,David Warner,41,32,128.1,2,2,0
+406,2023,Sunrisers Hyderabad,Kane Williamson,40,33,121.2,5,2,0
+406,2023,Sunrisers Hyderabad,Nicholas Pooran,51,36,141.7,5,4,0
+406,2023,Punjab Kings,KL Rahul,54,48,112.5,6,3,1
+406,2023,Punjab Kings,Mayank Agarwal,44,34,129.4,4,2,0
+406,2023,Punjab Kings,Liam Livingstone,33,15,220.0,3,1,0
+407,2023,Punjab Kings,KL Rahul,51,44,115.9,5,2,0
+407,2023,Punjab Kings,Mayank Agarwal,64,46,139.1,6,3,0
+407,2023,Punjab Kings,Liam Livingstone,16,9,177.8,0,0,0
+407,2023,Royal Challengers Bangalore,Virat Kohli,72,57,126.3,7,5,0
+407,2023,Royal Challengers Bangalore,AB de Villiers,49,30,163.3,7,3,0
+407,2023,Royal Challengers Bangalore,Glenn Maxwell,36,21,171.4,4,2,0
+408,2023,Delhi Capitals,Rishabh Pant,56,43,130.2,6,4,0
+408,2023,Delhi Capitals,Shikhar Dhawan,51,34,150.0,6,3,0
+408,2023,Delhi Capitals,Prithvi Shaw,23,17,135.3,3,1,0
+408,2023,Punjab Kings,KL Rahul,13,9,144.4,1,0,0
+408,2023,Punjab Kings,Mayank Agarwal,31,22,140.9,4,1,0
+408,2023,Punjab Kings,Liam Livingstone,50,26,192.3,5,2,0
+409,2023,Kolkata Knight Riders,Andre Russell,29,17,170.6,3,1,0
+409,2023,Kolkata Knight Riders,Shubman Gill,50,41,122.0,5,2,1
+409,2023,Kolkata Knight Riders,Venkatesh Iyer,33,25,132.0,4,2,0
+409,2023,Sunrisers Hyderabad,David Warner,64,45,142.2,8,4,1
+409,2023,Sunrisers Hyderabad,Kane Williamson,41,33,124.2,5,2,0
+409,2023,Sunrisers Hyderabad,Nicholas Pooran,55,32,171.9,6,2,0
+410,2023,Royal Challengers Bangalore,Virat Kohli,77,63,122.2,9,4,0
+410,2023,Royal Challengers Bangalore,AB de Villiers,73,49,149.0,6,5,0
+410,2023,Royal Challengers Bangalore,Glenn Maxwell,49,31,158.1,7,2,0
+410,2023,Chennai Super Kings,MS Dhoni,24,16,150.0,2,2,0
+410,2023,Chennai Super Kings,Faf du Plessis,43,31,138.7,5,2,0
+410,2023,Chennai Super Kings,Ruturaj Gaikwad,22,16,137.5,1,1,1
+411,2023,Chennai Super Kings,MS Dhoni,53,38,139.5,7,3,0
+411,2023,Chennai Super Kings,Faf du Plessis,46,38,121.1,5,1,0
+411,2023,Chennai Super Kings,Ruturaj Gaikwad,37,24,154.2,3,2,1
+411,2023,Delhi Capitals,Rishabh Pant,44,29,151.7,5,1,0
+411,2023,Delhi Capitals,Shikhar Dhawan,44,31,141.9,6,2,1
+411,2023,Delhi Capitals,Prithvi Shaw,22,15,146.7,2,1,0
+412,2023,Delhi Capitals,Rishabh Pant,11,9,122.2,0,0,0
+412,2023,Delhi Capitals,Shikhar Dhawan,42,34,123.5,5,2,0
+412,2023,Delhi Capitals,Prithvi Shaw,46,31,148.4,5,2,0
+412,2023,Rajasthan Royals,Jos Buttler,50,36,138.9,4,3,0
+412,2023,Rajasthan Royals,Sanju Samson,18,12,150.0,1,1,0
+412,2023,Rajasthan Royals,Shimron Hetmyer,28,14,200.0,2,1,0
+413,2023,Royal Challengers Bangalore,Virat Kohli,30,19,157.9,4,1,0
+413,2023,Royal Challengers Bangalore,AB de Villiers,66,42,157.1,8,4,0
+413,2023,Royal Challengers Bangalore,Glenn Maxwell,47,31,151.6,4,2,0
+413,2023,Chennai Super Kings,MS Dhoni,35,24,145.8,3,2,1
+413,2023,Chennai Super Kings,Faf du Plessis,27,20,135.0,4,1,0
+413,2023,Chennai Super Kings,Ruturaj Gaikwad,32,24,133.3,2,2,0
+414,2023,Sunrisers Hyderabad,David Warner,31,24,129.2,4,2,0
+414,2023,Sunrisers Hyderabad,Kane Williamson,66,56,117.9,8,3,0
+414,2023,Sunrisers Hyderabad,Nicholas Pooran,15,9,166.7,1,0,0
+414,2023,Delhi Capitals,Rishabh Pant,37,24,154.2,4,2,0
+414,2023,Delhi Capitals,Shikhar Dhawan,26,19,136.8,2,2,0
+414,2023,Delhi Capitals,Prithvi Shaw,32,23,139.1,3,2,0
+415,2023,Punjab Kings,KL Rahul,15,11,136.4,1,1,1
+415,2023,Punjab Kings,Mayank Agarwal,25,17,147.1,3,0,0
+415,2023,Punjab Kings,Liam Livingstone,22,12,183.3,2,0,0
+415,2023,Sunrisers Hyderabad,David Warner,45,29,155.2,4,3,0
+415,2023,Sunrisers Hyderabad,Kane Williamson,43,34,126.5,5,2,0
+415,2023,Sunrisers Hyderabad,Nicholas Pooran,4,2,200.0,0,0,0
+416,2023,Mumbai Indians,Rohit Sharma,79,45,175.6,10,3,0
+416,2023,Mumbai Indians,Ishan Kishan,50,39,128.2,6,2,1
+416,2023,Mumbai Indians,Suryakumar Yadav,29,18,161.1,3,2,0
+416,2023,Delhi Capitals,Rishabh Pant,62,39,159.0,7,2,1
+416,2023,Delhi Capitals,Shikhar Dhawan,43,35,122.9,6,2,0
+416,2023,Delhi Capitals,Prithvi Shaw,34,23,147.8,3,1,0
+417,2023,Sunrisers Hyderabad,David Warner,41,32,128.1,4,2,0
+417,2023,Sunrisers Hyderabad,Kane Williamson,27,19,142.1,4,2,1
+417,2023,Sunrisers Hyderabad,Nicholas Pooran,38,20,190.0,3,1,0
+417,2023,Kolkata Knight Riders,Andre Russell,25,15,166.7,1,1,0
+417,2023,Kolkata Knight Riders,Shubman Gill,32,21,152.4,3,1,0
+417,2023,Kolkata Knight Riders,Venkatesh Iyer,13,9,144.4,1,0,0
+418,2023,Royal Challengers Bangalore,Virat Kohli,55,43,127.9,4,2,0
+418,2023,Royal Challengers Bangalore,AB de Villiers,35,21,166.7,4,2,0
+418,2023,Royal Challengers Bangalore,Glenn Maxwell,19,11,172.7,3,0,0
+418,2023,Rajasthan Royals,Jos Buttler,48,30,160.0,4,2,0
+418,2023,Rajasthan Royals,Sanju Samson,37,31,119.4,5,2,0
+418,2023,Rajasthan Royals,Shimron Hetmyer,13,8,162.5,1,0,0
+419,2023,Kolkata Knight Riders,Andre Russell,29,16,181.2,4,1,0
+419,2023,Kolkata Knight Riders,Shubman Gill,56,39,143.6,5,3,0
+419,2023,Kolkata Knight Riders,Venkatesh Iyer,20,13,153.8,2,0,0
+419,2023,Delhi Capitals,Rishabh Pant,0,1,0.0,0,0,0
+419,2023,Delhi Capitals,Shikhar Dhawan,45,34,132.4,4,2,0
+419,2023,Delhi Capitals,Prithvi Shaw,49,32,153.1,6,3,0
+420,2023,Kolkata Knight Riders,Andre Russell,13,7,185.7,3,0,0
+420,2023,Kolkata Knight Riders,Shubman Gill,31,26,119.2,2,2,1
+420,2023,Kolkata Knight Riders,Venkatesh Iyer,49,40,122.5,6,3,0
+420,2023,Mumbai Indians,Rohit Sharma,43,27,159.3,2,2,0
+420,2023,Mumbai Indians,Ishan Kishan,9,5,180.0,1,0,1
+420,2023,Mumbai Indians,Suryakumar Yadav,40,26,153.8,5,2,0
+421,2023,Royal Challengers Bangalore,Virat Kohli,45,35,128.6,5,2,0
+421,2023,Royal Challengers Bangalore,AB de Villiers,50,31,161.3,5,3,0
+421,2023,Royal Challengers Bangalore,Glenn Maxwell,31,19,163.2,3,1,0
+421,2023,Chennai Super Kings,MS Dhoni,28,21,133.3,2,1,0
+421,2023,Chennai Super Kings,Faf du Plessis,34,25,136.0,3,1,0
+421,2023,Chennai Super Kings,Ruturaj Gaikwad,56,35,160.0,7,3,0
+422,2023,Sunrisers Hyderabad,David Warner,58,38,152.6,6,3,0
+422,2023,Sunrisers Hyderabad,Kane Williamson,58,51,113.7,6,3,0
+422,2023,Sunrisers Hyderabad,Nicholas Pooran,16,11,145.5,1,0,0
+422,2023,Chennai Super Kings,MS Dhoni,30,21,142.9,3,2,0
+422,2023,Chennai Super Kings,Faf du Plessis,21,20,105.0,4,0,0
+422,2023,Chennai Super Kings,Ruturaj Gaikwad,60,50,120.0,6,3,0
+423,2023,Royal Challengers Bangalore,Virat Kohli,35,29,120.7,3,2,0
+423,2023,Royal Challengers Bangalore,AB de Villiers,26,18,144.4,0,1,0
+423,2023,Royal Challengers Bangalore,Glenn Maxwell,19,11,172.7,3,0,0
+423,2023,Punjab Kings,KL Rahul,38,30,126.7,5,2,0
+423,2023,Punjab Kings,Mayank Agarwal,24,15,160.0,3,1,0
+423,2023,Punjab Kings,Liam Livingstone,30,20,150.0,5,1,0
+424,2023,Rajasthan Royals,Jos Buttler,46,29,158.6,4,2,0
+424,2023,Rajasthan Royals,Sanju Samson,45,29,155.2,7,2,0
+424,2023,Rajasthan Royals,Shimron Hetmyer,38,22,172.7,4,2,0
+424,2023,Sunrisers Hyderabad,David Warner,26,19,136.8,2,1,0
+424,2023,Sunrisers Hyderabad,Kane Williamson,42,37,113.5,5,1,0
+424,2023,Sunrisers Hyderabad,Nicholas Pooran,35,19,184.2,3,1,0
+425,2023,Kolkata Knight Riders,Andre Russell,24,11,218.2,2,0,0
+425,2023,Kolkata Knight Riders,Shubman Gill,30,23,130.4,2,1,0
+425,2023,Kolkata Knight Riders,Venkatesh Iyer,35,25,140.0,4,2,0
+425,2023,Rajasthan Royals,Jos Buttler,46,28,164.3,6,2,0
+425,2023,Rajasthan Royals,Sanju Samson,36,27,133.3,3,2,1
+425,2023,Rajasthan Royals,Shimron Hetmyer,35,22,159.1,3,1,1
+426,2023,Sunrisers Hyderabad,David Warner,28,18,155.6,3,1,0
+426,2023,Sunrisers Hyderabad,Kane Williamson,50,41,122.0,6,3,1
+426,2023,Sunrisers Hyderabad,Nicholas Pooran,25,13,192.3,3,1,0
+426,2023,Punjab Kings,KL Rahul,23,18,127.8,2,1,0
+426,2023,Punjab Kings,Mayank Agarwal,31,22,140.9,4,1,0
+426,2023,Punjab Kings,Liam Livingstone,67,36,186.1,7,3,0
+427,2023,Royal Challengers Bangalore,Virat Kohli,37,26,142.3,5,1,0
+427,2023,Royal Challengers Bangalore,AB de Villiers,14,8,175.0,2,1,0
+427,2023,Royal Challengers Bangalore,Glenn Maxwell,45,25,180.0,5,2,1
+427,2023,Mumbai Indians,Rohit Sharma,34,27,125.9,2,2,0
+427,2023,Mumbai Indians,Ishan Kishan,41,34,120.6,4,2,0
+427,2023,Mumbai Indians,Suryakumar Yadav,31,17,182.4,4,2,0
+428,2023,Kolkata Knight Riders,Andre Russell,17,10,170.0,4,0,0
+428,2023,Kolkata Knight Riders,Shubman Gill,40,27,148.1,4,2,0
+428,2023,Kolkata Knight Riders,Venkatesh Iyer,9,7,128.6,0,0,0
+428,2023,Mumbai Indians,Rohit Sharma,53,41,129.3,7,2,0
+428,2023,Mumbai Indians,Ishan Kishan,27,16,168.8,4,1,0
+428,2023,Mumbai Indians,Suryakumar Yadav,38,24,158.3,3,1,1
+429,2023,Delhi Capitals,Rishabh Pant,49,37,132.4,5,2,1
+429,2023,Delhi Capitals,Shikhar Dhawan,40,32,125.0,6,2,0
+429,2023,Delhi Capitals,Prithvi Shaw,20,13,153.8,2,1,0
+429,2023,Rajasthan Royals,Jos Buttler,30,19,157.9,4,0,0
+429,2023,Rajasthan Royals,Sanju Samson,14,8,175.0,3,0,0
+429,2023,Rajasthan Royals,Shimron Hetmyer,41,21,195.2,6,2,0
+430,2023,Royal Challengers Bangalore,Virat Kohli,68,62,109.7,9,4,0
+430,2023,Royal Challengers Bangalore,AB de Villiers,71,38,186.8,7,4,0
+430,2023,Royal Challengers Bangalore,Glenn Maxwell,35,22,159.1,4,1,0
+430,2023,Kolkata Knight Riders,Andre Russell,43,24,179.2,5,1,1
+430,2023,Kolkata Knight Riders,Shubman Gill,34,26,130.8,2,1,0
+430,2023,Kolkata Knight Riders,Venkatesh Iyer,59,37,159.5,8,2,1
+431,2023,Sunrisers Hyderabad,David Warner,27,18,150.0,1,0,1
+431,2023,Sunrisers Hyderabad,Kane Williamson,21,18,116.7,3,1,0
+431,2023,Sunrisers Hyderabad,Nicholas Pooran,17,10,170.0,1,0,1
+431,2023,Chennai Super Kings,MS Dhoni,47,32,146.9,6,3,1
+431,2023,Chennai Super Kings,Faf du Plessis,35,27,129.6,5,2,0
+431,2023,Chennai Super Kings,Ruturaj Gaikwad,41,32,128.1,4,2,1
+432,2023,Chennai Super Kings,MS Dhoni,13,11,118.2,1,1,0
+432,2023,Chennai Super Kings,Faf du Plessis,53,38,139.5,5,3,0
+432,2023,Chennai Super Kings,Ruturaj Gaikwad,18,13,138.5,2,0,0
+432,2023,Mumbai Indians,Rohit Sharma,42,29,144.8,4,2,0
+432,2023,Mumbai Indians,Ishan Kishan,33,23,143.5,4,1,0
+432,2023,Mumbai Indians,Suryakumar Yadav,40,27,148.1,6,2,0
+433,2023,Chennai Super Kings,MS Dhoni,10,7,142.9,0,0,0
+433,2023,Chennai Super Kings,Faf du Plessis,37,26,142.3,3,1,1
+433,2023,Chennai Super Kings,Ruturaj Gaikwad,29,23,126.1,3,1,0
+433,2023,Royal Challengers Bangalore,Virat Kohli,55,39,141.0,10,3,1
+433,2023,Royal Challengers Bangalore,AB de Villiers,7,4,175.0,2,0,0
+433,2023,Royal Challengers Bangalore,Glenn Maxwell,33,18,183.3,3,2,0
+434,2023,Chennai Super Kings,MS Dhoni,27,16,168.8,4,1,0
+434,2023,Chennai Super Kings,Faf du Plessis,67,50,134.0,6,3,0
+434,2023,Chennai Super Kings,Ruturaj Gaikwad,32,23,139.1,2,1,0
+434,2023,Rajasthan Royals,Jos Buttler,60,33,181.8,7,4,0
+434,2023,Rajasthan Royals,Sanju Samson,24,18,133.3,2,1,0
+434,2023,Rajasthan Royals,Shimron Hetmyer,29,19,152.6,4,1,0
+435,2023,Chennai Super Kings,MS Dhoni,38,22,172.7,3,2,0
+435,2023,Chennai Super Kings,Faf du Plessis,47,31,151.6,3,2,0
+435,2023,Chennai Super Kings,Ruturaj Gaikwad,20,13,153.8,2,0,0
+435,2023,Delhi Capitals,Rishabh Pant,24,16,150.0,3,1,0
+435,2023,Delhi Capitals,Shikhar Dhawan,19,16,118.8,0,0,0
+435,2023,Delhi Capitals,Prithvi Shaw,36,21,171.4,5,1,0
+436,2023,Sunrisers Hyderabad,David Warner,36,25,144.0,4,2,0
+436,2023,Sunrisers Hyderabad,Kane Williamson,48,40,120.0,5,2,0
+436,2023,Sunrisers Hyderabad,Nicholas Pooran,45,21,214.3,6,2,0
+436,2023,Rajasthan Royals,Jos Buttler,65,40,162.5,7,4,0
+436,2023,Rajasthan Royals,Sanju Samson,31,18,172.2,4,2,0
+436,2023,Rajasthan Royals,Shimron Hetmyer,35,26,134.6,5,1,0
+437,2023,Chennai Super Kings,MS Dhoni,11,6,183.3,0,0,0
+437,2023,Chennai Super Kings,Faf du Plessis,12,10,120.0,3,0,0
+437,2023,Chennai Super Kings,Ruturaj Gaikwad,30,24,125.0,3,2,1
+437,2023,Punjab Kings,KL Rahul,67,59,113.6,7,3,0
+437,2023,Punjab Kings,Mayank Agarwal,60,47,127.7,8,3,0
+437,2023,Punjab Kings,Liam Livingstone,20,11,181.8,2,0,0
+438,2023,Kolkata Knight Riders,Andre Russell,26,16,162.5,2,1,0
+438,2023,Kolkata Knight Riders,Shubman Gill,43,33,130.3,6,3,0
+438,2023,Kolkata Knight Riders,Venkatesh Iyer,28,20,140.0,3,1,0
+438,2023,Mumbai Indians,Rohit Sharma,31,25,124.0,4,1,0
+438,2023,Mumbai Indians,Ishan Kishan,34,22,154.5,3,1,0
+438,2023,Mumbai Indians,Suryakumar Yadav,46,32,143.8,5,2,0
+439,2023,Kolkata Knight Riders,Andre Russell,43,21,204.8,5,2,0
+439,2023,Kolkata Knight Riders,Shubman Gill,29,22,131.8,4,1,0
+439,2023,Kolkata Knight Riders,Venkatesh Iyer,28,17,164.7,2,1,0
+439,2023,Delhi Capitals,Rishabh Pant,11,8,137.5,1,0,0
+439,2023,Delhi Capitals,Shikhar Dhawan,38,31,122.6,5,2,0
+439,2023,Delhi Capitals,Prithvi Shaw,23,14,164.3,2,0,0
+440,2023,Royal Challengers Bangalore,Virat Kohli,39,29,134.5,3,2,1
+440,2023,Royal Challengers Bangalore,AB de Villiers,54,35,154.3,6,3,0
+440,2023,Royal Challengers Bangalore,Glenn Maxwell,20,11,181.8,2,1,0
+440,2023,Sunrisers Hyderabad,David Warner,56,41,136.6,5,2,0
+440,2023,Sunrisers Hyderabad,Kane Williamson,34,26,130.8,4,1,1
+440,2023,Sunrisers Hyderabad,Nicholas Pooran,39,25,156.0,4,2,0
+441,2023,Royal Challengers Bangalore,Virat Kohli,41,32,128.1,3,2,0
+441,2023,Royal Challengers Bangalore,AB de Villiers,42,24,175.0,5,3,0
+441,2023,Royal Challengers Bangalore,Glenn Maxwell,26,17,152.9,2,1,0
+441,2023,Rajasthan Royals,Jos Buttler,40,23,173.9,4,1,0
+441,2023,Rajasthan Royals,Sanju Samson,16,10,160.0,3,0,0
+441,2023,Rajasthan Royals,Shimron Hetmyer,21,11,190.9,0,1,0
+442,2023,Kolkata Knight Riders,Andre Russell,34,18,188.9,3,2,0
+442,2023,Kolkata Knight Riders,Shubman Gill,12,10,120.0,1,0,0
+442,2023,Kolkata Knight Riders,Venkatesh Iyer,17,13,130.8,2,1,1
+442,2023,Royal Challengers Bangalore,Virat Kohli,66,38,173.7,9,4,0
+442,2023,Royal Challengers Bangalore,AB de Villiers,25,17,147.1,2,1,0
+442,2023,Royal Challengers Bangalore,Glenn Maxwell,34,21,161.9,4,1,0
+443,2023,Sunrisers Hyderabad,David Warner,76,54,140.7,7,5,0
+443,2023,Sunrisers Hyderabad,Kane Williamson,33,26,126.9,3,1,0
+443,2023,Sunrisers Hyderabad,Nicholas Pooran,48,33,145.5,4,3,0
+443,2023,Punjab Kings,KL Rahul,11,7,157.1,2,0,0
+443,2023,Punjab Kings,Mayank Agarwal,24,18,133.3,3,1,0
+443,2023,Punjab Kings,Liam Livingstone,62,36,172.2,7,3,1
+444,2023,Royal Challengers Bangalore,Virat Kohli,59,51,115.7,8,4,0
+444,2023,Royal Challengers Bangalore,AB de Villiers,57,33,172.7,6,4,0
+444,2023,Royal Challengers Bangalore,Glenn Maxwell,14,8,175.0,2,0,0
+444,2023,Rajasthan Royals,Jos Buttler,48,35,137.1,5,2,0
+444,2023,Rajasthan Royals,Sanju Samson,43,27,159.3,4,2,0
+444,2023,Rajasthan Royals,Shimron Hetmyer,23,13,176.9,3,0,0
+445,2023,Sunrisers Hyderabad,David Warner,27,22,122.7,2,1,0
+445,2023,Sunrisers Hyderabad,Kane Williamson,21,16,131.2,3,1,1
+445,2023,Sunrisers Hyderabad,Nicholas Pooran,50,32,156.2,6,3,0
+445,2023,Punjab Kings,KL Rahul,24,16,150.0,0,1,0
+445,2023,Punjab Kings,Mayank Agarwal,35,22,159.1,4,2,0
+445,2023,Punjab Kings,Liam Livingstone,53,28,189.3,5,3,0
+446,2023,Chennai Super Kings,MS Dhoni,17,12,141.7,2,1,0
+446,2023,Chennai Super Kings,Faf du Plessis,21,18,116.7,3,0,0
+446,2023,Chennai Super Kings,Ruturaj Gaikwad,47,39,120.5,6,2,0
+446,2023,Kolkata Knight Riders,Andre Russell,50,28,178.6,6,1,0
+446,2023,Kolkata Knight Riders,Shubman Gill,21,15,140.0,1,0,0
+446,2023,Kolkata Knight Riders,Venkatesh Iyer,39,23,169.6,3,2,0
+447,2023,Delhi Capitals,Rishabh Pant,63,46,137.0,8,4,0
+447,2023,Delhi Capitals,Shikhar Dhawan,36,28,128.6,5,3,0
+447,2023,Delhi Capitals,Prithvi Shaw,15,13,115.4,0,0,0
+447,2023,Chennai Super Kings,MS Dhoni,48,30,160.0,4,2,0
+447,2023,Chennai Super Kings,Faf du Plessis,21,15,140.0,3,1,0
+447,2023,Chennai Super Kings,Ruturaj Gaikwad,49,39,125.6,7,2,1
+448,2023,Rajasthan Royals,Jos Buttler,65,38,171.1,7,3,0
+448,2023,Rajasthan Royals,Sanju Samson,26,20,130.0,2,1,0
+448,2023,Rajasthan Royals,Shimron Hetmyer,34,22,154.5,3,1,0
+448,2023,Sunrisers Hyderabad,David Warner,35,23,152.2,5,2,1
+448,2023,Sunrisers Hyderabad,Kane Williamson,48,34,141.2,5,3,0
+448,2023,Sunrisers Hyderabad,Nicholas Pooran,43,24,179.2,4,2,0
+449,2023,Kolkata Knight Riders,Andre Russell,27,12,225.0,3,1,0
+449,2023,Kolkata Knight Riders,Shubman Gill,49,42,116.7,5,3,0
+449,2023,Kolkata Knight Riders,Venkatesh Iyer,46,32,143.8,6,3,1
+449,2023,Royal Challengers Bangalore,Virat Kohli,50,35,142.9,5,3,0
+449,2023,Royal Challengers Bangalore,AB de Villiers,40,30,133.3,5,2,0
+449,2023,Royal Challengers Bangalore,Glenn Maxwell,49,32,153.1,5,3,0
+450,2023,Kolkata Knight Riders,Andre Russell,26,12,216.7,3,0,0
+450,2023,Kolkata Knight Riders,Shubman Gill,20,16,125.0,3,1,0
+450,2023,Kolkata Knight Riders,Venkatesh Iyer,41,35,117.1,7,2,0
+450,2023,Mumbai Indians,Rohit Sharma,57,38,150.0,7,3,0
+450,2023,Mumbai Indians,Ishan Kishan,32,23,139.1,5,2,0
+450,2023,Mumbai Indians,Suryakumar Yadav,33,20,165.0,3,1,0
+451,2023,Delhi Capitals,Rishabh Pant,23,15,153.3,3,1,0
+451,2023,Delhi Capitals,Shikhar Dhawan,14,10,140.0,0,0,0
+451,2023,Delhi Capitals,Prithvi Shaw,28,19,147.4,3,0,1
+451,2023,Royal Challengers Bangalore,Virat Kohli,31,23,134.8,2,1,1
+451,2023,Royal Challengers Bangalore,AB de Villiers,34,20,170.0,3,2,0
+451,2023,Royal Challengers Bangalore,Glenn Maxwell,29,17,170.6,2,2,1
+452,2023,Delhi Capitals,Rishabh Pant,26,15,173.3,4,1,0
+452,2023,Delhi Capitals,Shikhar Dhawan,27,21,128.6,1,1,0
+452,2023,Delhi Capitals,Prithvi Shaw,23,13,176.9,1,1,0
+452,2023,Kolkata Knight Riders,Andre Russell,31,14,221.4,4,1,0
+452,2023,Kolkata Knight Riders,Shubman Gill,24,19,126.3,3,1,0
+452,2023,Kolkata Knight Riders,Venkatesh Iyer,29,22,131.8,4,1,0
+453,2023,Kolkata Knight Riders,Andre Russell,28,22,127.3,2,2,0
+453,2023,Kolkata Knight Riders,Shubman Gill,31,26,119.2,3,2,1
+453,2023,Kolkata Knight Riders,Venkatesh Iyer,20,16,125.0,2,1,0
+453,2023,Mumbai Indians,Rohit Sharma,52,44,118.2,6,3,0
+453,2023,Mumbai Indians,Ishan Kishan,6,4,150.0,0,0,0
+453,2023,Mumbai Indians,Suryakumar Yadav,48,30,160.0,7,3,0
+454,2023,Delhi Capitals,Rishabh Pant,51,32,159.4,5,2,0
+454,2023,Delhi Capitals,Shikhar Dhawan,49,35,140.0,5,3,0
+454,2023,Delhi Capitals,Prithvi Shaw,35,24,145.8,4,2,0
+454,2023,Royal Challengers Bangalore,Virat Kohli,57,47,121.3,6,3,0
+454,2023,Royal Challengers Bangalore,AB de Villiers,31,19,163.2,3,1,0
+454,2023,Royal Challengers Bangalore,Glenn Maxwell,46,25,184.0,5,2,0
+455,2023,Royal Challengers Bangalore,Virat Kohli,57,39,146.2,7,3,0
+455,2023,Royal Challengers Bangalore,AB de Villiers,39,24,162.5,4,1,0
+455,2023,Royal Challengers Bangalore,Glenn Maxwell,25,16,156.2,1,1,0
+455,2023,Chennai Super Kings,MS Dhoni,63,48,131.2,8,3,0
+455,2023,Chennai Super Kings,Faf du Plessis,29,23,126.1,2,1,0
+455,2023,Chennai Super Kings,Ruturaj Gaikwad,29,22,131.8,3,1,0
+456,2023,Delhi Capitals,Rishabh Pant,42,28,150.0,4,2,0
+456,2023,Delhi Capitals,Shikhar Dhawan,39,33,118.2,3,1,0
+456,2023,Delhi Capitals,Prithvi Shaw,37,22,168.2,3,3,1
+456,2023,Royal Challengers Bangalore,Virat Kohli,37,21,176.2,3,2,0
+456,2023,Royal Challengers Bangalore,AB de Villiers,75,40,187.5,8,5,0
+456,2023,Royal Challengers Bangalore,Glenn Maxwell,51,32,159.4,5,4,1

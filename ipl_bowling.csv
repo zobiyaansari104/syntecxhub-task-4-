@@ -1,0 +1,2737 @@
+match_id,season,team,player,overs,wickets,runs_conceded,economy
+1,2016,Chennai Super Kings,Deepak Chahar,4.0,3,32,8.0
+1,2016,Chennai Super Kings,Ravindra Jadeja,3.0,2,26,8.67
+1,2016,Chennai Super Kings,Dwayne Bravo,4.0,3,32,8.0
+1,2016,Rajasthan Royals,Trent Boult,4.0,4,30,7.5
+1,2016,Rajasthan Royals,Yuzvendra Chahal,4.0,6,27,6.75
+1,2016,Rajasthan Royals,Prasidh Krishna,3.0,2,28,9.33
+2,2016,Chennai Super Kings,Deepak Chahar,4.0,4,37,9.25
+2,2016,Chennai Super Kings,Ravindra Jadeja,4.0,1,33,8.25
+2,2016,Chennai Super Kings,Dwayne Bravo,3.0,2,25,8.33
+2,2016,Royal Challengers Bangalore,Mohammed Siraj,4.0,4,36,9.0
+2,2016,Royal Challengers Bangalore,Yuzvendra Chahal,3.0,3,19,6.33
+2,2016,Royal Challengers Bangalore,Harshal Patel,2.0,3,12,6.0
+3,2016,Rajasthan Royals,Trent Boult,4.0,4,31,7.75
+3,2016,Rajasthan Royals,Yuzvendra Chahal,4.0,5,26,6.5
+3,2016,Rajasthan Royals,Prasidh Krishna,2.0,1,23,11.5
+3,2016,Chennai Super Kings,Deepak Chahar,2.0,2,5,2.5
+3,2016,Chennai Super Kings,Ravindra Jadeja,2.0,2,18,9.0
+3,2016,Chennai Super Kings,Dwayne Bravo,3.0,3,21,7.0
+4,2016,Royal Challengers Bangalore,Mohammed Siraj,4.0,4,40,10.0
+4,2016,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,6,30,7.5
+4,2016,Royal Challengers Bangalore,Harshal Patel,4.0,6,35,8.75
+4,2016,Delhi Capitals,Kagiso Rabada,4.0,5,35,8.75
+4,2016,Delhi Capitals,Axar Patel,4.0,4,29,7.25
+4,2016,Delhi Capitals,Anrich Nortje,4.0,3,28,7.0
+5,2016,Rajasthan Royals,Trent Boult,4.0,3,39,9.75
+5,2016,Rajasthan Royals,Yuzvendra Chahal,4.0,7,21,5.25
+5,2016,Rajasthan Royals,Prasidh Krishna,4.0,3,35,8.75
+5,2016,Kolkata Knight Riders,Sunil Narine,3.0,3,23,7.67
+5,2016,Kolkata Knight Riders,Pat Cummins,4.0,2,32,8.0
+5,2016,Kolkata Knight Riders,Varun Chakravarthy,2.0,1,18,9.0
+6,2016,Mumbai Indians,Jasprit Bumrah,2.0,4,6,3.0
+6,2016,Mumbai Indians,Trent Boult,4.0,5,34,8.5
+6,2016,Mumbai Indians,Krunal Pandya,3.0,2,22,7.33
+6,2016,Chennai Super Kings,Deepak Chahar,2.0,1,19,9.5
+6,2016,Chennai Super Kings,Ravindra Jadeja,3.0,4,15,5.0
+6,2016,Chennai Super Kings,Dwayne Bravo,4.0,4,35,8.75
+7,2016,Punjab Kings,Mohammed Shami,3.0,3,22,7.33
+7,2016,Punjab Kings,Arshdeep Singh,4.0,4,41,10.25
+7,2016,Punjab Kings,Rahul Chahar,4.0,4,35,8.75
+7,2016,Royal Challengers Bangalore,Mohammed Siraj,3.0,3,27,9.0
+7,2016,Royal Challengers Bangalore,Yuzvendra Chahal,2.0,3,19,9.5
+7,2016,Royal Challengers Bangalore,Harshal Patel,4.0,5,37,9.25
+8,2016,Rajasthan Royals,Trent Boult,3.0,2,21,7.0
+8,2016,Rajasthan Royals,Yuzvendra Chahal,4.0,3,30,7.5
+8,2016,Rajasthan Royals,Prasidh Krishna,4.0,2,37,9.25
+8,2016,Royal Challengers Bangalore,Mohammed Siraj,4.0,4,33,8.25
+8,2016,Royal Challengers Bangalore,Yuzvendra Chahal,3.0,4,30,10.0
+8,2016,Royal Challengers Bangalore,Harshal Patel,4.0,5,35,8.75
+9,2016,Kolkata Knight Riders,Sunil Narine,3.0,2,26,8.67
+9,2016,Kolkata Knight Riders,Pat Cummins,4.0,4,31,7.75
+9,2016,Kolkata Knight Riders,Varun Chakravarthy,2.0,3,14,7.0
+9,2016,Mumbai Indians,Jasprit Bumrah,4.0,5,28,7.0
+9,2016,Mumbai Indians,Trent Boult,4.0,4,29,7.25
+9,2016,Mumbai Indians,Krunal Pandya,4.0,3,32,8.0
+10,2016,Royal Challengers Bangalore,Mohammed Siraj,4.0,3,36,9.0
+10,2016,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,4,26,6.5
+10,2016,Royal Challengers Bangalore,Harshal Patel,4.0,5,30,7.5
+10,2016,Sunrisers Hyderabad,Bhuvneshwar Kumar,3.0,3,16,5.33
+10,2016,Sunrisers Hyderabad,T Natarajan,4.0,3,30,7.5
+10,2016,Sunrisers Hyderabad,Rashid Khan,4.0,5,26,6.5
+11,2016,Royal Challengers Bangalore,Mohammed Siraj,3.0,4,32,10.67
+11,2016,Royal Challengers Bangalore,Yuzvendra Chahal,3.0,4,20,6.67
+11,2016,Royal Challengers Bangalore,Harshal Patel,2.0,2,13,6.5
+11,2016,Delhi Capitals,Kagiso Rabada,4.0,5,25,6.25
+11,2016,Delhi Capitals,Axar Patel,3.0,2,27,9.0
+11,2016,Delhi Capitals,Anrich Nortje,4.0,4,43,10.75
+12,2016,Chennai Super Kings,Deepak Chahar,4.0,5,27,6.75
+12,2016,Chennai Super Kings,Ravindra Jadeja,4.0,2,41,10.25
+12,2016,Chennai Super Kings,Dwayne Bravo,4.0,5,39,9.75
+12,2016,Royal Challengers Bangalore,Mohammed Siraj,4.0,5,35,8.75
+12,2016,Royal Challengers Bangalore,Yuzvendra Chahal,3.0,3,20,6.67
+12,2016,Royal Challengers Bangalore,Harshal Patel,4.0,5,39,9.75
+13,2016,Royal Challengers Bangalore,Mohammed Siraj,4.0,4,26,6.5
+13,2016,Royal Challengers Bangalore,Yuzvendra Chahal,2.0,1,14,7.0
+13,2016,Royal Challengers Bangalore,Harshal Patel,4.0,5,31,7.75
+13,2016,Chennai Super Kings,Deepak Chahar,4.0,3,29,7.25
+13,2016,Chennai Super Kings,Ravindra Jadeja,4.0,3,29,7.25
+13,2016,Chennai Super Kings,Dwayne Bravo,3.0,3,21,7.0
+14,2016,Rajasthan Royals,Trent Boult,3.0,2,30,10.0
+14,2016,Rajasthan Royals,Yuzvendra Chahal,3.0,4,24,8.0
+14,2016,Rajasthan Royals,Prasidh Krishna,4.0,3,29,7.25
+14,2016,Delhi Capitals,Kagiso Rabada,2.0,2,15,7.5
+14,2016,Delhi Capitals,Axar Patel,4.0,4,34,8.5
+14,2016,Delhi Capitals,Anrich Nortje,3.0,4,26,8.67
+15,2016,Royal Challengers Bangalore,Mohammed Siraj,3.0,3,24,8.0
+15,2016,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,3,29,7.25
+15,2016,Royal Challengers Bangalore,Harshal Patel,4.0,5,34,8.5
+15,2016,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,5,30,7.5
+15,2016,Sunrisers Hyderabad,T Natarajan,4.0,4,39,9.75
+15,2016,Sunrisers Hyderabad,Rashid Khan,2.0,2,15,7.5
+16,2016,Rajasthan Royals,Trent Boult,2.0,3,17,8.5
+16,2016,Rajasthan Royals,Yuzvendra Chahal,4.0,6,30,7.5
+16,2016,Rajasthan Royals,Prasidh Krishna,3.0,2,30,10.0
+16,2016,Kolkata Knight Riders,Sunil Narine,3.0,1,15,5.0
+16,2016,Kolkata Knight Riders,Pat Cummins,4.0,4,32,8.0
+16,2016,Kolkata Knight Riders,Varun Chakravarthy,4.0,4,29,7.25
+17,2016,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,4,23,5.75
+17,2016,Sunrisers Hyderabad,T Natarajan,4.0,4,39,9.75
+17,2016,Sunrisers Hyderabad,Rashid Khan,4.0,4,29,7.25
+17,2016,Chennai Super Kings,Deepak Chahar,4.0,4,34,8.5
+17,2016,Chennai Super Kings,Ravindra Jadeja,4.0,3,27,6.75
+17,2016,Chennai Super Kings,Dwayne Bravo,4.0,4,35,8.75
+18,2016,Mumbai Indians,Jasprit Bumrah,2.0,1,18,9.0
+18,2016,Mumbai Indians,Trent Boult,3.0,5,21,7.0
+18,2016,Mumbai Indians,Krunal Pandya,4.0,4,33,8.25
+18,2016,Punjab Kings,Mohammed Shami,2.0,0,14,7.0
+18,2016,Punjab Kings,Arshdeep Singh,3.0,3,27,9.0
+18,2016,Punjab Kings,Rahul Chahar,4.0,3,28,7.0
+19,2016,Mumbai Indians,Jasprit Bumrah,4.0,5,24,6.0
+19,2016,Mumbai Indians,Trent Boult,3.0,5,22,7.33
+19,2016,Mumbai Indians,Krunal Pandya,4.0,4,35,8.75
+19,2016,Rajasthan Royals,Trent Boult,3.0,3,22,7.33
+19,2016,Rajasthan Royals,Yuzvendra Chahal,4.0,6,34,8.5
+19,2016,Rajasthan Royals,Prasidh Krishna,2.0,2,19,9.5
+20,2016,Delhi Capitals,Kagiso Rabada,4.0,6,34,8.5
+20,2016,Delhi Capitals,Axar Patel,4.0,3,31,7.75
+20,2016,Delhi Capitals,Anrich Nortje,4.0,3,28,7.0
+20,2016,Mumbai Indians,Jasprit Bumrah,4.0,3,26,6.5
+20,2016,Mumbai Indians,Trent Boult,4.0,3,26,6.5
+20,2016,Mumbai Indians,Krunal Pandya,4.0,4,39,9.75
+21,2016,Rajasthan Royals,Trent Boult,3.0,1,24,8.0
+21,2016,Rajasthan Royals,Yuzvendra Chahal,2.0,1,12,6.0
+21,2016,Rajasthan Royals,Prasidh Krishna,4.0,2,29,7.25
+21,2016,Punjab Kings,Mohammed Shami,4.0,5,34,8.5
+21,2016,Punjab Kings,Arshdeep Singh,4.0,5,34,8.5
+21,2016,Punjab Kings,Rahul Chahar,4.0,3,32,8.0
+22,2016,Kolkata Knight Riders,Sunil Narine,4.0,4,25,6.25
+22,2016,Kolkata Knight Riders,Pat Cummins,3.0,1,21,7.0
+22,2016,Kolkata Knight Riders,Varun Chakravarthy,4.0,5,31,7.75
+22,2016,Sunrisers Hyderabad,Bhuvneshwar Kumar,2.0,2,13,6.5
+22,2016,Sunrisers Hyderabad,T Natarajan,3.0,2,26,8.67
+22,2016,Sunrisers Hyderabad,Rashid Khan,3.0,2,19,6.33
+23,2016,Delhi Capitals,Kagiso Rabada,3.0,3,17,5.67
+23,2016,Delhi Capitals,Axar Patel,2.0,1,15,7.5
+23,2016,Delhi Capitals,Anrich Nortje,4.0,4,29,7.25
+23,2016,Mumbai Indians,Jasprit Bumrah,2.0,1,16,8.0
+23,2016,Mumbai Indians,Trent Boult,2.0,1,13,6.5
+23,2016,Mumbai Indians,Krunal Pandya,4.0,4,30,7.5
+24,2016,Delhi Capitals,Kagiso Rabada,4.0,5,36,9.0
+24,2016,Delhi Capitals,Axar Patel,4.0,4,34,8.5
+24,2016,Delhi Capitals,Anrich Nortje,3.0,3,26,8.67
+24,2016,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,3,25,6.25
+24,2016,Sunrisers Hyderabad,T Natarajan,3.0,4,28,9.33
+24,2016,Sunrisers Hyderabad,Rashid Khan,4.0,5,22,5.5
+25,2016,Chennai Super Kings,Deepak Chahar,3.0,3,26,8.67
+25,2016,Chennai Super Kings,Ravindra Jadeja,4.0,3,33,8.25
+25,2016,Chennai Super Kings,Dwayne Bravo,3.0,3,36,12.0
+25,2016,Mumbai Indians,Jasprit Bumrah,2.0,1,24,12.0
+25,2016,Mumbai Indians,Trent Boult,2.0,2,19,9.5
+25,2016,Mumbai Indians,Krunal Pandya,4.0,3,33,8.25
+26,2016,Royal Challengers Bangalore,Mohammed Siraj,4.0,5,38,9.5
+26,2016,Royal Challengers Bangalore,Yuzvendra Chahal,2.0,1,12,6.0
+26,2016,Royal Challengers Bangalore,Harshal Patel,4.0,6,44,11.0
+26,2016,Kolkata Knight Riders,Sunil Narine,3.0,2,22,7.33
+26,2016,Kolkata Knight Riders,Pat Cummins,4.0,3,33,8.25
+26,2016,Kolkata Knight Riders,Varun Chakravarthy,4.0,4,37,9.25
+27,2016,Mumbai Indians,Jasprit Bumrah,2.0,2,11,5.5
+27,2016,Mumbai Indians,Trent Boult,4.0,4,32,8.0
+27,2016,Mumbai Indians,Krunal Pandya,2.0,2,21,10.5
+27,2016,Royal Challengers Bangalore,Mohammed Siraj,4.0,4,33,8.25
+27,2016,Royal Challengers Bangalore,Yuzvendra Chahal,2.0,2,14,7.0
+27,2016,Royal Challengers Bangalore,Harshal Patel,2.0,2,17,8.5
+28,2016,Mumbai Indians,Jasprit Bumrah,2.0,2,7,3.5
+28,2016,Mumbai Indians,Trent Boult,4.0,4,38,9.5
+28,2016,Mumbai Indians,Krunal Pandya,4.0,3,32,8.0
+28,2016,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,5,31,7.75
+28,2016,Sunrisers Hyderabad,T Natarajan,4.0,3,30,7.5
+28,2016,Sunrisers Hyderabad,Rashid Khan,2.0,3,14,7.0
+29,2016,Punjab Kings,Mohammed Shami,4.0,4,28,7.0
+29,2016,Punjab Kings,Arshdeep Singh,2.0,1,27,13.5
+29,2016,Punjab Kings,Rahul Chahar,4.0,3,27,6.75
+29,2016,Delhi Capitals,Kagiso Rabada,4.0,4,28,7.0
+29,2016,Delhi Capitals,Axar Patel,2.0,1,14,7.0
+29,2016,Delhi Capitals,Anrich Nortje,4.0,4,37,9.25
+30,2016,Royal Challengers Bangalore,Mohammed Siraj,3.0,3,25,8.33
+30,2016,Royal Challengers Bangalore,Yuzvendra Chahal,3.0,4,21,7.0
+30,2016,Royal Challengers Bangalore,Harshal Patel,3.0,4,27,9.0
+30,2016,Chennai Super Kings,Deepak Chahar,3.0,1,19,6.33
+30,2016,Chennai Super Kings,Ravindra Jadeja,3.0,3,29,9.67
+30,2016,Chennai Super Kings,Dwayne Bravo,4.0,4,32,8.0
+31,2016,Royal Challengers Bangalore,Mohammed Siraj,3.0,2,24,8.0
+31,2016,Royal Challengers Bangalore,Yuzvendra Chahal,3.0,2,25,8.33
+31,2016,Royal Challengers Bangalore,Harshal Patel,3.0,2,22,7.33
+31,2016,Kolkata Knight Riders,Sunil Narine,4.0,3,29,7.25
+31,2016,Kolkata Knight Riders,Pat Cummins,4.0,4,36,9.0
+31,2016,Kolkata Knight Riders,Varun Chakravarthy,4.0,4,25,6.25
+32,2016,Rajasthan Royals,Trent Boult,4.0,4,33,8.25
+32,2016,Rajasthan Royals,Yuzvendra Chahal,2.0,2,14,7.0
+32,2016,Rajasthan Royals,Prasidh Krishna,4.0,4,37,9.25
+32,2016,Delhi Capitals,Kagiso Rabada,4.0,4,34,8.5
+32,2016,Delhi Capitals,Axar Patel,4.0,4,28,7.0
+32,2016,Delhi Capitals,Anrich Nortje,4.0,4,37,9.25
+33,2016,Punjab Kings,Mohammed Shami,2.0,2,15,7.5
+33,2016,Punjab Kings,Arshdeep Singh,4.0,4,35,8.75
+33,2016,Punjab Kings,Rahul Chahar,4.0,4,27,6.75
+33,2016,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,4,32,8.0
+33,2016,Sunrisers Hyderabad,T Natarajan,4.0,4,36,9.0
+33,2016,Sunrisers Hyderabad,Rashid Khan,2.0,3,10,5.0
+34,2016,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,3,31,7.75
+34,2016,Sunrisers Hyderabad,T Natarajan,4.0,3,35,8.75
+34,2016,Sunrisers Hyderabad,Rashid Khan,4.0,5,36,9.0
+34,2016,Chennai Super Kings,Deepak Chahar,4.0,3,24,6.0
+34,2016,Chennai Super Kings,Ravindra Jadeja,2.0,3,15,7.5
+34,2016,Chennai Super Kings,Dwayne Bravo,2.0,2,18,9.0
+35,2016,Rajasthan Royals,Trent Boult,2.0,2,13,6.5
+35,2016,Rajasthan Royals,Yuzvendra Chahal,4.0,4,21,5.25
+35,2016,Rajasthan Royals,Prasidh Krishna,4.0,3,38,9.5
+35,2016,Punjab Kings,Mohammed Shami,2.0,2,15,7.5
+35,2016,Punjab Kings,Arshdeep Singh,4.0,3,40,10.0
+35,2016,Punjab Kings,Rahul Chahar,4.0,3,40,10.0
+36,2016,Delhi Capitals,Kagiso Rabada,3.0,2,26,8.67
+36,2016,Delhi Capitals,Axar Patel,4.0,5,24,6.0
+36,2016,Delhi Capitals,Anrich Nortje,2.0,0,14,7.0
+36,2016,Chennai Super Kings,Deepak Chahar,4.0,5,29,7.25
+36,2016,Chennai Super Kings,Ravindra Jadeja,4.0,4,25,6.25
+36,2016,Chennai Super Kings,Dwayne Bravo,4.0,5,35,8.75
+37,2016,Chennai Super Kings,Deepak Chahar,4.0,3,32,8.0
+37,2016,Chennai Super Kings,Ravindra Jadeja,4.0,4,31,7.75
+37,2016,Chennai Super Kings,Dwayne Bravo,4.0,3,39,9.75
+37,2016,Sunrisers Hyderabad,Bhuvneshwar Kumar,2.0,1,20,10.0
+37,2016,Sunrisers Hyderabad,T Natarajan,4.0,4,35,8.75
+37,2016,Sunrisers Hyderabad,Rashid Khan,4.0,3,26,6.5
+38,2016,Kolkata Knight Riders,Sunil Narine,3.0,3,21,7.0
+38,2016,Kolkata Knight Riders,Pat Cummins,4.0,4,32,8.0
+38,2016,Kolkata Knight Riders,Varun Chakravarthy,4.0,4,34,8.5
+38,2016,Mumbai Indians,Jasprit Bumrah,4.0,4,32,8.0
+38,2016,Mumbai Indians,Trent Boult,4.0,5,34,8.5
+38,2016,Mumbai Indians,Krunal Pandya,2.0,1,17,8.5
+39,2016,Rajasthan Royals,Trent Boult,4.0,4,36,9.0
+39,2016,Rajasthan Royals,Yuzvendra Chahal,4.0,6,27,6.75
+39,2016,Rajasthan Royals,Prasidh Krishna,2.0,2,19,9.5
+39,2016,Punjab Kings,Mohammed Shami,2.0,1,16,8.0
+39,2016,Punjab Kings,Arshdeep Singh,2.0,1,21,10.5
+39,2016,Punjab Kings,Rahul Chahar,4.0,3,30,7.5
+40,2016,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,4,28,7.0
+40,2016,Sunrisers Hyderabad,T Natarajan,4.0,3,40,10.0
+40,2016,Sunrisers Hyderabad,Rashid Khan,3.0,4,21,7.0
+40,2016,Punjab Kings,Mohammed Shami,2.0,2,19,9.5
+40,2016,Punjab Kings,Arshdeep Singh,4.0,5,36,9.0
+40,2016,Punjab Kings,Rahul Chahar,3.0,2,22,7.33
+41,2016,Mumbai Indians,Jasprit Bumrah,4.0,6,25,6.25
+41,2016,Mumbai Indians,Trent Boult,4.0,5,40,10.0
+41,2016,Mumbai Indians,Krunal Pandya,4.0,3,41,10.25
+41,2016,Royal Challengers Bangalore,Mohammed Siraj,4.0,5,34,8.5
+41,2016,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,4,27,6.75
+41,2016,Royal Challengers Bangalore,Harshal Patel,4.0,6,36,9.0
+42,2016,Sunrisers Hyderabad,Bhuvneshwar Kumar,3.0,3,17,5.67
+42,2016,Sunrisers Hyderabad,T Natarajan,4.0,3,30,7.5
+42,2016,Sunrisers Hyderabad,Rashid Khan,4.0,5,28,7.0
+42,2016,Punjab Kings,Mohammed Shami,4.0,4,36,9.0
+42,2016,Punjab Kings,Arshdeep Singh,4.0,4,34,8.5
+42,2016,Punjab Kings,Rahul Chahar,4.0,4,32,8.0
+43,2016,Chennai Super Kings,Deepak Chahar,2.0,1,16,8.0
+43,2016,Chennai Super Kings,Ravindra Jadeja,4.0,3,27,6.75
+43,2016,Chennai Super Kings,Dwayne Bravo,3.0,4,24,8.0
+43,2016,Delhi Capitals,Kagiso Rabada,4.0,4,27,6.75
+43,2016,Delhi Capitals,Axar Patel,3.0,2,25,8.33
+43,2016,Delhi Capitals,Anrich Nortje,4.0,3,35,8.75
+44,2016,Delhi Capitals,Kagiso Rabada,4.0,4,29,7.25
+44,2016,Delhi Capitals,Axar Patel,4.0,4,25,6.25
+44,2016,Delhi Capitals,Anrich Nortje,4.0,4,36,9.0
+44,2016,Rajasthan Royals,Trent Boult,2.0,2,10,5.0
+44,2016,Rajasthan Royals,Yuzvendra Chahal,2.0,3,14,7.0
+44,2016,Rajasthan Royals,Prasidh Krishna,2.0,1,13,6.5
+45,2016,Chennai Super Kings,Deepak Chahar,2.0,1,7,3.5
+45,2016,Chennai Super Kings,Ravindra Jadeja,4.0,4,33,8.25
+45,2016,Chennai Super Kings,Dwayne Bravo,3.0,3,25,8.33
+45,2016,Delhi Capitals,Kagiso Rabada,4.0,5,30,7.5
+45,2016,Delhi Capitals,Axar Patel,4.0,3,29,7.25
+45,2016,Delhi Capitals,Anrich Nortje,4.0,3,37,9.25
+46,2016,Royal Challengers Bangalore,Mohammed Siraj,4.0,3,28,7.0
+46,2016,Royal Challengers Bangalore,Yuzvendra Chahal,3.0,4,22,7.33
+46,2016,Royal Challengers Bangalore,Harshal Patel,3.0,5,24,8.0
+46,2016,Delhi Capitals,Kagiso Rabada,4.0,4,32,8.0
+46,2016,Delhi Capitals,Axar Patel,3.0,3,26,8.67
+46,2016,Delhi Capitals,Anrich Nortje,2.0,0,17,8.5
+47,2016,Rajasthan Royals,Trent Boult,4.0,5,29,7.25
+47,2016,Rajasthan Royals,Yuzvendra Chahal,3.0,5,24,8.0
+47,2016,Rajasthan Royals,Prasidh Krishna,3.0,2,27,9.0
+47,2016,Sunrisers Hyderabad,Bhuvneshwar Kumar,3.0,1,23,7.67
+47,2016,Sunrisers Hyderabad,T Natarajan,4.0,3,35,8.75
+47,2016,Sunrisers Hyderabad,Rashid Khan,3.0,2,17,5.67
+48,2016,Punjab Kings,Mohammed Shami,4.0,4,31,7.75
+48,2016,Punjab Kings,Arshdeep Singh,3.0,3,25,8.33
+48,2016,Punjab Kings,Rahul Chahar,4.0,4,25,6.25
+48,2016,Chennai Super Kings,Deepak Chahar,4.0,3,25,6.25
+48,2016,Chennai Super Kings,Ravindra Jadeja,3.0,2,19,6.33
+48,2016,Chennai Super Kings,Dwayne Bravo,2.0,1,14,7.0
+49,2016,Rajasthan Royals,Trent Boult,2.0,1,11,5.5
+49,2016,Rajasthan Royals,Yuzvendra Chahal,4.0,6,26,6.5
+49,2016,Rajasthan Royals,Prasidh Krishna,4.0,2,40,10.0
+49,2016,Kolkata Knight Riders,Sunil Narine,3.0,2,20,6.67
+49,2016,Kolkata Knight Riders,Pat Cummins,3.0,2,25,8.33
+49,2016,Kolkata Knight Riders,Varun Chakravarthy,2.0,3,15,7.5
+50,2016,Kolkata Knight Riders,Sunil Narine,4.0,5,24,6.0
+50,2016,Kolkata Knight Riders,Pat Cummins,4.0,4,33,8.25
+50,2016,Kolkata Knight Riders,Varun Chakravarthy,3.0,4,19,6.33
+50,2016,Chennai Super Kings,Deepak Chahar,4.0,2,38,9.5
+50,2016,Chennai Super Kings,Ravindra Jadeja,3.0,3,25,8.33
+50,2016,Chennai Super Kings,Dwayne Bravo,3.0,3,22,7.33
+51,2016,Rajasthan Royals,Trent Boult,3.0,3,19,6.33
+51,2016,Rajasthan Royals,Yuzvendra Chahal,3.0,4,24,8.0
+51,2016,Rajasthan Royals,Prasidh Krishna,2.0,1,17,8.5
+51,2016,Delhi Capitals,Kagiso Rabada,2.0,1,15,7.5
+51,2016,Delhi Capitals,Axar Patel,4.0,3,31,7.75
+51,2016,Delhi Capitals,Anrich Nortje,4.0,5,35,8.75
+52,2016,Chennai Super Kings,Deepak Chahar,3.0,2,27,9.0
+52,2016,Chennai Super Kings,Ravindra Jadeja,4.0,2,23,5.75
+52,2016,Chennai Super Kings,Dwayne Bravo,4.0,4,35,8.75
+52,2016,Sunrisers Hyderabad,Bhuvneshwar Kumar,3.0,3,21,7.0
+52,2016,Sunrisers Hyderabad,T Natarajan,4.0,4,30,7.5
+52,2016,Sunrisers Hyderabad,Rashid Khan,2.0,2,13,6.5
+53,2016,Kolkata Knight Riders,Sunil Narine,4.0,4,25,6.25
+53,2016,Kolkata Knight Riders,Pat Cummins,2.0,2,17,8.5
+53,2016,Kolkata Knight Riders,Varun Chakravarthy,4.0,5,27,6.75
+53,2016,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,5,31,7.75
+53,2016,Sunrisers Hyderabad,T Natarajan,4.0,3,30,7.5
+53,2016,Sunrisers Hyderabad,Rashid Khan,3.0,3,18,6.0
+54,2016,Rajasthan Royals,Trent Boult,4.0,5,31,7.75
+54,2016,Rajasthan Royals,Yuzvendra Chahal,4.0,5,33,8.25
+54,2016,Rajasthan Royals,Prasidh Krishna,3.0,1,17,5.67
+54,2016,Chennai Super Kings,Deepak Chahar,2.0,1,19,9.5
+54,2016,Chennai Super Kings,Ravindra Jadeja,4.0,4,19,4.75
+54,2016,Chennai Super Kings,Dwayne Bravo,4.0,5,35,8.75
+55,2016,Mumbai Indians,Jasprit Bumrah,2.0,4,23,11.5
+55,2016,Mumbai Indians,Trent Boult,4.0,4,37,9.25
+55,2016,Mumbai Indians,Krunal Pandya,4.0,2,30,7.5
+55,2016,Sunrisers Hyderabad,Bhuvneshwar Kumar,3.0,2,18,6.0
+55,2016,Sunrisers Hyderabad,T Natarajan,4.0,4,36,9.0
+55,2016,Sunrisers Hyderabad,Rashid Khan,3.0,3,20,6.67
+56,2016,Royal Challengers Bangalore,Mohammed Siraj,3.0,4,21,7.0
+56,2016,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,6,30,7.5
+56,2016,Royal Challengers Bangalore,Harshal Patel,4.0,4,32,8.0
+56,2016,Chennai Super Kings,Deepak Chahar,3.0,3,27,9.0
+56,2016,Chennai Super Kings,Ravindra Jadeja,4.0,3,29,7.25
+56,2016,Chennai Super Kings,Dwayne Bravo,4.0,4,36,9.0
+57,2017,Sunrisers Hyderabad,Bhuvneshwar Kumar,2.0,3,13,6.5
+57,2017,Sunrisers Hyderabad,T Natarajan,4.0,3,28,7.0
+57,2017,Sunrisers Hyderabad,Rashid Khan,2.0,2,14,7.0
+57,2017,Delhi Capitals,Kagiso Rabada,3.0,4,26,8.67
+57,2017,Delhi Capitals,Axar Patel,4.0,3,28,7.0
+57,2017,Delhi Capitals,Anrich Nortje,4.0,4,33,8.25
+58,2017,Sunrisers Hyderabad,Bhuvneshwar Kumar,2.0,1,15,7.5
+58,2017,Sunrisers Hyderabad,T Natarajan,2.0,2,16,8.0
+58,2017,Sunrisers Hyderabad,Rashid Khan,4.0,4,20,5.0
+58,2017,Rajasthan Royals,Trent Boult,4.0,3,28,7.0
+58,2017,Rajasthan Royals,Yuzvendra Chahal,4.0,6,34,8.5
+58,2017,Rajasthan Royals,Prasidh Krishna,4.0,1,39,9.75
+59,2017,Chennai Super Kings,Deepak Chahar,4.0,3,28,7.0
+59,2017,Chennai Super Kings,Ravindra Jadeja,3.0,2,29,9.67
+59,2017,Chennai Super Kings,Dwayne Bravo,4.0,5,34,8.5
+59,2017,Sunrisers Hyderabad,Bhuvneshwar Kumar,2.0,1,20,10.0
+59,2017,Sunrisers Hyderabad,T Natarajan,4.0,3,37,9.25
+59,2017,Sunrisers Hyderabad,Rashid Khan,4.0,6,24,6.0
+60,2017,Rajasthan Royals,Trent Boult,2.0,1,19,9.5
+60,2017,Rajasthan Royals,Yuzvendra Chahal,3.0,2,27,9.0
+60,2017,Rajasthan Royals,Prasidh Krishna,3.0,2,23,7.67
+60,2017,Royal Challengers Bangalore,Mohammed Siraj,3.0,3,26,8.67
+60,2017,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,3,27,6.75
+60,2017,Royal Challengers Bangalore,Harshal Patel,4.0,6,42,10.5
+61,2017,Mumbai Indians,Jasprit Bumrah,2.0,2,9,4.5
+61,2017,Mumbai Indians,Trent Boult,3.0,2,22,7.33
+61,2017,Mumbai Indians,Krunal Pandya,4.0,4,29,7.25
+61,2017,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,2,28,7.0
+61,2017,Sunrisers Hyderabad,T Natarajan,4.0,5,36,9.0
+61,2017,Sunrisers Hyderabad,Rashid Khan,3.0,2,19,6.33
+62,2017,Chennai Super Kings,Deepak Chahar,2.0,0,18,9.0
+62,2017,Chennai Super Kings,Ravindra Jadeja,4.0,4,31,7.75
+62,2017,Chennai Super Kings,Dwayne Bravo,4.0,4,30,7.5
+62,2017,Rajasthan Royals,Trent Boult,4.0,5,39,9.75
+62,2017,Rajasthan Royals,Yuzvendra Chahal,4.0,4,33,8.25
+62,2017,Rajasthan Royals,Prasidh Krishna,3.0,1,25,8.33
+63,2017,Royal Challengers Bangalore,Mohammed Siraj,4.0,4,35,8.75
+63,2017,Royal Challengers Bangalore,Yuzvendra Chahal,2.0,3,16,8.0
+63,2017,Royal Challengers Bangalore,Harshal Patel,3.0,3,32,10.67
+63,2017,Chennai Super Kings,Deepak Chahar,4.0,4,35,8.75
+63,2017,Chennai Super Kings,Ravindra Jadeja,4.0,4,26,6.5
+63,2017,Chennai Super Kings,Dwayne Bravo,4.0,5,38,9.5
+64,2017,Punjab Kings,Mohammed Shami,4.0,4,36,9.0
+64,2017,Punjab Kings,Arshdeep Singh,4.0,3,38,9.5
+64,2017,Punjab Kings,Rahul Chahar,2.0,2,15,7.5
+64,2017,Rajasthan Royals,Trent Boult,4.0,5,29,7.25
+64,2017,Rajasthan Royals,Yuzvendra Chahal,3.0,4,21,7.0
+64,2017,Rajasthan Royals,Prasidh Krishna,4.0,3,31,7.75
+65,2017,Kolkata Knight Riders,Sunil Narine,4.0,3,25,6.25
+65,2017,Kolkata Knight Riders,Pat Cummins,4.0,3,33,8.25
+65,2017,Kolkata Knight Riders,Varun Chakravarthy,4.0,6,33,8.25
+65,2017,Royal Challengers Bangalore,Mohammed Siraj,3.0,3,11,3.67
+65,2017,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,4,26,6.5
+65,2017,Royal Challengers Bangalore,Harshal Patel,4.0,6,25,6.25
+66,2017,Royal Challengers Bangalore,Mohammed Siraj,4.0,4,35,8.75
+66,2017,Royal Challengers Bangalore,Yuzvendra Chahal,2.0,2,15,7.5
+66,2017,Royal Challengers Bangalore,Harshal Patel,4.0,5,34,8.5
+66,2017,Kolkata Knight Riders,Sunil Narine,4.0,5,34,8.5
+66,2017,Kolkata Knight Riders,Pat Cummins,2.0,2,17,8.5
+66,2017,Kolkata Knight Riders,Varun Chakravarthy,2.0,0,19,9.5
+67,2017,Kolkata Knight Riders,Sunil Narine,4.0,3,29,7.25
+67,2017,Kolkata Knight Riders,Pat Cummins,3.0,1,35,11.67
+67,2017,Kolkata Knight Riders,Varun Chakravarthy,4.0,4,27,6.75
+67,2017,Sunrisers Hyderabad,Bhuvneshwar Kumar,2.0,1,23,11.5
+67,2017,Sunrisers Hyderabad,T Natarajan,4.0,4,43,10.75
+67,2017,Sunrisers Hyderabad,Rashid Khan,4.0,4,32,8.0
+68,2017,Sunrisers Hyderabad,Bhuvneshwar Kumar,2.0,1,21,10.5
+68,2017,Sunrisers Hyderabad,T Natarajan,4.0,4,41,10.25
+68,2017,Sunrisers Hyderabad,Rashid Khan,4.0,3,23,5.75
+68,2017,Royal Challengers Bangalore,Mohammed Siraj,2.0,2,20,10.0
+68,2017,Royal Challengers Bangalore,Yuzvendra Chahal,2.0,3,9,4.5
+68,2017,Royal Challengers Bangalore,Harshal Patel,4.0,4,38,9.5
+69,2017,Kolkata Knight Riders,Sunil Narine,2.0,2,17,8.5
+69,2017,Kolkata Knight Riders,Pat Cummins,4.0,4,34,8.5
+69,2017,Kolkata Knight Riders,Varun Chakravarthy,4.0,4,32,8.0
+69,2017,Delhi Capitals,Kagiso Rabada,4.0,4,33,8.25
+69,2017,Delhi Capitals,Axar Patel,4.0,3,25,6.25
+69,2017,Delhi Capitals,Anrich Nortje,2.0,3,13,6.5
+70,2017,Kolkata Knight Riders,Sunil Narine,4.0,4,28,7.0
+70,2017,Kolkata Knight Riders,Pat Cummins,4.0,4,30,7.5
+70,2017,Kolkata Knight Riders,Varun Chakravarthy,4.0,4,28,7.0
+70,2017,Mumbai Indians,Jasprit Bumrah,4.0,5,33,8.25
+70,2017,Mumbai Indians,Trent Boult,4.0,5,37,9.25
+70,2017,Mumbai Indians,Krunal Pandya,4.0,3,33,8.25
+71,2017,Delhi Capitals,Kagiso Rabada,3.0,2,27,9.0
+71,2017,Delhi Capitals,Axar Patel,4.0,4,30,7.5
+71,2017,Delhi Capitals,Anrich Nortje,3.0,2,31,10.33
+71,2017,Chennai Super Kings,Deepak Chahar,4.0,4,29,7.25
+71,2017,Chennai Super Kings,Ravindra Jadeja,4.0,4,34,8.5
+71,2017,Chennai Super Kings,Dwayne Bravo,2.0,1,14,7.0
+72,2017,Mumbai Indians,Jasprit Bumrah,2.0,2,15,7.5
+72,2017,Mumbai Indians,Trent Boult,3.0,3,22,7.33
+72,2017,Mumbai Indians,Krunal Pandya,3.0,3,24,8.0
+72,2017,Rajasthan Royals,Trent Boult,3.0,2,21,7.0
+72,2017,Rajasthan Royals,Yuzvendra Chahal,4.0,4,29,7.25
+72,2017,Rajasthan Royals,Prasidh Krishna,2.0,1,10,5.0
+73,2017,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,5,21,5.25
+73,2017,Sunrisers Hyderabad,T Natarajan,4.0,3,38,9.5
+73,2017,Sunrisers Hyderabad,Rashid Khan,2.0,3,12,6.0
+73,2017,Mumbai Indians,Jasprit Bumrah,4.0,6,22,5.5
+73,2017,Mumbai Indians,Trent Boult,4.0,5,34,8.5
+73,2017,Mumbai Indians,Krunal Pandya,2.0,0,12,6.0
+74,2017,Mumbai Indians,Jasprit Bumrah,4.0,4,27,6.75
+74,2017,Mumbai Indians,Trent Boult,2.0,1,15,7.5
+74,2017,Mumbai Indians,Krunal Pandya,4.0,3,38,9.5
+74,2017,Royal Challengers Bangalore,Mohammed Siraj,4.0,4,32,8.0
+74,2017,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,6,37,9.25
+74,2017,Royal Challengers Bangalore,Harshal Patel,4.0,4,34,8.5
+75,2017,Rajasthan Royals,Trent Boult,2.0,3,8,4.0
+75,2017,Rajasthan Royals,Yuzvendra Chahal,4.0,5,38,9.5
+75,2017,Rajasthan Royals,Prasidh Krishna,2.0,1,16,8.0
+75,2017,Punjab Kings,Mohammed Shami,4.0,5,28,7.0
+75,2017,Punjab Kings,Arshdeep Singh,4.0,4,36,9.0
+75,2017,Punjab Kings,Rahul Chahar,4.0,5,29,7.25
+76,2017,Delhi Capitals,Kagiso Rabada,4.0,5,34,8.5
+76,2017,Delhi Capitals,Axar Patel,3.0,2,29,9.67
+76,2017,Delhi Capitals,Anrich Nortje,3.0,3,28,9.33
+76,2017,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,3,30,7.5
+76,2017,Sunrisers Hyderabad,T Natarajan,4.0,6,31,7.75
+76,2017,Sunrisers Hyderabad,Rashid Khan,4.0,5,22,5.5
+77,2017,Royal Challengers Bangalore,Mohammed Siraj,4.0,4,35,8.75
+77,2017,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,4,32,8.0
+77,2017,Royal Challengers Bangalore,Harshal Patel,4.0,6,33,8.25
+77,2017,Rajasthan Royals,Trent Boult,4.0,3,34,8.5
+77,2017,Rajasthan Royals,Yuzvendra Chahal,4.0,5,30,7.5
+77,2017,Rajasthan Royals,Prasidh Krishna,4.0,4,46,11.5
+78,2017,Rajasthan Royals,Trent Boult,4.0,4,29,7.25
+78,2017,Rajasthan Royals,Yuzvendra Chahal,3.0,3,25,8.33
+78,2017,Rajasthan Royals,Prasidh Krishna,4.0,3,36,9.0
+78,2017,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,4,29,7.25
+78,2017,Sunrisers Hyderabad,T Natarajan,4.0,3,34,8.5
+78,2017,Sunrisers Hyderabad,Rashid Khan,4.0,4,29,7.25
+79,2017,Royal Challengers Bangalore,Mohammed Siraj,3.0,3,23,7.67
+79,2017,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,5,25,6.25
+79,2017,Royal Challengers Bangalore,Harshal Patel,2.0,2,18,9.0
+79,2017,Rajasthan Royals,Trent Boult,3.0,4,21,7.0
+79,2017,Rajasthan Royals,Yuzvendra Chahal,4.0,4,35,8.75
+79,2017,Rajasthan Royals,Prasidh Krishna,3.0,2,32,10.67
+80,2017,Kolkata Knight Riders,Sunil Narine,3.0,3,15,5.0
+80,2017,Kolkata Knight Riders,Pat Cummins,4.0,3,39,9.75
+80,2017,Kolkata Knight Riders,Varun Chakravarthy,2.0,2,10,5.0
+80,2017,Delhi Capitals,Kagiso Rabada,4.0,5,33,8.25
+80,2017,Delhi Capitals,Axar Patel,4.0,4,22,5.5
+80,2017,Delhi Capitals,Anrich Nortje,2.0,1,20,10.0
+81,2017,Mumbai Indians,Jasprit Bumrah,3.0,4,23,7.67
+81,2017,Mumbai Indians,Trent Boult,3.0,3,26,8.67
+81,2017,Mumbai Indians,Krunal Pandya,2.0,1,15,7.5
+81,2017,Royal Challengers Bangalore,Mohammed Siraj,4.0,3,35,8.75
+81,2017,Royal Challengers Bangalore,Yuzvendra Chahal,2.0,1,18,9.0
+81,2017,Royal Challengers Bangalore,Harshal Patel,4.0,3,37,9.25
+82,2017,Delhi Capitals,Kagiso Rabada,4.0,3,27,6.75
+82,2017,Delhi Capitals,Axar Patel,2.0,2,21,10.5
+82,2017,Delhi Capitals,Anrich Nortje,3.0,4,19,6.33
+82,2017,Mumbai Indians,Jasprit Bumrah,4.0,5,26,6.5
+82,2017,Mumbai Indians,Trent Boult,4.0,4,26,6.5
+82,2017,Mumbai Indians,Krunal Pandya,3.0,2,24,8.0
+83,2017,Mumbai Indians,Jasprit Bumrah,3.0,4,19,6.33
+83,2017,Mumbai Indians,Trent Boult,4.0,6,32,8.0
+83,2017,Mumbai Indians,Krunal Pandya,4.0,4,38,9.5
+83,2017,Chennai Super Kings,Deepak Chahar,4.0,4,27,6.75
+83,2017,Chennai Super Kings,Ravindra Jadeja,4.0,4,29,7.25
+83,2017,Chennai Super Kings,Dwayne Bravo,2.0,3,7,3.5
+84,2017,Royal Challengers Bangalore,Mohammed Siraj,3.0,4,22,7.33
+84,2017,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,5,33,8.25
+84,2017,Royal Challengers Bangalore,Harshal Patel,4.0,4,39,9.75
+84,2017,Kolkata Knight Riders,Sunil Narine,3.0,3,17,5.67
+84,2017,Kolkata Knight Riders,Pat Cummins,3.0,2,22,7.33
+84,2017,Kolkata Knight Riders,Varun Chakravarthy,4.0,4,22,5.5
+85,2017,Kolkata Knight Riders,Sunil Narine,4.0,5,21,5.25
+85,2017,Kolkata Knight Riders,Pat Cummins,4.0,3,38,9.5
+85,2017,Kolkata Knight Riders,Varun Chakravarthy,2.0,4,17,8.5
+85,2017,Punjab Kings,Mohammed Shami,4.0,5,35,8.75
+85,2017,Punjab Kings,Arshdeep Singh,4.0,4,37,9.25
+85,2017,Punjab Kings,Rahul Chahar,2.0,2,16,8.0
+86,2017,Royal Challengers Bangalore,Mohammed Siraj,2.0,2,13,6.5
+86,2017,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,4,28,7.0
+86,2017,Royal Challengers Bangalore,Harshal Patel,2.0,3,15,7.5
+86,2017,Delhi Capitals,Kagiso Rabada,4.0,6,30,7.5
+86,2017,Delhi Capitals,Axar Patel,4.0,4,26,6.5
+86,2017,Delhi Capitals,Anrich Nortje,4.0,4,39,9.75
+87,2017,Mumbai Indians,Jasprit Bumrah,4.0,4,31,7.75
+87,2017,Mumbai Indians,Trent Boult,4.0,3,32,8.0
+87,2017,Mumbai Indians,Krunal Pandya,4.0,4,30,7.5
+87,2017,Royal Challengers Bangalore,Mohammed Siraj,4.0,5,26,6.5
+87,2017,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,5,31,7.75
+87,2017,Royal Challengers Bangalore,Harshal Patel,4.0,5,32,8.0
+88,2017,Delhi Capitals,Kagiso Rabada,3.0,3,16,5.33
+88,2017,Delhi Capitals,Axar Patel,3.0,3,25,8.33
+88,2017,Delhi Capitals,Anrich Nortje,4.0,5,31,7.75
+88,2017,Royal Challengers Bangalore,Mohammed Siraj,4.0,4,34,8.5
+88,2017,Royal Challengers Bangalore,Yuzvendra Chahal,3.0,3,20,6.67
+88,2017,Royal Challengers Bangalore,Harshal Patel,3.0,5,24,8.0
+89,2017,Kolkata Knight Riders,Sunil Narine,4.0,4,27,6.75
+89,2017,Kolkata Knight Riders,Pat Cummins,2.0,1,13,6.5
+89,2017,Kolkata Knight Riders,Varun Chakravarthy,3.0,5,20,6.67
+89,2017,Mumbai Indians,Jasprit Bumrah,2.0,2,10,5.0
+89,2017,Mumbai Indians,Trent Boult,2.0,2,11,5.5
+89,2017,Mumbai Indians,Krunal Pandya,4.0,3,30,7.5
+90,2017,Delhi Capitals,Kagiso Rabada,3.0,4,26,8.67
+90,2017,Delhi Capitals,Axar Patel,3.0,3,18,6.0
+90,2017,Delhi Capitals,Anrich Nortje,3.0,4,23,7.67
+90,2017,Punjab Kings,Mohammed Shami,4.0,4,34,8.5
+90,2017,Punjab Kings,Arshdeep Singh,4.0,4,35,8.75
+90,2017,Punjab Kings,Rahul Chahar,4.0,2,38,9.5
+91,2017,Royal Challengers Bangalore,Mohammed Siraj,3.0,2,20,6.67
+91,2017,Royal Challengers Bangalore,Yuzvendra Chahal,3.0,3,21,7.0
+91,2017,Royal Challengers Bangalore,Harshal Patel,4.0,6,32,8.0
+91,2017,Punjab Kings,Mohammed Shami,3.0,4,24,8.0
+91,2017,Punjab Kings,Arshdeep Singh,2.0,0,15,7.5
+91,2017,Punjab Kings,Rahul Chahar,3.0,0,25,8.33
+92,2017,Mumbai Indians,Jasprit Bumrah,4.0,5,30,7.5
+92,2017,Mumbai Indians,Trent Boult,2.0,2,10,5.0
+92,2017,Mumbai Indians,Krunal Pandya,4.0,2,36,9.0
+92,2017,Kolkata Knight Riders,Sunil Narine,3.0,3,21,7.0
+92,2017,Kolkata Knight Riders,Pat Cummins,4.0,2,34,8.5
+92,2017,Kolkata Knight Riders,Varun Chakravarthy,3.0,1,19,6.33
+93,2017,Mumbai Indians,Jasprit Bumrah,4.0,5,26,6.5
+93,2017,Mumbai Indians,Trent Boult,3.0,3,22,7.33
+93,2017,Mumbai Indians,Krunal Pandya,2.0,1,19,9.5
+93,2017,Sunrisers Hyderabad,Bhuvneshwar Kumar,3.0,3,26,8.67
+93,2017,Sunrisers Hyderabad,T Natarajan,3.0,3,19,6.33
+93,2017,Sunrisers Hyderabad,Rashid Khan,2.0,1,12,6.0
+94,2017,Delhi Capitals,Kagiso Rabada,4.0,3,27,6.75
+94,2017,Delhi Capitals,Axar Patel,4.0,3,27,6.75
+94,2017,Delhi Capitals,Anrich Nortje,3.0,3,24,8.0
+94,2017,Royal Challengers Bangalore,Mohammed Siraj,4.0,5,28,7.0
+94,2017,Royal Challengers Bangalore,Yuzvendra Chahal,3.0,5,24,8.0
+94,2017,Royal Challengers Bangalore,Harshal Patel,4.0,4,37,9.25
+95,2017,Punjab Kings,Mohammed Shami,2.0,2,21,10.5
+95,2017,Punjab Kings,Arshdeep Singh,2.0,1,19,9.5
+95,2017,Punjab Kings,Rahul Chahar,4.0,4,31,7.75
+95,2017,Delhi Capitals,Kagiso Rabada,3.0,4,21,7.0
+95,2017,Delhi Capitals,Axar Patel,4.0,3,31,7.75
+95,2017,Delhi Capitals,Anrich Nortje,4.0,3,28,7.0
+96,2017,Rajasthan Royals,Trent Boult,4.0,3,31,7.75
+96,2017,Rajasthan Royals,Yuzvendra Chahal,2.0,2,9,4.5
+96,2017,Rajasthan Royals,Prasidh Krishna,4.0,4,30,7.5
+96,2017,Chennai Super Kings,Deepak Chahar,4.0,3,24,6.0
+96,2017,Chennai Super Kings,Ravindra Jadeja,4.0,4,27,6.75
+96,2017,Chennai Super Kings,Dwayne Bravo,2.0,2,21,10.5
+97,2017,Chennai Super Kings,Deepak Chahar,4.0,4,32,8.0
+97,2017,Chennai Super Kings,Ravindra Jadeja,4.0,4,26,6.5
+97,2017,Chennai Super Kings,Dwayne Bravo,4.0,3,33,8.25
+97,2017,Delhi Capitals,Kagiso Rabada,4.0,5,25,6.25
+97,2017,Delhi Capitals,Axar Patel,4.0,4,35,8.75
+97,2017,Delhi Capitals,Anrich Nortje,4.0,4,33,8.25
+98,2017,Mumbai Indians,Jasprit Bumrah,4.0,4,22,5.5
+98,2017,Mumbai Indians,Trent Boult,4.0,6,34,8.5
+98,2017,Mumbai Indians,Krunal Pandya,4.0,2,34,8.5
+98,2017,Chennai Super Kings,Deepak Chahar,4.0,3,34,8.5
+98,2017,Chennai Super Kings,Ravindra Jadeja,3.0,2,24,8.0
+98,2017,Chennai Super Kings,Dwayne Bravo,2.0,2,16,8.0
+99,2017,Chennai Super Kings,Deepak Chahar,2.0,2,10,5.0
+99,2017,Chennai Super Kings,Ravindra Jadeja,4.0,3,28,7.0
+99,2017,Chennai Super Kings,Dwayne Bravo,4.0,4,33,8.25
+99,2017,Rajasthan Royals,Trent Boult,4.0,4,35,8.75
+99,2017,Rajasthan Royals,Yuzvendra Chahal,4.0,5,24,6.0
+99,2017,Rajasthan Royals,Prasidh Krishna,4.0,4,33,8.25
+100,2017,Kolkata Knight Riders,Sunil Narine,4.0,4,25,6.25
+100,2017,Kolkata Knight Riders,Pat Cummins,4.0,4,34,8.5
+100,2017,Kolkata Knight Riders,Varun Chakravarthy,2.0,2,14,7.0
+100,2017,Chennai Super Kings,Deepak Chahar,4.0,4,33,8.25
+100,2017,Chennai Super Kings,Ravindra Jadeja,2.0,1,16,8.0
+100,2017,Chennai Super Kings,Dwayne Bravo,4.0,4,32,8.0
+101,2017,Punjab Kings,Mohammed Shami,3.0,3,18,6.0
+101,2017,Punjab Kings,Arshdeep Singh,3.0,3,32,10.67
+101,2017,Punjab Kings,Rahul Chahar,2.0,1,19,9.5
+101,2017,Mumbai Indians,Jasprit Bumrah,3.0,4,13,4.33
+101,2017,Mumbai Indians,Trent Boult,4.0,5,34,8.5
+101,2017,Mumbai Indians,Krunal Pandya,4.0,4,36,9.0
+102,2017,Delhi Capitals,Kagiso Rabada,2.0,3,17,8.5
+102,2017,Delhi Capitals,Axar Patel,4.0,4,30,7.5
+102,2017,Delhi Capitals,Anrich Nortje,4.0,3,33,8.25
+102,2017,Rajasthan Royals,Trent Boult,4.0,5,30,7.5
+102,2017,Rajasthan Royals,Yuzvendra Chahal,3.0,3,19,6.33
+102,2017,Rajasthan Royals,Prasidh Krishna,4.0,4,32,8.0
+103,2017,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,4,30,7.5
+103,2017,Sunrisers Hyderabad,T Natarajan,4.0,5,40,10.0
+103,2017,Sunrisers Hyderabad,Rashid Khan,4.0,6,26,6.5
+103,2017,Royal Challengers Bangalore,Mohammed Siraj,3.0,3,22,7.33
+103,2017,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,5,29,7.25
+103,2017,Royal Challengers Bangalore,Harshal Patel,4.0,5,31,7.75
+104,2017,Rajasthan Royals,Trent Boult,4.0,4,25,6.25
+104,2017,Rajasthan Royals,Yuzvendra Chahal,4.0,4,24,6.0
+104,2017,Rajasthan Royals,Prasidh Krishna,4.0,2,34,8.5
+104,2017,Chennai Super Kings,Deepak Chahar,3.0,3,22,7.33
+104,2017,Chennai Super Kings,Ravindra Jadeja,3.0,1,20,6.67
+104,2017,Chennai Super Kings,Dwayne Bravo,4.0,4,39,9.75
+105,2017,Sunrisers Hyderabad,Bhuvneshwar Kumar,2.0,0,14,7.0
+105,2017,Sunrisers Hyderabad,T Natarajan,4.0,5,33,8.25
+105,2017,Sunrisers Hyderabad,Rashid Khan,4.0,5,26,6.5
+105,2017,Chennai Super Kings,Deepak Chahar,4.0,2,31,7.75
+105,2017,Chennai Super Kings,Ravindra Jadeja,4.0,5,27,6.75
+105,2017,Chennai Super Kings,Dwayne Bravo,2.0,1,22,11.0
+106,2017,Punjab Kings,Mohammed Shami,4.0,3,39,9.75
+106,2017,Punjab Kings,Arshdeep Singh,4.0,3,39,9.75
+106,2017,Punjab Kings,Rahul Chahar,4.0,4,28,7.0
+106,2017,Delhi Capitals,Kagiso Rabada,4.0,5,27,6.75
+106,2017,Delhi Capitals,Axar Patel,4.0,4,28,7.0
+106,2017,Delhi Capitals,Anrich Nortje,3.0,2,28,9.33
+107,2017,Punjab Kings,Mohammed Shami,3.0,3,24,8.0
+107,2017,Punjab Kings,Arshdeep Singh,2.0,2,17,8.5
+107,2017,Punjab Kings,Rahul Chahar,4.0,3,19,4.75
+107,2017,Rajasthan Royals,Trent Boult,3.0,3,31,10.33
+107,2017,Rajasthan Royals,Yuzvendra Chahal,4.0,6,26,6.5
+107,2017,Rajasthan Royals,Prasidh Krishna,4.0,2,33,8.25
+108,2017,Chennai Super Kings,Deepak Chahar,2.0,2,13,6.5
+108,2017,Chennai Super Kings,Ravindra Jadeja,4.0,3,28,7.0
+108,2017,Chennai Super Kings,Dwayne Bravo,4.0,4,33,8.25
+108,2017,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,4,29,7.25
+108,2017,Sunrisers Hyderabad,T Natarajan,4.0,3,39,9.75
+108,2017,Sunrisers Hyderabad,Rashid Khan,4.0,4,24,6.0
+109,2017,Royal Challengers Bangalore,Mohammed Siraj,3.0,3,17,5.67
+109,2017,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,6,28,7.0
+109,2017,Royal Challengers Bangalore,Harshal Patel,3.0,3,23,7.67
+109,2017,Mumbai Indians,Jasprit Bumrah,4.0,4,30,7.5
+109,2017,Mumbai Indians,Trent Boult,2.0,3,15,7.5
+109,2017,Mumbai Indians,Krunal Pandya,4.0,1,35,8.75
+110,2017,Delhi Capitals,Kagiso Rabada,4.0,4,32,8.0
+110,2017,Delhi Capitals,Axar Patel,4.0,4,25,6.25
+110,2017,Delhi Capitals,Anrich Nortje,2.0,4,18,9.0
+110,2017,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,4,29,7.25
+110,2017,Sunrisers Hyderabad,T Natarajan,4.0,4,32,8.0
+110,2017,Sunrisers Hyderabad,Rashid Khan,3.0,3,14,4.67
+111,2017,Punjab Kings,Mohammed Shami,4.0,4,26,6.5
+111,2017,Punjab Kings,Arshdeep Singh,4.0,4,35,8.75
+111,2017,Punjab Kings,Rahul Chahar,4.0,3,27,6.75
+111,2017,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,2,27,6.75
+111,2017,Sunrisers Hyderabad,T Natarajan,2.0,2,14,7.0
+111,2017,Sunrisers Hyderabad,Rashid Khan,4.0,5,21,5.25
+112,2017,Kolkata Knight Riders,Sunil Narine,2.0,1,21,10.5
+112,2017,Kolkata Knight Riders,Pat Cummins,4.0,4,31,7.75
+112,2017,Kolkata Knight Riders,Varun Chakravarthy,4.0,5,30,7.5
+112,2017,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,3,27,6.75
+112,2017,Sunrisers Hyderabad,T Natarajan,2.0,1,23,11.5
+112,2017,Sunrisers Hyderabad,Rashid Khan,3.0,2,24,8.0
+113,2018,Chennai Super Kings,Deepak Chahar,2.0,3,15,7.5
+113,2018,Chennai Super Kings,Ravindra Jadeja,3.0,2,22,7.33
+113,2018,Chennai Super Kings,Dwayne Bravo,4.0,3,33,8.25
+113,2018,Kolkata Knight Riders,Sunil Narine,3.0,2,23,7.67
+113,2018,Kolkata Knight Riders,Pat Cummins,2.0,0,13,6.5
+113,2018,Kolkata Knight Riders,Varun Chakravarthy,3.0,2,22,7.33
+114,2018,Mumbai Indians,Jasprit Bumrah,4.0,5,30,7.5
+114,2018,Mumbai Indians,Trent Boult,2.0,2,16,8.0
+114,2018,Mumbai Indians,Krunal Pandya,3.0,2,27,9.0
+114,2018,Kolkata Knight Riders,Sunil Narine,4.0,4,25,6.25
+114,2018,Kolkata Knight Riders,Pat Cummins,4.0,5,37,9.25
+114,2018,Kolkata Knight Riders,Varun Chakravarthy,4.0,6,31,7.75
+115,2018,Chennai Super Kings,Deepak Chahar,2.0,1,11,5.5
+115,2018,Chennai Super Kings,Ravindra Jadeja,2.0,1,19,9.5
+115,2018,Chennai Super Kings,Dwayne Bravo,4.0,3,35,8.75
+115,2018,Delhi Capitals,Kagiso Rabada,4.0,5,31,7.75
+115,2018,Delhi Capitals,Axar Patel,4.0,4,25,6.25
+115,2018,Delhi Capitals,Anrich Nortje,3.0,1,23,7.67
+116,2018,Kolkata Knight Riders,Sunil Narine,4.0,5,28,7.0
+116,2018,Kolkata Knight Riders,Pat Cummins,4.0,4,39,9.75
+116,2018,Kolkata Knight Riders,Varun Chakravarthy,4.0,4,30,7.5
+116,2018,Royal Challengers Bangalore,Mohammed Siraj,4.0,4,34,8.5
+116,2018,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,4,31,7.75
+116,2018,Royal Challengers Bangalore,Harshal Patel,4.0,7,32,8.0
+117,2018,Chennai Super Kings,Deepak Chahar,4.0,5,28,7.0
+117,2018,Chennai Super Kings,Ravindra Jadeja,4.0,5,40,10.0
+117,2018,Chennai Super Kings,Dwayne Bravo,4.0,4,37,9.25
+117,2018,Royal Challengers Bangalore,Mohammed Siraj,4.0,6,36,9.0
+117,2018,Royal Challengers Bangalore,Yuzvendra Chahal,2.0,2,10,5.0
+117,2018,Royal Challengers Bangalore,Harshal Patel,4.0,6,32,8.0
+118,2018,Royal Challengers Bangalore,Mohammed Siraj,4.0,4,31,7.75
+118,2018,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,5,31,7.75
+118,2018,Royal Challengers Bangalore,Harshal Patel,2.0,2,15,7.5
+118,2018,Rajasthan Royals,Trent Boult,4.0,4,26,6.5
+118,2018,Rajasthan Royals,Yuzvendra Chahal,4.0,4,27,6.75
+118,2018,Rajasthan Royals,Prasidh Krishna,4.0,3,30,7.5
+119,2018,Royal Challengers Bangalore,Mohammed Siraj,4.0,2,27,6.75
+119,2018,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,4,26,6.5
+119,2018,Royal Challengers Bangalore,Harshal Patel,2.0,2,21,10.5
+119,2018,Punjab Kings,Mohammed Shami,2.0,3,16,8.0
+119,2018,Punjab Kings,Arshdeep Singh,4.0,4,42,10.5
+119,2018,Punjab Kings,Rahul Chahar,4.0,3,30,7.5
+120,2018,Punjab Kings,Mohammed Shami,2.0,2,12,6.0
+120,2018,Punjab Kings,Arshdeep Singh,4.0,4,32,8.0
+120,2018,Punjab Kings,Rahul Chahar,2.0,1,13,6.5
+120,2018,Sunrisers Hyderabad,Bhuvneshwar Kumar,2.0,2,19,9.5
+120,2018,Sunrisers Hyderabad,T Natarajan,4.0,4,31,7.75
+120,2018,Sunrisers Hyderabad,Rashid Khan,4.0,3,24,6.0
+121,2018,Kolkata Knight Riders,Sunil Narine,4.0,2,29,7.25
+121,2018,Kolkata Knight Riders,Pat Cummins,3.0,2,28,9.33
+121,2018,Kolkata Knight Riders,Varun Chakravarthy,4.0,4,32,8.0
+121,2018,Chennai Super Kings,Deepak Chahar,3.0,3,21,7.0
+121,2018,Chennai Super Kings,Ravindra Jadeja,4.0,3,37,9.25
+121,2018,Chennai Super Kings,Dwayne Bravo,4.0,4,34,8.5
+122,2018,Chennai Super Kings,Deepak Chahar,4.0,3,29,7.25
+122,2018,Chennai Super Kings,Ravindra Jadeja,4.0,3,33,8.25
+122,2018,Chennai Super Kings,Dwayne Bravo,4.0,4,39,9.75
+122,2018,Royal Challengers Bangalore,Mohammed Siraj,3.0,3,19,6.33
+122,2018,Royal Challengers Bangalore,Yuzvendra Chahal,3.0,2,22,7.33
+122,2018,Royal Challengers Bangalore,Harshal Patel,4.0,5,34,8.5
+123,2018,Delhi Capitals,Kagiso Rabada,4.0,5,30,7.5
+123,2018,Delhi Capitals,Axar Patel,4.0,3,31,7.75
+123,2018,Delhi Capitals,Anrich Nortje,2.0,2,12,6.0
+123,2018,Rajasthan Royals,Trent Boult,2.0,1,12,6.0
+123,2018,Rajasthan Royals,Yuzvendra Chahal,4.0,5,32,8.0
+123,2018,Rajasthan Royals,Prasidh Krishna,4.0,3,33,8.25
+124,2018,Royal Challengers Bangalore,Mohammed Siraj,4.0,4,34,8.5
+124,2018,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,5,27,6.75
+124,2018,Royal Challengers Bangalore,Harshal Patel,4.0,5,36,9.0
+124,2018,Punjab Kings,Mohammed Shami,4.0,5,35,8.75
+124,2018,Punjab Kings,Arshdeep Singh,4.0,5,29,7.25
+124,2018,Punjab Kings,Rahul Chahar,3.0,1,18,6.0
+125,2018,Chennai Super Kings,Deepak Chahar,2.0,1,15,7.5
+125,2018,Chennai Super Kings,Ravindra Jadeja,4.0,4,32,8.0
+125,2018,Chennai Super Kings,Dwayne Bravo,4.0,4,39,9.75
+125,2018,Kolkata Knight Riders,Sunil Narine,4.0,5,29,7.25
+125,2018,Kolkata Knight Riders,Pat Cummins,4.0,3,26,6.5
+125,2018,Kolkata Knight Riders,Varun Chakravarthy,4.0,4,28,7.0
+126,2018,Mumbai Indians,Jasprit Bumrah,4.0,5,28,7.0
+126,2018,Mumbai Indians,Trent Boult,4.0,4,37,9.25
+126,2018,Mumbai Indians,Krunal Pandya,4.0,3,38,9.5
+126,2018,Kolkata Knight Riders,Sunil Narine,3.0,1,25,8.33
+126,2018,Kolkata Knight Riders,Pat Cummins,3.0,3,18,6.0
+126,2018,Kolkata Knight Riders,Varun Chakravarthy,4.0,3,29,7.25
+127,2018,Delhi Capitals,Kagiso Rabada,4.0,3,33,8.25
+127,2018,Delhi Capitals,Axar Patel,4.0,3,21,5.25
+127,2018,Delhi Capitals,Anrich Nortje,4.0,3,32,8.0
+127,2018,Rajasthan Royals,Trent Boult,4.0,4,32,8.0
+127,2018,Rajasthan Royals,Yuzvendra Chahal,4.0,5,24,6.0
+127,2018,Rajasthan Royals,Prasidh Krishna,2.0,2,11,5.5
+128,2018,Royal Challengers Bangalore,Mohammed Siraj,3.0,4,25,8.33
+128,2018,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,5,33,8.25
+128,2018,Royal Challengers Bangalore,Harshal Patel,4.0,5,38,9.5
+128,2018,Delhi Capitals,Kagiso Rabada,4.0,5,35,8.75
+128,2018,Delhi Capitals,Axar Patel,4.0,3,24,6.0
+128,2018,Delhi Capitals,Anrich Nortje,4.0,3,35,8.75
+129,2018,Punjab Kings,Mohammed Shami,4.0,4,30,7.5
+129,2018,Punjab Kings,Arshdeep Singh,4.0,2,38,9.5
+129,2018,Punjab Kings,Rahul Chahar,4.0,4,32,8.0
+129,2018,Delhi Capitals,Kagiso Rabada,4.0,4,30,7.5
+129,2018,Delhi Capitals,Axar Patel,4.0,3,31,7.75
+129,2018,Delhi Capitals,Anrich Nortje,2.0,1,18,9.0
+130,2018,Punjab Kings,Mohammed Shami,4.0,5,25,6.25
+130,2018,Punjab Kings,Arshdeep Singh,4.0,5,34,8.5
+130,2018,Punjab Kings,Rahul Chahar,4.0,4,31,7.75
+130,2018,Rajasthan Royals,Trent Boult,2.0,0,22,11.0
+130,2018,Rajasthan Royals,Yuzvendra Chahal,4.0,5,32,8.0
+130,2018,Rajasthan Royals,Prasidh Krishna,3.0,2,24,8.0
+131,2018,Mumbai Indians,Jasprit Bumrah,4.0,4,24,6.0
+131,2018,Mumbai Indians,Trent Boult,4.0,4,36,9.0
+131,2018,Mumbai Indians,Krunal Pandya,3.0,1,28,9.33
+131,2018,Punjab Kings,Mohammed Shami,4.0,5,33,8.25
+131,2018,Punjab Kings,Arshdeep Singh,4.0,4,37,9.25
+131,2018,Punjab Kings,Rahul Chahar,4.0,4,32,8.0
+132,2018,Rajasthan Royals,Trent Boult,4.0,3,23,5.75
+132,2018,Rajasthan Royals,Yuzvendra Chahal,3.0,5,24,8.0
+132,2018,Rajasthan Royals,Prasidh Krishna,4.0,2,36,9.0
+132,2018,Sunrisers Hyderabad,Bhuvneshwar Kumar,2.0,1,15,7.5
+132,2018,Sunrisers Hyderabad,T Natarajan,4.0,3,34,8.5
+132,2018,Sunrisers Hyderabad,Rashid Khan,4.0,6,23,5.75
+133,2018,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,3,30,7.5
+133,2018,Sunrisers Hyderabad,T Natarajan,4.0,3,36,9.0
+133,2018,Sunrisers Hyderabad,Rashid Khan,4.0,6,29,7.25
+133,2018,Punjab Kings,Mohammed Shami,4.0,5,33,8.25
+133,2018,Punjab Kings,Arshdeep Singh,2.0,1,13,6.5
+133,2018,Punjab Kings,Rahul Chahar,4.0,4,28,7.0
+134,2018,Mumbai Indians,Jasprit Bumrah,4.0,4,31,7.75
+134,2018,Mumbai Indians,Trent Boult,3.0,2,18,6.0
+134,2018,Mumbai Indians,Krunal Pandya,4.0,1,36,9.0
+134,2018,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,4,36,9.0
+134,2018,Sunrisers Hyderabad,T Natarajan,4.0,4,38,9.5
+134,2018,Sunrisers Hyderabad,Rashid Khan,4.0,5,25,6.25
+135,2018,Royal Challengers Bangalore,Mohammed Siraj,2.0,1,8,4.0
+135,2018,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,4,27,6.75
+135,2018,Royal Challengers Bangalore,Harshal Patel,4.0,5,37,9.25
+135,2018,Mumbai Indians,Jasprit Bumrah,4.0,4,29,7.25
+135,2018,Mumbai Indians,Trent Boult,4.0,6,34,8.5
+135,2018,Mumbai Indians,Krunal Pandya,2.0,0,14,7.0
+136,2018,Royal Challengers Bangalore,Mohammed Siraj,3.0,4,25,8.33
+136,2018,Royal Challengers Bangalore,Yuzvendra Chahal,2.0,2,19,9.5
+136,2018,Royal Challengers Bangalore,Harshal Patel,2.0,1,16,8.0
+136,2018,Sunrisers Hyderabad,Bhuvneshwar Kumar,3.0,2,23,7.67
+136,2018,Sunrisers Hyderabad,T Natarajan,4.0,4,29,7.25
+136,2018,Sunrisers Hyderabad,Rashid Khan,4.0,6,24,6.0
+137,2018,Royal Challengers Bangalore,Mohammed Siraj,3.0,3,23,7.67
+137,2018,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,4,36,9.0
+137,2018,Royal Challengers Bangalore,Harshal Patel,4.0,6,32,8.0
+137,2018,Sunrisers Hyderabad,Bhuvneshwar Kumar,3.0,3,19,6.33
+137,2018,Sunrisers Hyderabad,T Natarajan,4.0,3,38,9.5
+137,2018,Sunrisers Hyderabad,Rashid Khan,4.0,5,31,7.75
+138,2018,Sunrisers Hyderabad,Bhuvneshwar Kumar,2.0,2,11,5.5
+138,2018,Sunrisers Hyderabad,T Natarajan,4.0,4,29,7.25
+138,2018,Sunrisers Hyderabad,Rashid Khan,4.0,4,30,7.5
+138,2018,Mumbai Indians,Jasprit Bumrah,2.0,1,18,9.0
+138,2018,Mumbai Indians,Trent Boult,4.0,4,35,8.75
+138,2018,Mumbai Indians,Krunal Pandya,2.0,1,10,5.0
+139,2018,Delhi Capitals,Kagiso Rabada,3.0,4,25,8.33
+139,2018,Delhi Capitals,Axar Patel,4.0,4,34,8.5
+139,2018,Delhi Capitals,Anrich Nortje,4.0,2,35,8.75
+139,2018,Kolkata Knight Riders,Sunil Narine,4.0,4,23,5.75
+139,2018,Kolkata Knight Riders,Pat Cummins,2.0,2,14,7.0
+139,2018,Kolkata Knight Riders,Varun Chakravarthy,4.0,4,31,7.75
+140,2018,Punjab Kings,Mohammed Shami,4.0,5,30,7.5
+140,2018,Punjab Kings,Arshdeep Singh,3.0,2,24,8.0
+140,2018,Punjab Kings,Rahul Chahar,2.0,1,11,5.5
+140,2018,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,5,30,7.5
+140,2018,Sunrisers Hyderabad,T Natarajan,2.0,2,24,12.0
+140,2018,Sunrisers Hyderabad,Rashid Khan,3.0,4,21,7.0
+141,2018,Kolkata Knight Riders,Sunil Narine,4.0,3,29,7.25
+141,2018,Kolkata Knight Riders,Pat Cummins,3.0,2,26,8.67
+141,2018,Kolkata Knight Riders,Varun Chakravarthy,2.0,1,8,4.0
+141,2018,Sunrisers Hyderabad,Bhuvneshwar Kumar,2.0,1,8,4.0
+141,2018,Sunrisers Hyderabad,T Natarajan,4.0,3,32,8.0
+141,2018,Sunrisers Hyderabad,Rashid Khan,2.0,3,8,4.0
+142,2018,Rajasthan Royals,Trent Boult,3.0,3,23,7.67
+142,2018,Rajasthan Royals,Yuzvendra Chahal,4.0,5,30,7.5
+142,2018,Rajasthan Royals,Prasidh Krishna,2.0,2,23,11.5
+142,2018,Punjab Kings,Mohammed Shami,4.0,3,38,9.5
+142,2018,Punjab Kings,Arshdeep Singh,4.0,4,32,8.0
+142,2018,Punjab Kings,Rahul Chahar,3.0,2,21,7.0
+143,2018,Punjab Kings,Mohammed Shami,4.0,3,38,9.5
+143,2018,Punjab Kings,Arshdeep Singh,3.0,2,34,11.33
+143,2018,Punjab Kings,Rahul Chahar,4.0,4,29,7.25
+143,2018,Chennai Super Kings,Deepak Chahar,4.0,4,29,7.25
+143,2018,Chennai Super Kings,Ravindra Jadeja,4.0,2,31,7.75
+143,2018,Chennai Super Kings,Dwayne Bravo,4.0,5,35,8.75
+144,2018,Sunrisers Hyderabad,Bhuvneshwar Kumar,3.0,4,21,7.0
+144,2018,Sunrisers Hyderabad,T Natarajan,2.0,3,14,7.0
+144,2018,Sunrisers Hyderabad,Rashid Khan,2.0,2,11,5.5
+144,2018,Royal Challengers Bangalore,Mohammed Siraj,2.0,2,24,12.0
+144,2018,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,6,24,6.0
+144,2018,Royal Challengers Bangalore,Harshal Patel,3.0,4,31,10.33
+145,2018,Kolkata Knight Riders,Sunil Narine,4.0,4,30,7.5
+145,2018,Kolkata Knight Riders,Pat Cummins,4.0,3,27,6.75
+145,2018,Kolkata Knight Riders,Varun Chakravarthy,2.0,2,16,8.0
+145,2018,Rajasthan Royals,Trent Boult,2.0,2,13,6.5
+145,2018,Rajasthan Royals,Yuzvendra Chahal,4.0,5,32,8.0
+145,2018,Rajasthan Royals,Prasidh Krishna,3.0,1,30,10.0
+146,2018,Mumbai Indians,Jasprit Bumrah,4.0,5,33,8.25
+146,2018,Mumbai Indians,Trent Boult,3.0,3,27,9.0
+146,2018,Mumbai Indians,Krunal Pandya,2.0,2,13,6.5
+146,2018,Kolkata Knight Riders,Sunil Narine,4.0,4,24,6.0
+146,2018,Kolkata Knight Riders,Pat Cummins,3.0,2,27,9.0
+146,2018,Kolkata Knight Riders,Varun Chakravarthy,4.0,5,25,6.25
+147,2018,Chennai Super Kings,Deepak Chahar,2.0,1,16,8.0
+147,2018,Chennai Super Kings,Ravindra Jadeja,4.0,4,27,6.75
+147,2018,Chennai Super Kings,Dwayne Bravo,4.0,4,33,8.25
+147,2018,Rajasthan Royals,Trent Boult,4.0,3,30,7.5
+147,2018,Rajasthan Royals,Yuzvendra Chahal,4.0,5,34,8.5
+147,2018,Rajasthan Royals,Prasidh Krishna,4.0,3,34,8.5
+148,2018,Chennai Super Kings,Deepak Chahar,4.0,4,30,7.5
+148,2018,Chennai Super Kings,Ravindra Jadeja,3.0,2,20,6.67
+148,2018,Chennai Super Kings,Dwayne Bravo,4.0,4,35,8.75
+148,2018,Kolkata Knight Riders,Sunil Narine,3.0,3,22,7.33
+148,2018,Kolkata Knight Riders,Pat Cummins,2.0,0,14,7.0
+148,2018,Kolkata Knight Riders,Varun Chakravarthy,4.0,5,32,8.0
+149,2018,Kolkata Knight Riders,Sunil Narine,4.0,4,24,6.0
+149,2018,Kolkata Knight Riders,Pat Cummins,4.0,3,29,7.25
+149,2018,Kolkata Knight Riders,Varun Chakravarthy,2.0,3,14,7.0
+149,2018,Chennai Super Kings,Deepak Chahar,4.0,4,27,6.75
+149,2018,Chennai Super Kings,Ravindra Jadeja,4.0,3,30,7.5
+149,2018,Chennai Super Kings,Dwayne Bravo,4.0,4,38,9.5
+150,2018,Punjab Kings,Mohammed Shami,3.0,3,19,6.33
+150,2018,Punjab Kings,Arshdeep Singh,3.0,3,24,8.0
+150,2018,Punjab Kings,Rahul Chahar,4.0,3,28,7.0
+150,2018,Royal Challengers Bangalore,Mohammed Siraj,4.0,4,38,9.5
+150,2018,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,5,33,8.25
+150,2018,Royal Challengers Bangalore,Harshal Patel,4.0,6,38,9.5
+151,2018,Sunrisers Hyderabad,Bhuvneshwar Kumar,2.0,2,15,7.5
+151,2018,Sunrisers Hyderabad,T Natarajan,4.0,4,32,8.0
+151,2018,Sunrisers Hyderabad,Rashid Khan,2.0,1,10,5.0
+151,2018,Royal Challengers Bangalore,Mohammed Siraj,4.0,4,30,7.5
+151,2018,Royal Challengers Bangalore,Yuzvendra Chahal,3.0,3,22,7.33
+151,2018,Royal Challengers Bangalore,Harshal Patel,4.0,5,38,9.5
+152,2018,Kolkata Knight Riders,Sunil Narine,2.0,3,14,7.0
+152,2018,Kolkata Knight Riders,Pat Cummins,4.0,5,36,9.0
+152,2018,Kolkata Knight Riders,Varun Chakravarthy,4.0,5,33,8.25
+152,2018,Punjab Kings,Mohammed Shami,4.0,4,30,7.5
+152,2018,Punjab Kings,Arshdeep Singh,4.0,4,26,6.5
+152,2018,Punjab Kings,Rahul Chahar,4.0,3,34,8.5
+153,2018,Royal Challengers Bangalore,Mohammed Siraj,3.0,3,28,9.33
+153,2018,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,4,29,7.25
+153,2018,Royal Challengers Bangalore,Harshal Patel,2.0,2,17,8.5
+153,2018,Punjab Kings,Mohammed Shami,4.0,3,31,7.75
+153,2018,Punjab Kings,Arshdeep Singh,4.0,5,38,9.5
+153,2018,Punjab Kings,Rahul Chahar,4.0,4,19,4.75
+154,2018,Delhi Capitals,Kagiso Rabada,3.0,3,22,7.33
+154,2018,Delhi Capitals,Axar Patel,3.0,2,23,7.67
+154,2018,Delhi Capitals,Anrich Nortje,4.0,3,37,9.25
+154,2018,Chennai Super Kings,Deepak Chahar,4.0,4,28,7.0
+154,2018,Chennai Super Kings,Ravindra Jadeja,4.0,4,28,7.0
+154,2018,Chennai Super Kings,Dwayne Bravo,4.0,5,36,9.0
+155,2018,Sunrisers Hyderabad,Bhuvneshwar Kumar,3.0,3,25,8.33
+155,2018,Sunrisers Hyderabad,T Natarajan,4.0,3,32,8.0
+155,2018,Sunrisers Hyderabad,Rashid Khan,4.0,6,30,7.5
+155,2018,Punjab Kings,Mohammed Shami,2.0,2,21,10.5
+155,2018,Punjab Kings,Arshdeep Singh,2.0,2,13,6.5
+155,2018,Punjab Kings,Rahul Chahar,4.0,2,31,7.75
+156,2018,Kolkata Knight Riders,Sunil Narine,2.0,2,8,4.0
+156,2018,Kolkata Knight Riders,Pat Cummins,2.0,1,10,5.0
+156,2018,Kolkata Knight Riders,Varun Chakravarthy,3.0,3,25,8.33
+156,2018,Chennai Super Kings,Deepak Chahar,4.0,3,30,7.5
+156,2018,Chennai Super Kings,Ravindra Jadeja,3.0,2,24,8.0
+156,2018,Chennai Super Kings,Dwayne Bravo,4.0,3,39,9.75
+157,2018,Punjab Kings,Mohammed Shami,4.0,6,33,8.25
+157,2018,Punjab Kings,Arshdeep Singh,2.0,2,18,9.0
+157,2018,Punjab Kings,Rahul Chahar,4.0,3,27,6.75
+157,2018,Chennai Super Kings,Deepak Chahar,2.0,1,10,5.0
+157,2018,Chennai Super Kings,Ravindra Jadeja,4.0,3,30,7.5
+157,2018,Chennai Super Kings,Dwayne Bravo,4.0,3,41,10.25
+158,2018,Mumbai Indians,Jasprit Bumrah,2.0,2,11,5.5
+158,2018,Mumbai Indians,Trent Boult,4.0,4,34,8.5
+158,2018,Mumbai Indians,Krunal Pandya,4.0,1,33,8.25
+158,2018,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,6,26,6.5
+158,2018,Sunrisers Hyderabad,T Natarajan,2.0,1,18,9.0
+158,2018,Sunrisers Hyderabad,Rashid Khan,2.0,1,3,1.5
+159,2018,Punjab Kings,Mohammed Shami,4.0,4,35,8.75
+159,2018,Punjab Kings,Arshdeep Singh,4.0,4,31,7.75
+159,2018,Punjab Kings,Rahul Chahar,4.0,3,26,6.5
+159,2018,Kolkata Knight Riders,Sunil Narine,3.0,3,23,7.67
+159,2018,Kolkata Knight Riders,Pat Cummins,2.0,2,18,9.0
+159,2018,Kolkata Knight Riders,Varun Chakravarthy,4.0,4,31,7.75
+160,2018,Mumbai Indians,Jasprit Bumrah,3.0,3,18,6.0
+160,2018,Mumbai Indians,Trent Boult,3.0,3,19,6.33
+160,2018,Mumbai Indians,Krunal Pandya,4.0,3,33,8.25
+160,2018,Delhi Capitals,Kagiso Rabada,3.0,4,20,6.67
+160,2018,Delhi Capitals,Axar Patel,4.0,6,34,8.5
+160,2018,Delhi Capitals,Anrich Nortje,4.0,5,29,7.25
+161,2018,Sunrisers Hyderabad,Bhuvneshwar Kumar,3.0,3,24,8.0
+161,2018,Sunrisers Hyderabad,T Natarajan,3.0,4,21,7.0
+161,2018,Sunrisers Hyderabad,Rashid Khan,2.0,1,15,7.5
+161,2018,Delhi Capitals,Kagiso Rabada,3.0,3,23,7.67
+161,2018,Delhi Capitals,Axar Patel,3.0,3,19,6.33
+161,2018,Delhi Capitals,Anrich Nortje,4.0,5,33,8.25
+162,2018,Delhi Capitals,Kagiso Rabada,4.0,4,31,7.75
+162,2018,Delhi Capitals,Axar Patel,4.0,3,29,7.25
+162,2018,Delhi Capitals,Anrich Nortje,3.0,3,31,10.33
+162,2018,Punjab Kings,Mohammed Shami,3.0,5,27,9.0
+162,2018,Punjab Kings,Arshdeep Singh,2.0,2,10,5.0
+162,2018,Punjab Kings,Rahul Chahar,4.0,3,30,7.5
+163,2018,Chennai Super Kings,Deepak Chahar,4.0,3,35,8.75
+163,2018,Chennai Super Kings,Ravindra Jadeja,4.0,4,34,8.5
+163,2018,Chennai Super Kings,Dwayne Bravo,3.0,2,19,6.33
+163,2018,Rajasthan Royals,Trent Boult,4.0,4,28,7.0
+163,2018,Rajasthan Royals,Yuzvendra Chahal,4.0,4,30,7.5
+163,2018,Rajasthan Royals,Prasidh Krishna,4.0,3,42,10.5
+164,2018,Rajasthan Royals,Trent Boult,4.0,4,24,6.0
+164,2018,Rajasthan Royals,Yuzvendra Chahal,2.0,2,20,10.0
+164,2018,Rajasthan Royals,Prasidh Krishna,4.0,4,35,8.75
+164,2018,Punjab Kings,Mohammed Shami,4.0,4,29,7.25
+164,2018,Punjab Kings,Arshdeep Singh,4.0,5,28,7.0
+164,2018,Punjab Kings,Rahul Chahar,4.0,3,30,7.5
+165,2018,Royal Challengers Bangalore,Mohammed Siraj,4.0,3,33,8.25
+165,2018,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,3,33,8.25
+165,2018,Royal Challengers Bangalore,Harshal Patel,3.0,2,30,10.0
+165,2018,Sunrisers Hyderabad,Bhuvneshwar Kumar,2.0,2,14,7.0
+165,2018,Sunrisers Hyderabad,T Natarajan,4.0,3,38,9.5
+165,2018,Sunrisers Hyderabad,Rashid Khan,4.0,6,24,6.0
+166,2018,Rajasthan Royals,Trent Boult,4.0,5,28,7.0
+166,2018,Rajasthan Royals,Yuzvendra Chahal,4.0,5,25,6.25
+166,2018,Rajasthan Royals,Prasidh Krishna,2.0,2,22,11.0
+166,2018,Kolkata Knight Riders,Sunil Narine,4.0,4,30,7.5
+166,2018,Kolkata Knight Riders,Pat Cummins,3.0,3,16,5.33
+166,2018,Kolkata Knight Riders,Varun Chakravarthy,4.0,4,32,8.0
+167,2018,Royal Challengers Bangalore,Mohammed Siraj,2.0,2,8,4.0
+167,2018,Royal Challengers Bangalore,Yuzvendra Chahal,2.0,3,17,8.5
+167,2018,Royal Challengers Bangalore,Harshal Patel,3.0,5,19,6.33
+167,2018,Rajasthan Royals,Trent Boult,4.0,4,26,6.5
+167,2018,Rajasthan Royals,Yuzvendra Chahal,2.0,1,6,3.0
+167,2018,Rajasthan Royals,Prasidh Krishna,4.0,3,38,9.5
+168,2018,Punjab Kings,Mohammed Shami,4.0,5,32,8.0
+168,2018,Punjab Kings,Arshdeep Singh,4.0,5,33,8.25
+168,2018,Punjab Kings,Rahul Chahar,4.0,4,24,6.0
+168,2018,Chennai Super Kings,Deepak Chahar,2.0,0,13,6.5
+168,2018,Chennai Super Kings,Ravindra Jadeja,2.0,1,13,6.5
+168,2018,Chennai Super Kings,Dwayne Bravo,4.0,3,33,8.25
+169,2019,Kolkata Knight Riders,Sunil Narine,4.0,4,23,5.75
+169,2019,Kolkata Knight Riders,Pat Cummins,2.0,2,24,12.0
+169,2019,Kolkata Knight Riders,Varun Chakravarthy,3.0,3,19,6.33
+169,2019,Chennai Super Kings,Deepak Chahar,3.0,2,26,8.67
+169,2019,Chennai Super Kings,Ravindra Jadeja,4.0,2,28,7.0
+169,2019,Chennai Super Kings,Dwayne Bravo,4.0,3,38,9.5
+170,2019,Royal Challengers Bangalore,Mohammed Siraj,4.0,4,31,7.75
+170,2019,Royal Challengers Bangalore,Yuzvendra Chahal,2.0,2,10,5.0
+170,2019,Royal Challengers Bangalore,Harshal Patel,4.0,5,31,7.75
+170,2019,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,4,33,8.25
+170,2019,Sunrisers Hyderabad,T Natarajan,4.0,3,36,9.0
+170,2019,Sunrisers Hyderabad,Rashid Khan,4.0,5,22,5.5
+171,2019,Chennai Super Kings,Deepak Chahar,4.0,3,31,7.75
+171,2019,Chennai Super Kings,Ravindra Jadeja,4.0,3,29,7.25
+171,2019,Chennai Super Kings,Dwayne Bravo,4.0,3,35,8.75
+171,2019,Kolkata Knight Riders,Sunil Narine,4.0,4,30,7.5
+171,2019,Kolkata Knight Riders,Pat Cummins,4.0,3,35,8.75
+171,2019,Kolkata Knight Riders,Varun Chakravarthy,4.0,3,31,7.75
+172,2019,Mumbai Indians,Jasprit Bumrah,3.0,3,27,9.0
+172,2019,Mumbai Indians,Trent Boult,4.0,3,29,7.25
+172,2019,Mumbai Indians,Krunal Pandya,4.0,2,33,8.25
+172,2019,Delhi Capitals,Kagiso Rabada,3.0,2,29,9.67
+172,2019,Delhi Capitals,Axar Patel,4.0,4,28,7.0
+172,2019,Delhi Capitals,Anrich Nortje,4.0,4,38,9.5
+173,2019,Kolkata Knight Riders,Sunil Narine,4.0,5,24,6.0
+173,2019,Kolkata Knight Riders,Pat Cummins,4.0,5,33,8.25
+173,2019,Kolkata Knight Riders,Varun Chakravarthy,3.0,4,20,6.67
+173,2019,Chennai Super Kings,Deepak Chahar,4.0,3,33,8.25
+173,2019,Chennai Super Kings,Ravindra Jadeja,4.0,2,23,5.75
+173,2019,Chennai Super Kings,Dwayne Bravo,4.0,4,35,8.75
+174,2019,Mumbai Indians,Jasprit Bumrah,4.0,5,34,8.5
+174,2019,Mumbai Indians,Trent Boult,4.0,4,34,8.5
+174,2019,Mumbai Indians,Krunal Pandya,3.0,3,24,8.0
+174,2019,Kolkata Knight Riders,Sunil Narine,4.0,5,24,6.0
+174,2019,Kolkata Knight Riders,Pat Cummins,3.0,2,30,10.0
+174,2019,Kolkata Knight Riders,Varun Chakravarthy,4.0,5,33,8.25
+175,2019,Sunrisers Hyderabad,Bhuvneshwar Kumar,2.0,3,15,7.5
+175,2019,Sunrisers Hyderabad,T Natarajan,4.0,2,35,8.75
+175,2019,Sunrisers Hyderabad,Rashid Khan,4.0,3,23,5.75
+175,2019,Royal Challengers Bangalore,Mohammed Siraj,3.0,1,27,9.0
+175,2019,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,4,28,7.0
+175,2019,Royal Challengers Bangalore,Harshal Patel,4.0,6,40,10.0
+176,2019,Chennai Super Kings,Deepak Chahar,2.0,1,13,6.5
+176,2019,Chennai Super Kings,Ravindra Jadeja,3.0,1,26,8.67
+176,2019,Chennai Super Kings,Dwayne Bravo,2.0,1,17,8.5
+176,2019,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,4,21,5.25
+176,2019,Sunrisers Hyderabad,T Natarajan,2.0,2,10,5.0
+176,2019,Sunrisers Hyderabad,Rashid Khan,3.0,3,25,8.33
+177,2019,Punjab Kings,Mohammed Shami,4.0,3,37,9.25
+177,2019,Punjab Kings,Arshdeep Singh,4.0,3,36,9.0
+177,2019,Punjab Kings,Rahul Chahar,4.0,3,25,6.25
+177,2019,Kolkata Knight Riders,Sunil Narine,2.0,1,15,7.5
+177,2019,Kolkata Knight Riders,Pat Cummins,4.0,3,29,7.25
+177,2019,Kolkata Knight Riders,Varun Chakravarthy,3.0,4,24,8.0
+178,2019,Delhi Capitals,Kagiso Rabada,4.0,5,38,9.5
+178,2019,Delhi Capitals,Axar Patel,2.0,3,14,7.0
+178,2019,Delhi Capitals,Anrich Nortje,3.0,4,26,8.67
+178,2019,Rajasthan Royals,Trent Boult,2.0,2,13,6.5
+178,2019,Rajasthan Royals,Yuzvendra Chahal,4.0,4,36,9.0
+178,2019,Rajasthan Royals,Prasidh Krishna,4.0,4,34,8.5
+179,2019,Punjab Kings,Mohammed Shami,4.0,3,34,8.5
+179,2019,Punjab Kings,Arshdeep Singh,4.0,3,35,8.75
+179,2019,Punjab Kings,Rahul Chahar,4.0,3,37,9.25
+179,2019,Chennai Super Kings,Deepak Chahar,3.0,3,24,8.0
+179,2019,Chennai Super Kings,Ravindra Jadeja,2.0,2,13,6.5
+179,2019,Chennai Super Kings,Dwayne Bravo,4.0,4,41,10.25
+180,2019,Mumbai Indians,Jasprit Bumrah,3.0,2,26,8.67
+180,2019,Mumbai Indians,Trent Boult,4.0,4,28,7.0
+180,2019,Mumbai Indians,Krunal Pandya,2.0,1,10,5.0
+180,2019,Punjab Kings,Mohammed Shami,4.0,5,31,7.75
+180,2019,Punjab Kings,Arshdeep Singh,4.0,3,39,9.75
+180,2019,Punjab Kings,Rahul Chahar,4.0,3,28,7.0
+181,2019,Delhi Capitals,Kagiso Rabada,4.0,4,29,7.25
+181,2019,Delhi Capitals,Axar Patel,4.0,4,29,7.25
+181,2019,Delhi Capitals,Anrich Nortje,2.0,0,15,7.5
+181,2019,Kolkata Knight Riders,Sunil Narine,2.0,1,16,8.0
+181,2019,Kolkata Knight Riders,Pat Cummins,2.0,2,17,8.5
+181,2019,Kolkata Knight Riders,Varun Chakravarthy,4.0,5,25,6.25
+182,2019,Kolkata Knight Riders,Sunil Narine,3.0,3,15,5.0
+182,2019,Kolkata Knight Riders,Pat Cummins,4.0,5,32,8.0
+182,2019,Kolkata Knight Riders,Varun Chakravarthy,4.0,5,28,7.0
+182,2019,Punjab Kings,Mohammed Shami,3.0,2,31,10.33
+182,2019,Punjab Kings,Arshdeep Singh,2.0,0,15,7.5
+182,2019,Punjab Kings,Rahul Chahar,2.0,2,14,7.0
+183,2019,Kolkata Knight Riders,Sunil Narine,4.0,4,31,7.75
+183,2019,Kolkata Knight Riders,Pat Cummins,3.0,2,25,8.33
+183,2019,Kolkata Knight Riders,Varun Chakravarthy,4.0,5,26,6.5
+183,2019,Royal Challengers Bangalore,Mohammed Siraj,2.0,1,13,6.5
+183,2019,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,4,31,7.75
+183,2019,Royal Challengers Bangalore,Harshal Patel,4.0,5,32,8.0
+184,2019,Rajasthan Royals,Trent Boult,2.0,3,20,10.0
+184,2019,Rajasthan Royals,Yuzvendra Chahal,4.0,5,19,4.75
+184,2019,Rajasthan Royals,Prasidh Krishna,2.0,1,15,7.5
+184,2019,Royal Challengers Bangalore,Mohammed Siraj,4.0,3,37,9.25
+184,2019,Royal Challengers Bangalore,Yuzvendra Chahal,2.0,2,11,5.5
+184,2019,Royal Challengers Bangalore,Harshal Patel,4.0,5,39,9.75
+185,2019,Delhi Capitals,Kagiso Rabada,2.0,2,16,8.0
+185,2019,Delhi Capitals,Axar Patel,4.0,4,32,8.0
+185,2019,Delhi Capitals,Anrich Nortje,4.0,5,35,8.75
+185,2019,Chennai Super Kings,Deepak Chahar,3.0,2,28,9.33
+185,2019,Chennai Super Kings,Ravindra Jadeja,2.0,2,19,9.5
+185,2019,Chennai Super Kings,Dwayne Bravo,4.0,4,31,7.75
+186,2019,Mumbai Indians,Jasprit Bumrah,3.0,3,12,4.0
+186,2019,Mumbai Indians,Trent Boult,4.0,3,31,7.75
+186,2019,Mumbai Indians,Krunal Pandya,4.0,3,32,8.0
+186,2019,Royal Challengers Bangalore,Mohammed Siraj,4.0,5,34,8.5
+186,2019,Royal Challengers Bangalore,Yuzvendra Chahal,2.0,2,7,3.5
+186,2019,Royal Challengers Bangalore,Harshal Patel,4.0,5,25,6.25
+187,2019,Rajasthan Royals,Trent Boult,2.0,2,17,8.5
+187,2019,Rajasthan Royals,Yuzvendra Chahal,4.0,6,31,7.75
+187,2019,Rajasthan Royals,Prasidh Krishna,4.0,2,36,9.0
+187,2019,Kolkata Knight Riders,Sunil Narine,2.0,3,5,2.5
+187,2019,Kolkata Knight Riders,Pat Cummins,3.0,3,28,9.33
+187,2019,Kolkata Knight Riders,Varun Chakravarthy,3.0,3,18,6.0
+188,2019,Punjab Kings,Mohammed Shami,4.0,5,37,9.25
+188,2019,Punjab Kings,Arshdeep Singh,4.0,3,31,7.75
+188,2019,Punjab Kings,Rahul Chahar,2.0,1,10,5.0
+188,2019,Royal Challengers Bangalore,Mohammed Siraj,3.0,3,26,8.67
+188,2019,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,4,31,7.75
+188,2019,Royal Challengers Bangalore,Harshal Patel,4.0,6,36,9.0
+189,2019,Chennai Super Kings,Deepak Chahar,4.0,3,29,7.25
+189,2019,Chennai Super Kings,Ravindra Jadeja,4.0,3,29,7.25
+189,2019,Chennai Super Kings,Dwayne Bravo,4.0,4,34,8.5
+189,2019,Rajasthan Royals,Trent Boult,4.0,5,28,7.0
+189,2019,Rajasthan Royals,Yuzvendra Chahal,4.0,6,25,6.25
+189,2019,Rajasthan Royals,Prasidh Krishna,4.0,4,33,8.25
+190,2019,Sunrisers Hyderabad,Bhuvneshwar Kumar,3.0,2,21,7.0
+190,2019,Sunrisers Hyderabad,T Natarajan,3.0,2,33,11.0
+190,2019,Sunrisers Hyderabad,Rashid Khan,4.0,4,34,8.5
+190,2019,Kolkata Knight Riders,Sunil Narine,2.0,2,18,9.0
+190,2019,Kolkata Knight Riders,Pat Cummins,2.0,1,13,6.5
+190,2019,Kolkata Knight Riders,Varun Chakravarthy,2.0,4,12,6.0
+191,2019,Kolkata Knight Riders,Sunil Narine,4.0,5,31,7.75
+191,2019,Kolkata Knight Riders,Pat Cummins,4.0,2,30,7.5
+191,2019,Kolkata Knight Riders,Varun Chakravarthy,4.0,4,29,7.25
+191,2019,Punjab Kings,Mohammed Shami,2.0,2,19,9.5
+191,2019,Punjab Kings,Arshdeep Singh,4.0,3,41,10.25
+191,2019,Punjab Kings,Rahul Chahar,4.0,5,32,8.0
+192,2019,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,4,32,8.0
+192,2019,Sunrisers Hyderabad,T Natarajan,4.0,3,37,9.25
+192,2019,Sunrisers Hyderabad,Rashid Khan,2.0,1,15,7.5
+192,2019,Royal Challengers Bangalore,Mohammed Siraj,3.0,2,24,8.0
+192,2019,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,4,30,7.5
+192,2019,Royal Challengers Bangalore,Harshal Patel,2.0,3,19,9.5
+193,2019,Mumbai Indians,Jasprit Bumrah,3.0,4,18,6.0
+193,2019,Mumbai Indians,Trent Boult,4.0,4,31,7.75
+193,2019,Mumbai Indians,Krunal Pandya,2.0,0,14,7.0
+193,2019,Royal Challengers Bangalore,Mohammed Siraj,4.0,6,30,7.5
+193,2019,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,3,33,8.25
+193,2019,Royal Challengers Bangalore,Harshal Patel,2.0,3,17,8.5
+194,2019,Royal Challengers Bangalore,Mohammed Siraj,4.0,3,32,8.0
+194,2019,Royal Challengers Bangalore,Yuzvendra Chahal,2.0,4,8,4.0
+194,2019,Royal Challengers Bangalore,Harshal Patel,2.0,3,22,11.0
+194,2019,Punjab Kings,Mohammed Shami,4.0,4,35,8.75
+194,2019,Punjab Kings,Arshdeep Singh,2.0,2,20,10.0
+194,2019,Punjab Kings,Rahul Chahar,3.0,3,19,6.33
+195,2019,Royal Challengers Bangalore,Mohammed Siraj,3.0,3,26,8.67
+195,2019,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,5,30,7.5
+195,2019,Royal Challengers Bangalore,Harshal Patel,3.0,5,24,8.0
+195,2019,Delhi Capitals,Kagiso Rabada,4.0,6,27,6.75
+195,2019,Delhi Capitals,Axar Patel,4.0,3,30,7.5
+195,2019,Delhi Capitals,Anrich Nortje,4.0,4,36,9.0
+196,2019,Chennai Super Kings,Deepak Chahar,4.0,4,30,7.5
+196,2019,Chennai Super Kings,Ravindra Jadeja,4.0,2,30,7.5
+196,2019,Chennai Super Kings,Dwayne Bravo,2.0,1,15,7.5
+196,2019,Delhi Capitals,Kagiso Rabada,2.0,2,14,7.0
+196,2019,Delhi Capitals,Axar Patel,4.0,3,34,8.5
+196,2019,Delhi Capitals,Anrich Nortje,4.0,4,35,8.75
+197,2019,Punjab Kings,Mohammed Shami,4.0,4,34,8.5
+197,2019,Punjab Kings,Arshdeep Singh,4.0,4,37,9.25
+197,2019,Punjab Kings,Rahul Chahar,4.0,3,28,7.0
+197,2019,Chennai Super Kings,Deepak Chahar,4.0,4,30,7.5
+197,2019,Chennai Super Kings,Ravindra Jadeja,3.0,3,22,7.33
+197,2019,Chennai Super Kings,Dwayne Bravo,3.0,3,22,7.33
+198,2019,Mumbai Indians,Jasprit Bumrah,4.0,4,26,6.5
+198,2019,Mumbai Indians,Trent Boult,4.0,4,31,7.75
+198,2019,Mumbai Indians,Krunal Pandya,2.0,2,27,13.5
+198,2019,Rajasthan Royals,Trent Boult,4.0,3,30,7.5
+198,2019,Rajasthan Royals,Yuzvendra Chahal,4.0,5,29,7.25
+198,2019,Rajasthan Royals,Prasidh Krishna,2.0,3,13,6.5
+199,2019,Chennai Super Kings,Deepak Chahar,4.0,3,33,8.25
+199,2019,Chennai Super Kings,Ravindra Jadeja,4.0,4,38,9.5
+199,2019,Chennai Super Kings,Dwayne Bravo,4.0,3,34,8.5
+199,2019,Rajasthan Royals,Trent Boult,3.0,3,17,5.67
+199,2019,Rajasthan Royals,Yuzvendra Chahal,4.0,5,29,7.25
+199,2019,Rajasthan Royals,Prasidh Krishna,3.0,3,24,8.0
+200,2019,Mumbai Indians,Jasprit Bumrah,4.0,5,32,8.0
+200,2019,Mumbai Indians,Trent Boult,4.0,6,28,7.0
+200,2019,Mumbai Indians,Krunal Pandya,2.0,1,9,4.5
+200,2019,Sunrisers Hyderabad,Bhuvneshwar Kumar,3.0,2,23,7.67
+200,2019,Sunrisers Hyderabad,T Natarajan,4.0,3,31,7.75
+200,2019,Sunrisers Hyderabad,Rashid Khan,2.0,1,15,7.5
+201,2019,Chennai Super Kings,Deepak Chahar,4.0,4,26,6.5
+201,2019,Chennai Super Kings,Ravindra Jadeja,3.0,2,22,7.33
+201,2019,Chennai Super Kings,Dwayne Bravo,2.0,2,21,10.5
+201,2019,Mumbai Indians,Jasprit Bumrah,3.0,3,23,7.67
+201,2019,Mumbai Indians,Trent Boult,3.0,4,19,6.33
+201,2019,Mumbai Indians,Krunal Pandya,3.0,2,30,10.0
+202,2019,Sunrisers Hyderabad,Bhuvneshwar Kumar,3.0,3,14,4.67
+202,2019,Sunrisers Hyderabad,T Natarajan,3.0,2,23,7.67
+202,2019,Sunrisers Hyderabad,Rashid Khan,2.0,3,6,3.0
+202,2019,Royal Challengers Bangalore,Mohammed Siraj,4.0,5,35,8.75
+202,2019,Royal Challengers Bangalore,Yuzvendra Chahal,2.0,1,14,7.0
+202,2019,Royal Challengers Bangalore,Harshal Patel,4.0,5,43,10.75
+203,2019,Royal Challengers Bangalore,Mohammed Siraj,2.0,1,19,9.5
+203,2019,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,4,35,8.75
+203,2019,Royal Challengers Bangalore,Harshal Patel,3.0,4,24,8.0
+203,2019,Rajasthan Royals,Trent Boult,4.0,3,25,6.25
+203,2019,Rajasthan Royals,Yuzvendra Chahal,2.0,2,21,10.5
+203,2019,Rajasthan Royals,Prasidh Krishna,4.0,2,35,8.75
+204,2019,Kolkata Knight Riders,Sunil Narine,3.0,3,22,7.33
+204,2019,Kolkata Knight Riders,Pat Cummins,4.0,3,31,7.75
+204,2019,Kolkata Knight Riders,Varun Chakravarthy,4.0,4,27,6.75
+204,2019,Mumbai Indians,Jasprit Bumrah,2.0,3,19,9.5
+204,2019,Mumbai Indians,Trent Boult,4.0,3,32,8.0
+204,2019,Mumbai Indians,Krunal Pandya,4.0,2,38,9.5
+205,2019,Punjab Kings,Mohammed Shami,4.0,4,32,8.0
+205,2019,Punjab Kings,Arshdeep Singh,4.0,3,32,8.0
+205,2019,Punjab Kings,Rahul Chahar,2.0,2,16,8.0
+205,2019,Rajasthan Royals,Trent Boult,2.0,3,20,10.0
+205,2019,Rajasthan Royals,Yuzvendra Chahal,4.0,6,31,7.75
+205,2019,Rajasthan Royals,Prasidh Krishna,4.0,4,38,9.5
+206,2019,Mumbai Indians,Jasprit Bumrah,4.0,5,29,7.25
+206,2019,Mumbai Indians,Trent Boult,2.0,2,14,7.0
+206,2019,Mumbai Indians,Krunal Pandya,4.0,2,35,8.75
+206,2019,Sunrisers Hyderabad,Bhuvneshwar Kumar,3.0,2,9,3.0
+206,2019,Sunrisers Hyderabad,T Natarajan,2.0,1,11,5.5
+206,2019,Sunrisers Hyderabad,Rashid Khan,4.0,6,19,4.75
+207,2019,Delhi Capitals,Kagiso Rabada,4.0,4,33,8.25
+207,2019,Delhi Capitals,Axar Patel,3.0,3,24,8.0
+207,2019,Delhi Capitals,Anrich Nortje,4.0,4,35,8.75
+207,2019,Kolkata Knight Riders,Sunil Narine,4.0,4,27,6.75
+207,2019,Kolkata Knight Riders,Pat Cummins,4.0,4,28,7.0
+207,2019,Kolkata Knight Riders,Varun Chakravarthy,4.0,4,30,7.5
+208,2019,Rajasthan Royals,Trent Boult,4.0,3,27,6.75
+208,2019,Rajasthan Royals,Yuzvendra Chahal,3.0,4,20,6.67
+208,2019,Rajasthan Royals,Prasidh Krishna,3.0,2,24,8.0
+208,2019,Delhi Capitals,Kagiso Rabada,2.0,4,19,9.5
+208,2019,Delhi Capitals,Axar Patel,2.0,1,14,7.0
+208,2019,Delhi Capitals,Anrich Nortje,4.0,4,39,9.75
+209,2019,Chennai Super Kings,Deepak Chahar,4.0,3,31,7.75
+209,2019,Chennai Super Kings,Ravindra Jadeja,4.0,3,38,9.5
+209,2019,Chennai Super Kings,Dwayne Bravo,4.0,4,36,9.0
+209,2019,Punjab Kings,Mohammed Shami,2.0,3,20,10.0
+209,2019,Punjab Kings,Arshdeep Singh,4.0,5,36,9.0
+209,2019,Punjab Kings,Rahul Chahar,4.0,3,27,6.75
+210,2019,Kolkata Knight Riders,Sunil Narine,4.0,4,26,6.5
+210,2019,Kolkata Knight Riders,Pat Cummins,2.0,1,18,9.0
+210,2019,Kolkata Knight Riders,Varun Chakravarthy,4.0,3,32,8.0
+210,2019,Punjab Kings,Mohammed Shami,4.0,5,36,9.0
+210,2019,Punjab Kings,Arshdeep Singh,4.0,5,39,9.75
+210,2019,Punjab Kings,Rahul Chahar,4.0,2,30,7.5
+211,2019,Delhi Capitals,Kagiso Rabada,3.0,4,21,7.0
+211,2019,Delhi Capitals,Axar Patel,3.0,3,23,7.67
+211,2019,Delhi Capitals,Anrich Nortje,4.0,3,37,9.25
+211,2019,Punjab Kings,Mohammed Shami,3.0,3,23,7.67
+211,2019,Punjab Kings,Arshdeep Singh,3.0,3,21,7.0
+211,2019,Punjab Kings,Rahul Chahar,4.0,4,34,8.5
+212,2019,Chennai Super Kings,Deepak Chahar,4.0,3,39,9.75
+212,2019,Chennai Super Kings,Ravindra Jadeja,2.0,1,12,6.0
+212,2019,Chennai Super Kings,Dwayne Bravo,4.0,4,41,10.25
+212,2019,Royal Challengers Bangalore,Mohammed Siraj,4.0,3,34,8.5
+212,2019,Royal Challengers Bangalore,Yuzvendra Chahal,2.0,2,12,6.0
+212,2019,Royal Challengers Bangalore,Harshal Patel,3.0,5,15,5.0
+213,2019,Delhi Capitals,Kagiso Rabada,3.0,4,24,8.0
+213,2019,Delhi Capitals,Axar Patel,4.0,3,33,8.25
+213,2019,Delhi Capitals,Anrich Nortje,2.0,1,21,10.5
+213,2019,Royal Challengers Bangalore,Mohammed Siraj,4.0,4,28,7.0
+213,2019,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,5,29,7.25
+213,2019,Royal Challengers Bangalore,Harshal Patel,4.0,5,35,8.75
+214,2019,Punjab Kings,Mohammed Shami,2.0,3,15,7.5
+214,2019,Punjab Kings,Arshdeep Singh,4.0,4,36,9.0
+214,2019,Punjab Kings,Rahul Chahar,4.0,3,30,7.5
+214,2019,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,4,25,6.25
+214,2019,Sunrisers Hyderabad,T Natarajan,4.0,5,35,8.75
+214,2019,Sunrisers Hyderabad,Rashid Khan,4.0,4,21,5.25
+215,2019,Delhi Capitals,Kagiso Rabada,4.0,6,36,9.0
+215,2019,Delhi Capitals,Axar Patel,4.0,5,31,7.75
+215,2019,Delhi Capitals,Anrich Nortje,4.0,3,37,9.25
+215,2019,Royal Challengers Bangalore,Mohammed Siraj,4.0,5,43,10.75
+215,2019,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,5,31,7.75
+215,2019,Royal Challengers Bangalore,Harshal Patel,4.0,6,42,10.5
+216,2019,Punjab Kings,Mohammed Shami,2.0,2,10,5.0
+216,2019,Punjab Kings,Arshdeep Singh,4.0,5,36,9.0
+216,2019,Punjab Kings,Rahul Chahar,2.0,2,11,5.5
+216,2019,Chennai Super Kings,Deepak Chahar,2.0,0,21,10.5
+216,2019,Chennai Super Kings,Ravindra Jadeja,4.0,3,35,8.75
+216,2019,Chennai Super Kings,Dwayne Bravo,4.0,4,44,11.0
+217,2019,Mumbai Indians,Jasprit Bumrah,3.0,4,19,6.33
+217,2019,Mumbai Indians,Trent Boult,4.0,4,23,5.75
+217,2019,Mumbai Indians,Krunal Pandya,4.0,1,33,8.25
+217,2019,Chennai Super Kings,Deepak Chahar,3.0,5,22,7.33
+217,2019,Chennai Super Kings,Ravindra Jadeja,2.0,1,9,4.5
+217,2019,Chennai Super Kings,Dwayne Bravo,4.0,3,33,8.25
+218,2019,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,4,28,7.0
+218,2019,Sunrisers Hyderabad,T Natarajan,3.0,3,25,8.33
+218,2019,Sunrisers Hyderabad,Rashid Khan,4.0,5,26,6.5
+218,2019,Delhi Capitals,Kagiso Rabada,4.0,5,32,8.0
+218,2019,Delhi Capitals,Axar Patel,4.0,3,23,5.75
+218,2019,Delhi Capitals,Anrich Nortje,2.0,0,16,8.0
+219,2019,Rajasthan Royals,Trent Boult,2.0,2,16,8.0
+219,2019,Rajasthan Royals,Yuzvendra Chahal,4.0,4,23,5.75
+219,2019,Rajasthan Royals,Prasidh Krishna,2.0,2,17,8.5
+219,2019,Mumbai Indians,Jasprit Bumrah,2.0,2,12,6.0
+219,2019,Mumbai Indians,Trent Boult,4.0,4,31,7.75
+219,2019,Mumbai Indians,Krunal Pandya,3.0,2,23,7.67
+220,2019,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,4,32,8.0
+220,2019,Sunrisers Hyderabad,T Natarajan,4.0,3,29,7.25
+220,2019,Sunrisers Hyderabad,Rashid Khan,4.0,3,23,5.75
+220,2019,Kolkata Knight Riders,Sunil Narine,4.0,4,30,7.5
+220,2019,Kolkata Knight Riders,Pat Cummins,4.0,4,27,6.75
+220,2019,Kolkata Knight Riders,Varun Chakravarthy,4.0,5,28,7.0
+221,2019,Delhi Capitals,Kagiso Rabada,4.0,5,31,7.75
+221,2019,Delhi Capitals,Axar Patel,3.0,3,20,6.67
+221,2019,Delhi Capitals,Anrich Nortje,4.0,3,32,8.0
+221,2019,Mumbai Indians,Jasprit Bumrah,3.0,3,22,7.33
+221,2019,Mumbai Indians,Trent Boult,2.0,3,9,4.5
+221,2019,Mumbai Indians,Krunal Pandya,3.0,3,19,6.33
+222,2019,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,5,33,8.25
+222,2019,Sunrisers Hyderabad,T Natarajan,4.0,4,36,9.0
+222,2019,Sunrisers Hyderabad,Rashid Khan,4.0,5,24,6.0
+222,2019,Rajasthan Royals,Trent Boult,4.0,4,34,8.5
+222,2019,Rajasthan Royals,Yuzvendra Chahal,4.0,4,35,8.75
+222,2019,Rajasthan Royals,Prasidh Krishna,4.0,2,36,9.0
+223,2019,Royal Challengers Bangalore,Mohammed Siraj,3.0,2,27,9.0
+223,2019,Royal Challengers Bangalore,Yuzvendra Chahal,2.0,3,4,2.0
+223,2019,Royal Challengers Bangalore,Harshal Patel,4.0,5,42,10.5
+223,2019,Kolkata Knight Riders,Sunil Narine,2.0,2,17,8.5
+223,2019,Kolkata Knight Riders,Pat Cummins,4.0,5,33,8.25
+223,2019,Kolkata Knight Riders,Varun Chakravarthy,2.0,2,16,8.0
+224,2019,Kolkata Knight Riders,Sunil Narine,3.0,2,19,6.33
+224,2019,Kolkata Knight Riders,Pat Cummins,4.0,3,30,7.5
+224,2019,Kolkata Knight Riders,Varun Chakravarthy,4.0,4,25,6.25
+224,2019,Royal Challengers Bangalore,Mohammed Siraj,3.0,4,25,8.33
+224,2019,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,6,27,6.75
+224,2019,Royal Challengers Bangalore,Harshal Patel,2.0,2,22,11.0
+225,2020,Royal Challengers Bangalore,Mohammed Siraj,2.0,3,17,8.5
+225,2020,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,4,30,7.5
+225,2020,Royal Challengers Bangalore,Harshal Patel,4.0,5,40,10.0
+225,2020,Sunrisers Hyderabad,Bhuvneshwar Kumar,2.0,1,13,6.5
+225,2020,Sunrisers Hyderabad,T Natarajan,3.0,3,30,10.0
+225,2020,Sunrisers Hyderabad,Rashid Khan,4.0,5,21,5.25
+226,2020,Mumbai Indians,Jasprit Bumrah,4.0,6,27,6.75
+226,2020,Mumbai Indians,Trent Boult,4.0,5,27,6.75
+226,2020,Mumbai Indians,Krunal Pandya,2.0,2,16,8.0
+226,2020,Kolkata Knight Riders,Sunil Narine,2.0,3,10,5.0
+226,2020,Kolkata Knight Riders,Pat Cummins,4.0,4,36,9.0
+226,2020,Kolkata Knight Riders,Varun Chakravarthy,4.0,4,28,7.0
+227,2020,Kolkata Knight Riders,Sunil Narine,3.0,4,24,8.0
+227,2020,Kolkata Knight Riders,Pat Cummins,2.0,1,17,8.5
+227,2020,Kolkata Knight Riders,Varun Chakravarthy,3.0,3,21,7.0
+227,2020,Rajasthan Royals,Trent Boult,3.0,4,17,5.67
+227,2020,Rajasthan Royals,Yuzvendra Chahal,4.0,5,21,5.25
+227,2020,Rajasthan Royals,Prasidh Krishna,4.0,4,33,8.25
+228,2020,Mumbai Indians,Jasprit Bumrah,3.0,3,17,5.67
+228,2020,Mumbai Indians,Trent Boult,4.0,4,33,8.25
+228,2020,Mumbai Indians,Krunal Pandya,2.0,0,19,9.5
+228,2020,Rajasthan Royals,Trent Boult,4.0,5,33,8.25
+228,2020,Rajasthan Royals,Yuzvendra Chahal,2.0,2,15,7.5
+228,2020,Rajasthan Royals,Prasidh Krishna,3.0,2,31,10.33
+229,2020,Chennai Super Kings,Deepak Chahar,4.0,4,26,6.5
+229,2020,Chennai Super Kings,Ravindra Jadeja,4.0,3,33,8.25
+229,2020,Chennai Super Kings,Dwayne Bravo,4.0,3,37,9.25
+229,2020,Rajasthan Royals,Trent Boult,4.0,5,29,7.25
+229,2020,Rajasthan Royals,Yuzvendra Chahal,2.0,3,12,6.0
+229,2020,Rajasthan Royals,Prasidh Krishna,3.0,2,28,9.33
+230,2020,Chennai Super Kings,Deepak Chahar,4.0,4,30,7.5
+230,2020,Chennai Super Kings,Ravindra Jadeja,3.0,1,28,9.33
+230,2020,Chennai Super Kings,Dwayne Bravo,4.0,5,25,6.25
+230,2020,Punjab Kings,Mohammed Shami,2.0,3,10,5.0
+230,2020,Punjab Kings,Arshdeep Singh,2.0,3,12,6.0
+230,2020,Punjab Kings,Rahul Chahar,4.0,2,32,8.0
+231,2020,Rajasthan Royals,Trent Boult,3.0,3,16,5.33
+231,2020,Rajasthan Royals,Yuzvendra Chahal,4.0,4,24,6.0
+231,2020,Rajasthan Royals,Prasidh Krishna,4.0,4,37,9.25
+231,2020,Kolkata Knight Riders,Sunil Narine,4.0,4,31,7.75
+231,2020,Kolkata Knight Riders,Pat Cummins,4.0,3,32,8.0
+231,2020,Kolkata Knight Riders,Varun Chakravarthy,3.0,3,25,8.33
+232,2020,Kolkata Knight Riders,Sunil Narine,3.0,2,23,7.67
+232,2020,Kolkata Knight Riders,Pat Cummins,3.0,2,29,9.67
+232,2020,Kolkata Knight Riders,Varun Chakravarthy,4.0,4,27,6.75
+232,2020,Punjab Kings,Mohammed Shami,2.0,2,17,8.5
+232,2020,Punjab Kings,Arshdeep Singh,2.0,1,21,10.5
+232,2020,Punjab Kings,Rahul Chahar,4.0,3,25,6.25
+233,2020,Punjab Kings,Mohammed Shami,4.0,4,33,8.25
+233,2020,Punjab Kings,Arshdeep Singh,2.0,2,15,7.5
+233,2020,Punjab Kings,Rahul Chahar,4.0,4,25,6.25
+233,2020,Rajasthan Royals,Trent Boult,4.0,3,37,9.25
+233,2020,Rajasthan Royals,Yuzvendra Chahal,3.0,5,16,5.33
+233,2020,Rajasthan Royals,Prasidh Krishna,4.0,3,25,6.25
+234,2020,Kolkata Knight Riders,Sunil Narine,3.0,2,17,5.67
+234,2020,Kolkata Knight Riders,Pat Cummins,4.0,4,37,9.25
+234,2020,Kolkata Knight Riders,Varun Chakravarthy,4.0,4,29,7.25
+234,2020,Chennai Super Kings,Deepak Chahar,2.0,1,12,6.0
+234,2020,Chennai Super Kings,Ravindra Jadeja,4.0,4,33,8.25
+234,2020,Chennai Super Kings,Dwayne Bravo,4.0,5,32,8.0
+235,2020,Rajasthan Royals,Trent Boult,3.0,3,21,7.0
+235,2020,Rajasthan Royals,Yuzvendra Chahal,3.0,4,26,8.67
+235,2020,Rajasthan Royals,Prasidh Krishna,4.0,5,36,9.0
+235,2020,Delhi Capitals,Kagiso Rabada,4.0,4,22,5.5
+235,2020,Delhi Capitals,Axar Patel,4.0,2,29,7.25
+235,2020,Delhi Capitals,Anrich Nortje,4.0,4,29,7.25
+236,2020,Punjab Kings,Mohammed Shami,3.0,2,33,11.0
+236,2020,Punjab Kings,Arshdeep Singh,3.0,4,29,9.67
+236,2020,Punjab Kings,Rahul Chahar,2.0,0,16,8.0
+236,2020,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,3,31,7.75
+236,2020,Sunrisers Hyderabad,T Natarajan,2.0,3,17,8.5
+236,2020,Sunrisers Hyderabad,Rashid Khan,2.0,2,15,7.5
+237,2020,Kolkata Knight Riders,Sunil Narine,3.0,1,14,4.67
+237,2020,Kolkata Knight Riders,Pat Cummins,3.0,4,26,8.67
+237,2020,Kolkata Knight Riders,Varun Chakravarthy,4.0,5,27,6.75
+237,2020,Rajasthan Royals,Trent Boult,4.0,5,34,8.5
+237,2020,Rajasthan Royals,Yuzvendra Chahal,4.0,5,28,7.0
+237,2020,Rajasthan Royals,Prasidh Krishna,3.0,3,25,8.33
+238,2020,Rajasthan Royals,Trent Boult,4.0,5,26,6.5
+238,2020,Rajasthan Royals,Yuzvendra Chahal,2.0,3,7,3.5
+238,2020,Rajasthan Royals,Prasidh Krishna,4.0,2,34,8.5
+238,2020,Kolkata Knight Riders,Sunil Narine,4.0,4,32,8.0
+238,2020,Kolkata Knight Riders,Pat Cummins,4.0,3,33,8.25
+238,2020,Kolkata Knight Riders,Varun Chakravarthy,4.0,4,33,8.25
+239,2020,Chennai Super Kings,Deepak Chahar,2.0,1,16,8.0
+239,2020,Chennai Super Kings,Ravindra Jadeja,4.0,3,30,7.5
+239,2020,Chennai Super Kings,Dwayne Bravo,4.0,4,34,8.5
+239,2020,Mumbai Indians,Jasprit Bumrah,4.0,5,32,8.0
+239,2020,Mumbai Indians,Trent Boult,3.0,3,25,8.33
+239,2020,Mumbai Indians,Krunal Pandya,2.0,2,11,5.5
+240,2020,Royal Challengers Bangalore,Mohammed Siraj,2.0,3,8,4.0
+240,2020,Royal Challengers Bangalore,Yuzvendra Chahal,3.0,3,26,8.67
+240,2020,Royal Challengers Bangalore,Harshal Patel,4.0,4,36,9.0
+240,2020,Punjab Kings,Mohammed Shami,3.0,2,26,8.67
+240,2020,Punjab Kings,Arshdeep Singh,4.0,5,33,8.25
+240,2020,Punjab Kings,Rahul Chahar,2.0,0,14,7.0
+241,2020,Punjab Kings,Mohammed Shami,4.0,5,35,8.75
+241,2020,Punjab Kings,Arshdeep Singh,4.0,4,41,10.25
+241,2020,Punjab Kings,Rahul Chahar,4.0,3,34,8.5
+241,2020,Mumbai Indians,Jasprit Bumrah,4.0,5,25,6.25
+241,2020,Mumbai Indians,Trent Boult,4.0,4,38,9.5
+241,2020,Mumbai Indians,Krunal Pandya,4.0,3,39,9.75
+242,2020,Rajasthan Royals,Trent Boult,4.0,4,32,8.0
+242,2020,Rajasthan Royals,Yuzvendra Chahal,4.0,5,28,7.0
+242,2020,Rajasthan Royals,Prasidh Krishna,4.0,3,32,8.0
+242,2020,Delhi Capitals,Kagiso Rabada,4.0,5,34,8.5
+242,2020,Delhi Capitals,Axar Patel,4.0,4,24,6.0
+242,2020,Delhi Capitals,Anrich Nortje,4.0,3,35,8.75
+243,2020,Kolkata Knight Riders,Sunil Narine,2.0,2,17,8.5
+243,2020,Kolkata Knight Riders,Pat Cummins,3.0,1,29,9.67
+243,2020,Kolkata Knight Riders,Varun Chakravarthy,4.0,2,25,6.25
+243,2020,Chennai Super Kings,Deepak Chahar,4.0,3,28,7.0
+243,2020,Chennai Super Kings,Ravindra Jadeja,3.0,2,16,5.33
+243,2020,Chennai Super Kings,Dwayne Bravo,4.0,3,33,8.25
+244,2020,Kolkata Knight Riders,Sunil Narine,2.0,2,14,7.0
+244,2020,Kolkata Knight Riders,Pat Cummins,2.0,1,17,8.5
+244,2020,Kolkata Knight Riders,Varun Chakravarthy,2.0,3,7,3.5
+244,2020,Delhi Capitals,Kagiso Rabada,2.0,2,17,8.5
+244,2020,Delhi Capitals,Axar Patel,2.0,2,6,3.0
+244,2020,Delhi Capitals,Anrich Nortje,4.0,4,35,8.75
+245,2020,Royal Challengers Bangalore,Mohammed Siraj,4.0,5,31,7.75
+245,2020,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,6,37,9.25
+245,2020,Royal Challengers Bangalore,Harshal Patel,3.0,5,29,9.67
+245,2020,Delhi Capitals,Kagiso Rabada,3.0,4,26,8.67
+245,2020,Delhi Capitals,Axar Patel,3.0,2,22,7.33
+245,2020,Delhi Capitals,Anrich Nortje,2.0,2,16,8.0
+246,2020,Royal Challengers Bangalore,Mohammed Siraj,3.0,2,26,8.67
+246,2020,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,5,31,7.75
+246,2020,Royal Challengers Bangalore,Harshal Patel,4.0,6,38,9.5
+246,2020,Chennai Super Kings,Deepak Chahar,3.0,3,31,10.33
+246,2020,Chennai Super Kings,Ravindra Jadeja,4.0,3,32,8.0
+246,2020,Chennai Super Kings,Dwayne Bravo,4.0,4,38,9.5
+247,2020,Delhi Capitals,Kagiso Rabada,4.0,4,27,6.75
+247,2020,Delhi Capitals,Axar Patel,3.0,3,16,5.33
+247,2020,Delhi Capitals,Anrich Nortje,2.0,1,20,10.0
+247,2020,Royal Challengers Bangalore,Mohammed Siraj,4.0,3,38,9.5
+247,2020,Royal Challengers Bangalore,Yuzvendra Chahal,2.0,3,11,5.5
+247,2020,Royal Challengers Bangalore,Harshal Patel,4.0,4,39,9.75
+248,2020,Chennai Super Kings,Deepak Chahar,3.0,3,33,11.0
+248,2020,Chennai Super Kings,Ravindra Jadeja,4.0,4,33,8.25
+248,2020,Chennai Super Kings,Dwayne Bravo,4.0,4,40,10.0
+248,2020,Rajasthan Royals,Trent Boult,4.0,5,28,7.0
+248,2020,Rajasthan Royals,Yuzvendra Chahal,4.0,4,29,7.25
+248,2020,Rajasthan Royals,Prasidh Krishna,4.0,4,35,8.75
+249,2020,Royal Challengers Bangalore,Mohammed Siraj,2.0,2,18,9.0
+249,2020,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,6,33,8.25
+249,2020,Royal Challengers Bangalore,Harshal Patel,4.0,6,35,8.75
+249,2020,Kolkata Knight Riders,Sunil Narine,2.0,2,10,5.0
+249,2020,Kolkata Knight Riders,Pat Cummins,4.0,3,34,8.5
+249,2020,Kolkata Knight Riders,Varun Chakravarthy,2.0,2,13,6.5
+250,2020,Rajasthan Royals,Trent Boult,4.0,5,30,7.5
+250,2020,Rajasthan Royals,Yuzvendra Chahal,2.0,3,15,7.5
+250,2020,Rajasthan Royals,Prasidh Krishna,4.0,3,42,10.5
+250,2020,Mumbai Indians,Jasprit Bumrah,2.0,3,7,3.5
+250,2020,Mumbai Indians,Trent Boult,4.0,3,35,8.75
+250,2020,Mumbai Indians,Krunal Pandya,4.0,4,36,9.0
+251,2020,Chennai Super Kings,Deepak Chahar,4.0,5,29,7.25
+251,2020,Chennai Super Kings,Ravindra Jadeja,4.0,2,28,7.0
+251,2020,Chennai Super Kings,Dwayne Bravo,2.0,2,17,8.5
+251,2020,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,3,37,9.25
+251,2020,Sunrisers Hyderabad,T Natarajan,3.0,2,26,8.67
+251,2020,Sunrisers Hyderabad,Rashid Khan,2.0,2,12,6.0
+252,2020,Punjab Kings,Mohammed Shami,4.0,5,35,8.75
+252,2020,Punjab Kings,Arshdeep Singh,3.0,3,27,9.0
+252,2020,Punjab Kings,Rahul Chahar,4.0,3,22,5.5
+252,2020,Rajasthan Royals,Trent Boult,4.0,4,34,8.5
+252,2020,Rajasthan Royals,Yuzvendra Chahal,4.0,5,23,5.75
+252,2020,Rajasthan Royals,Prasidh Krishna,4.0,2,42,10.5
+253,2020,Kolkata Knight Riders,Sunil Narine,4.0,5,28,7.0
+253,2020,Kolkata Knight Riders,Pat Cummins,4.0,5,34,8.5
+253,2020,Kolkata Knight Riders,Varun Chakravarthy,4.0,4,28,7.0
+253,2020,Chennai Super Kings,Deepak Chahar,4.0,5,31,7.75
+253,2020,Chennai Super Kings,Ravindra Jadeja,4.0,4,22,5.5
+253,2020,Chennai Super Kings,Dwayne Bravo,2.0,2,7,3.5
+254,2020,Sunrisers Hyderabad,Bhuvneshwar Kumar,2.0,2,14,7.0
+254,2020,Sunrisers Hyderabad,T Natarajan,2.0,3,16,8.0
+254,2020,Sunrisers Hyderabad,Rashid Khan,2.0,2,16,8.0
+254,2020,Punjab Kings,Mohammed Shami,3.0,4,20,6.67
+254,2020,Punjab Kings,Arshdeep Singh,4.0,5,36,9.0
+254,2020,Punjab Kings,Rahul Chahar,4.0,4,24,6.0
+255,2020,Rajasthan Royals,Trent Boult,4.0,4,28,7.0
+255,2020,Rajasthan Royals,Yuzvendra Chahal,2.0,3,14,7.0
+255,2020,Rajasthan Royals,Prasidh Krishna,4.0,3,31,7.75
+255,2020,Delhi Capitals,Kagiso Rabada,2.0,2,17,8.5
+255,2020,Delhi Capitals,Axar Patel,3.0,3,19,6.33
+255,2020,Delhi Capitals,Anrich Nortje,4.0,4,36,9.0
+256,2020,Punjab Kings,Mohammed Shami,2.0,3,18,9.0
+256,2020,Punjab Kings,Arshdeep Singh,3.0,2,22,7.33
+256,2020,Punjab Kings,Rahul Chahar,3.0,1,25,8.33
+256,2020,Delhi Capitals,Kagiso Rabada,4.0,4,33,8.25
+256,2020,Delhi Capitals,Axar Patel,3.0,2,27,9.0
+256,2020,Delhi Capitals,Anrich Nortje,4.0,5,38,9.5
+257,2020,Sunrisers Hyderabad,Bhuvneshwar Kumar,2.0,1,13,6.5
+257,2020,Sunrisers Hyderabad,T Natarajan,4.0,3,37,9.25
+257,2020,Sunrisers Hyderabad,Rashid Khan,4.0,5,23,5.75
+257,2020,Royal Challengers Bangalore,Mohammed Siraj,4.0,3,38,9.5
+257,2020,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,6,27,6.75
+257,2020,Royal Challengers Bangalore,Harshal Patel,4.0,5,35,8.75
+258,2020,Mumbai Indians,Jasprit Bumrah,4.0,3,28,7.0
+258,2020,Mumbai Indians,Trent Boult,4.0,3,39,9.75
+258,2020,Mumbai Indians,Krunal Pandya,3.0,2,22,7.33
+258,2020,Royal Challengers Bangalore,Mohammed Siraj,3.0,3,28,9.33
+258,2020,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,5,29,7.25
+258,2020,Royal Challengers Bangalore,Harshal Patel,4.0,6,39,9.75
+259,2020,Chennai Super Kings,Deepak Chahar,3.0,1,20,6.67
+259,2020,Chennai Super Kings,Ravindra Jadeja,3.0,2,13,4.33
+259,2020,Chennai Super Kings,Dwayne Bravo,4.0,3,43,10.75
+259,2020,Punjab Kings,Mohammed Shami,3.0,3,23,7.67
+259,2020,Punjab Kings,Arshdeep Singh,4.0,3,33,8.25
+259,2020,Punjab Kings,Rahul Chahar,2.0,0,20,10.0
+260,2020,Punjab Kings,Mohammed Shami,4.0,4,30,7.5
+260,2020,Punjab Kings,Arshdeep Singh,3.0,1,27,9.0
+260,2020,Punjab Kings,Rahul Chahar,3.0,2,25,8.33
+260,2020,Rajasthan Royals,Trent Boult,4.0,4,37,9.25
+260,2020,Rajasthan Royals,Yuzvendra Chahal,4.0,4,25,6.25
+260,2020,Rajasthan Royals,Prasidh Krishna,2.0,2,12,6.0
+261,2020,Punjab Kings,Mohammed Shami,4.0,4,33,8.25
+261,2020,Punjab Kings,Arshdeep Singh,4.0,2,37,9.25
+261,2020,Punjab Kings,Rahul Chahar,4.0,4,27,6.75
+261,2020,Rajasthan Royals,Trent Boult,2.0,1,19,9.5
+261,2020,Rajasthan Royals,Yuzvendra Chahal,3.0,3,17,5.67
+261,2020,Rajasthan Royals,Prasidh Krishna,4.0,3,32,8.0
+262,2020,Kolkata Knight Riders,Sunil Narine,4.0,5,24,6.0
+262,2020,Kolkata Knight Riders,Pat Cummins,4.0,3,28,7.0
+262,2020,Kolkata Knight Riders,Varun Chakravarthy,4.0,5,26,6.5
+262,2020,Punjab Kings,Mohammed Shami,4.0,4,28,7.0
+262,2020,Punjab Kings,Arshdeep Singh,2.0,3,12,6.0
+262,2020,Punjab Kings,Rahul Chahar,4.0,4,32,8.0
+263,2020,Kolkata Knight Riders,Sunil Narine,2.0,2,14,7.0
+263,2020,Kolkata Knight Riders,Pat Cummins,2.0,0,15,7.5
+263,2020,Kolkata Knight Riders,Varun Chakravarthy,4.0,3,23,5.75
+263,2020,Rajasthan Royals,Trent Boult,4.0,4,28,7.0
+263,2020,Rajasthan Royals,Yuzvendra Chahal,4.0,4,29,7.25
+263,2020,Rajasthan Royals,Prasidh Krishna,4.0,4,34,8.5
+264,2020,Punjab Kings,Mohammed Shami,4.0,4,30,7.5
+264,2020,Punjab Kings,Arshdeep Singh,4.0,4,35,8.75
+264,2020,Punjab Kings,Rahul Chahar,3.0,4,19,6.33
+264,2020,Chennai Super Kings,Deepak Chahar,2.0,2,9,4.5
+264,2020,Chennai Super Kings,Ravindra Jadeja,4.0,3,26,6.5
+264,2020,Chennai Super Kings,Dwayne Bravo,4.0,4,41,10.25
+265,2020,Kolkata Knight Riders,Sunil Narine,3.0,3,19,6.33
+265,2020,Kolkata Knight Riders,Pat Cummins,3.0,2,24,8.0
+265,2020,Kolkata Knight Riders,Varun Chakravarthy,4.0,5,34,8.5
+265,2020,Punjab Kings,Mohammed Shami,2.0,1,15,7.5
+265,2020,Punjab Kings,Arshdeep Singh,4.0,5,39,9.75
+265,2020,Punjab Kings,Rahul Chahar,2.0,2,12,6.0
+266,2020,Kolkata Knight Riders,Sunil Narine,3.0,3,14,4.67
+266,2020,Kolkata Knight Riders,Pat Cummins,4.0,3,32,8.0
+266,2020,Kolkata Knight Riders,Varun Chakravarthy,2.0,2,12,6.0
+266,2020,Punjab Kings,Mohammed Shami,4.0,4,40,10.0
+266,2020,Punjab Kings,Arshdeep Singh,2.0,1,18,9.0
+266,2020,Punjab Kings,Rahul Chahar,4.0,4,30,7.5
+267,2020,Kolkata Knight Riders,Sunil Narine,2.0,2,9,4.5
+267,2020,Kolkata Knight Riders,Pat Cummins,4.0,4,33,8.25
+267,2020,Kolkata Knight Riders,Varun Chakravarthy,4.0,5,26,6.5
+267,2020,Mumbai Indians,Jasprit Bumrah,2.0,4,17,8.5
+267,2020,Mumbai Indians,Trent Boult,2.0,1,15,7.5
+267,2020,Mumbai Indians,Krunal Pandya,3.0,4,24,8.0
+268,2020,Royal Challengers Bangalore,Mohammed Siraj,4.0,4,32,8.0
+268,2020,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,4,29,7.25
+268,2020,Royal Challengers Bangalore,Harshal Patel,4.0,5,33,8.25
+268,2020,Mumbai Indians,Jasprit Bumrah,2.0,2,9,4.5
+268,2020,Mumbai Indians,Trent Boult,4.0,5,29,7.25
+268,2020,Mumbai Indians,Krunal Pandya,4.0,2,33,8.25
+269,2020,Rajasthan Royals,Trent Boult,4.0,4,31,7.75
+269,2020,Rajasthan Royals,Yuzvendra Chahal,4.0,6,27,6.75
+269,2020,Rajasthan Royals,Prasidh Krishna,4.0,1,38,9.5
+269,2020,Royal Challengers Bangalore,Mohammed Siraj,4.0,4,30,7.5
+269,2020,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,5,34,8.5
+269,2020,Royal Challengers Bangalore,Harshal Patel,4.0,3,37,9.25
+270,2020,Kolkata Knight Riders,Sunil Narine,4.0,4,31,7.75
+270,2020,Kolkata Knight Riders,Pat Cummins,3.0,4,30,10.0
+270,2020,Kolkata Knight Riders,Varun Chakravarthy,4.0,5,28,7.0
+270,2020,Royal Challengers Bangalore,Mohammed Siraj,2.0,2,15,7.5
+270,2020,Royal Challengers Bangalore,Yuzvendra Chahal,3.0,3,27,9.0
+270,2020,Royal Challengers Bangalore,Harshal Patel,3.0,4,31,10.33
+271,2020,Chennai Super Kings,Deepak Chahar,2.0,1,12,6.0
+271,2020,Chennai Super Kings,Ravindra Jadeja,4.0,3,30,7.5
+271,2020,Chennai Super Kings,Dwayne Bravo,4.0,3,35,8.75
+271,2020,Punjab Kings,Mohammed Shami,3.0,4,29,9.67
+271,2020,Punjab Kings,Arshdeep Singh,2.0,1,15,7.5
+271,2020,Punjab Kings,Rahul Chahar,3.0,3,32,10.67
+272,2020,Chennai Super Kings,Deepak Chahar,4.0,5,35,8.75
+272,2020,Chennai Super Kings,Ravindra Jadeja,2.0,3,8,4.0
+272,2020,Chennai Super Kings,Dwayne Bravo,4.0,4,37,9.25
+272,2020,Punjab Kings,Mohammed Shami,4.0,3,26,6.5
+272,2020,Punjab Kings,Arshdeep Singh,3.0,2,23,7.67
+272,2020,Punjab Kings,Rahul Chahar,3.0,3,24,8.0
+273,2020,Chennai Super Kings,Deepak Chahar,4.0,3,32,8.0
+273,2020,Chennai Super Kings,Ravindra Jadeja,4.0,4,24,6.0
+273,2020,Chennai Super Kings,Dwayne Bravo,3.0,4,26,8.67
+273,2020,Punjab Kings,Mohammed Shami,4.0,4,22,5.5
+273,2020,Punjab Kings,Arshdeep Singh,4.0,3,33,8.25
+273,2020,Punjab Kings,Rahul Chahar,4.0,3,29,7.25
+274,2020,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,4,32,8.0
+274,2020,Sunrisers Hyderabad,T Natarajan,4.0,4,34,8.5
+274,2020,Sunrisers Hyderabad,Rashid Khan,4.0,4,24,6.0
+274,2020,Rajasthan Royals,Trent Boult,4.0,4,26,6.5
+274,2020,Rajasthan Royals,Yuzvendra Chahal,4.0,4,26,6.5
+274,2020,Rajasthan Royals,Prasidh Krishna,3.0,2,29,9.67
+275,2020,Punjab Kings,Mohammed Shami,4.0,5,32,8.0
+275,2020,Punjab Kings,Arshdeep Singh,3.0,3,30,10.0
+275,2020,Punjab Kings,Rahul Chahar,2.0,2,21,10.5
+275,2020,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,4,26,6.5
+275,2020,Sunrisers Hyderabad,T Natarajan,2.0,1,18,9.0
+275,2020,Sunrisers Hyderabad,Rashid Khan,4.0,5,26,6.5
+276,2020,Rajasthan Royals,Trent Boult,4.0,4,37,9.25
+276,2020,Rajasthan Royals,Yuzvendra Chahal,2.0,2,19,9.5
+276,2020,Rajasthan Royals,Prasidh Krishna,4.0,4,30,7.5
+276,2020,Chennai Super Kings,Deepak Chahar,4.0,3,40,10.0
+276,2020,Chennai Super Kings,Ravindra Jadeja,2.0,1,21,10.5
+276,2020,Chennai Super Kings,Dwayne Bravo,2.0,2,21,10.5
+277,2020,Rajasthan Royals,Trent Boult,4.0,4,36,9.0
+277,2020,Rajasthan Royals,Yuzvendra Chahal,4.0,5,29,7.25
+277,2020,Rajasthan Royals,Prasidh Krishna,2.0,2,14,7.0
+277,2020,Kolkata Knight Riders,Sunil Narine,4.0,4,27,6.75
+277,2020,Kolkata Knight Riders,Pat Cummins,4.0,4,38,9.5
+277,2020,Kolkata Knight Riders,Varun Chakravarthy,4.0,4,22,5.5
+278,2020,Mumbai Indians,Jasprit Bumrah,2.0,1,16,8.0
+278,2020,Mumbai Indians,Trent Boult,4.0,2,32,8.0
+278,2020,Mumbai Indians,Krunal Pandya,4.0,2,33,8.25
+278,2020,Delhi Capitals,Kagiso Rabada,2.0,2,14,7.0
+278,2020,Delhi Capitals,Axar Patel,4.0,5,34,8.5
+278,2020,Delhi Capitals,Anrich Nortje,4.0,4,37,9.25
+279,2020,Chennai Super Kings,Deepak Chahar,2.0,2,15,7.5
+279,2020,Chennai Super Kings,Ravindra Jadeja,4.0,2,32,8.0
+279,2020,Chennai Super Kings,Dwayne Bravo,4.0,5,34,8.5
+279,2020,Delhi Capitals,Kagiso Rabada,2.0,3,15,7.5
+279,2020,Delhi Capitals,Axar Patel,4.0,3,25,6.25
+279,2020,Delhi Capitals,Anrich Nortje,2.0,4,17,8.5
+280,2020,Rajasthan Royals,Trent Boult,4.0,4,31,7.75
+280,2020,Rajasthan Royals,Yuzvendra Chahal,4.0,6,33,8.25
+280,2020,Rajasthan Royals,Prasidh Krishna,2.0,2,21,10.5
+280,2020,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,4,30,7.5
+280,2020,Sunrisers Hyderabad,T Natarajan,3.0,2,30,10.0
+280,2020,Sunrisers Hyderabad,Rashid Khan,4.0,5,18,4.5
+281,2021,Chennai Super Kings,Deepak Chahar,3.0,2,25,8.33
+281,2021,Chennai Super Kings,Ravindra Jadeja,3.0,3,19,6.33
+281,2021,Chennai Super Kings,Dwayne Bravo,4.0,5,34,8.5
+281,2021,Royal Challengers Bangalore,Mohammed Siraj,4.0,4,31,7.75
+281,2021,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,5,32,8.0
+281,2021,Royal Challengers Bangalore,Harshal Patel,3.0,4,25,8.33
+282,2021,Rajasthan Royals,Trent Boult,4.0,5,28,7.0
+282,2021,Rajasthan Royals,Yuzvendra Chahal,3.0,3,25,8.33
+282,2021,Rajasthan Royals,Prasidh Krishna,4.0,2,36,9.0
+282,2021,Kolkata Knight Riders,Sunil Narine,2.0,2,12,6.0
+282,2021,Kolkata Knight Riders,Pat Cummins,2.0,2,17,8.5
+282,2021,Kolkata Knight Riders,Varun Chakravarthy,4.0,4,32,8.0
+283,2021,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,4,26,6.5
+283,2021,Sunrisers Hyderabad,T Natarajan,2.0,2,19,9.5
+283,2021,Sunrisers Hyderabad,Rashid Khan,4.0,6,25,6.25
+283,2021,Royal Challengers Bangalore,Mohammed Siraj,4.0,5,32,8.0
+283,2021,Royal Challengers Bangalore,Yuzvendra Chahal,3.0,2,20,6.67
+283,2021,Royal Challengers Bangalore,Harshal Patel,3.0,5,29,9.67
+284,2021,Mumbai Indians,Jasprit Bumrah,2.0,3,10,5.0
+284,2021,Mumbai Indians,Trent Boult,3.0,4,27,9.0
+284,2021,Mumbai Indians,Krunal Pandya,3.0,2,31,10.33
+284,2021,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,3,30,7.5
+284,2021,Sunrisers Hyderabad,T Natarajan,3.0,3,24,8.0
+284,2021,Sunrisers Hyderabad,Rashid Khan,4.0,4,24,6.0
+285,2021,Mumbai Indians,Jasprit Bumrah,2.0,3,12,6.0
+285,2021,Mumbai Indians,Trent Boult,4.0,6,29,7.25
+285,2021,Mumbai Indians,Krunal Pandya,2.0,1,24,12.0
+285,2021,Kolkata Knight Riders,Sunil Narine,4.0,5,24,6.0
+285,2021,Kolkata Knight Riders,Pat Cummins,3.0,3,25,8.33
+285,2021,Kolkata Knight Riders,Varun Chakravarthy,2.0,2,13,6.5
+286,2021,Kolkata Knight Riders,Sunil Narine,4.0,6,27,6.75
+286,2021,Kolkata Knight Riders,Pat Cummins,4.0,4,34,8.5
+286,2021,Kolkata Knight Riders,Varun Chakravarthy,3.0,4,16,5.33
+286,2021,Mumbai Indians,Jasprit Bumrah,4.0,4,23,5.75
+286,2021,Mumbai Indians,Trent Boult,4.0,5,36,9.0
+286,2021,Mumbai Indians,Krunal Pandya,3.0,1,29,9.67
+287,2021,Sunrisers Hyderabad,Bhuvneshwar Kumar,3.0,3,20,6.67
+287,2021,Sunrisers Hyderabad,T Natarajan,4.0,4,31,7.75
+287,2021,Sunrisers Hyderabad,Rashid Khan,3.0,3,17,5.67
+287,2021,Delhi Capitals,Kagiso Rabada,2.0,3,16,8.0
+287,2021,Delhi Capitals,Axar Patel,3.0,1,18,6.0
+287,2021,Delhi Capitals,Anrich Nortje,4.0,3,35,8.75
+288,2021,Punjab Kings,Mohammed Shami,3.0,4,21,7.0
+288,2021,Punjab Kings,Arshdeep Singh,3.0,3,20,6.67
+288,2021,Punjab Kings,Rahul Chahar,4.0,3,34,8.5
+288,2021,Delhi Capitals,Kagiso Rabada,4.0,6,33,8.25
+288,2021,Delhi Capitals,Axar Patel,2.0,2,16,8.0
+288,2021,Delhi Capitals,Anrich Nortje,4.0,4,33,8.25
+289,2021,Delhi Capitals,Kagiso Rabada,4.0,5,37,9.25
+289,2021,Delhi Capitals,Axar Patel,2.0,2,18,9.0
+289,2021,Delhi Capitals,Anrich Nortje,4.0,4,36,9.0
+289,2021,Punjab Kings,Mohammed Shami,4.0,5,38,9.5
+289,2021,Punjab Kings,Arshdeep Singh,3.0,2,26,8.67
+289,2021,Punjab Kings,Rahul Chahar,2.0,2,13,6.5
+290,2021,Rajasthan Royals,Trent Boult,2.0,2,17,8.5
+290,2021,Rajasthan Royals,Yuzvendra Chahal,4.0,4,33,8.25
+290,2021,Rajasthan Royals,Prasidh Krishna,4.0,3,40,10.0
+290,2021,Kolkata Knight Riders,Sunil Narine,4.0,3,23,5.75
+290,2021,Kolkata Knight Riders,Pat Cummins,4.0,4,33,8.25
+290,2021,Kolkata Knight Riders,Varun Chakravarthy,2.0,3,17,8.5
+291,2021,Chennai Super Kings,Deepak Chahar,4.0,4,35,8.75
+291,2021,Chennai Super Kings,Ravindra Jadeja,4.0,3,29,7.25
+291,2021,Chennai Super Kings,Dwayne Bravo,2.0,2,15,7.5
+291,2021,Punjab Kings,Mohammed Shami,4.0,3,35,8.75
+291,2021,Punjab Kings,Arshdeep Singh,4.0,3,32,8.0
+291,2021,Punjab Kings,Rahul Chahar,4.0,3,27,6.75
+292,2021,Royal Challengers Bangalore,Mohammed Siraj,4.0,4,33,8.25
+292,2021,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,4,21,5.25
+292,2021,Royal Challengers Bangalore,Harshal Patel,2.0,2,18,9.0
+292,2021,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,4,27,6.75
+292,2021,Sunrisers Hyderabad,T Natarajan,4.0,6,32,8.0
+292,2021,Sunrisers Hyderabad,Rashid Khan,4.0,2,23,5.75
+293,2021,Royal Challengers Bangalore,Mohammed Siraj,2.0,2,14,7.0
+293,2021,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,5,30,7.5
+293,2021,Royal Challengers Bangalore,Harshal Patel,4.0,5,34,8.5
+293,2021,Sunrisers Hyderabad,Bhuvneshwar Kumar,2.0,2,13,6.5
+293,2021,Sunrisers Hyderabad,T Natarajan,2.0,2,14,7.0
+293,2021,Sunrisers Hyderabad,Rashid Khan,4.0,4,21,5.25
+294,2021,Mumbai Indians,Jasprit Bumrah,3.0,4,26,8.67
+294,2021,Mumbai Indians,Trent Boult,4.0,3,34,8.5
+294,2021,Mumbai Indians,Krunal Pandya,4.0,4,35,8.75
+294,2021,Chennai Super Kings,Deepak Chahar,4.0,3,30,7.5
+294,2021,Chennai Super Kings,Ravindra Jadeja,4.0,2,30,7.5
+294,2021,Chennai Super Kings,Dwayne Bravo,4.0,4,31,7.75
+295,2021,Mumbai Indians,Jasprit Bumrah,4.0,6,33,8.25
+295,2021,Mumbai Indians,Trent Boult,4.0,3,32,8.0
+295,2021,Mumbai Indians,Krunal Pandya,2.0,2,13,6.5
+295,2021,Delhi Capitals,Kagiso Rabada,3.0,3,18,6.0
+295,2021,Delhi Capitals,Axar Patel,4.0,5,31,7.75
+295,2021,Delhi Capitals,Anrich Nortje,4.0,4,33,8.25
+296,2021,Chennai Super Kings,Deepak Chahar,2.0,1,15,7.5
+296,2021,Chennai Super Kings,Ravindra Jadeja,4.0,5,23,5.75
+296,2021,Chennai Super Kings,Dwayne Bravo,3.0,3,22,7.33
+296,2021,Mumbai Indians,Jasprit Bumrah,4.0,5,28,7.0
+296,2021,Mumbai Indians,Trent Boult,4.0,5,37,9.25
+296,2021,Mumbai Indians,Krunal Pandya,2.0,1,16,8.0
+297,2021,Punjab Kings,Mohammed Shami,4.0,5,28,7.0
+297,2021,Punjab Kings,Arshdeep Singh,4.0,3,33,8.25
+297,2021,Punjab Kings,Rahul Chahar,4.0,5,35,8.75
+297,2021,Mumbai Indians,Jasprit Bumrah,3.0,4,26,8.67
+297,2021,Mumbai Indians,Trent Boult,4.0,3,34,8.5
+297,2021,Mumbai Indians,Krunal Pandya,2.0,0,12,6.0
+298,2021,Chennai Super Kings,Deepak Chahar,4.0,3,35,8.75
+298,2021,Chennai Super Kings,Ravindra Jadeja,3.0,1,16,5.33
+298,2021,Chennai Super Kings,Dwayne Bravo,3.0,2,31,10.33
+298,2021,Punjab Kings,Mohammed Shami,4.0,4,32,8.0
+298,2021,Punjab Kings,Arshdeep Singh,3.0,4,27,9.0
+298,2021,Punjab Kings,Rahul Chahar,4.0,4,24,6.0
+299,2021,Royal Challengers Bangalore,Mohammed Siraj,4.0,4,35,8.75
+299,2021,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,5,31,7.75
+299,2021,Royal Challengers Bangalore,Harshal Patel,4.0,6,37,9.25
+299,2021,Chennai Super Kings,Deepak Chahar,4.0,5,36,9.0
+299,2021,Chennai Super Kings,Ravindra Jadeja,4.0,4,33,8.25
+299,2021,Chennai Super Kings,Dwayne Bravo,3.0,3,25,8.33
+300,2021,Rajasthan Royals,Trent Boult,4.0,4,32,8.0
+300,2021,Rajasthan Royals,Yuzvendra Chahal,2.0,2,10,5.0
+300,2021,Rajasthan Royals,Prasidh Krishna,4.0,2,32,8.0
+300,2021,Mumbai Indians,Jasprit Bumrah,4.0,4,35,8.75
+300,2021,Mumbai Indians,Trent Boult,4.0,4,32,8.0
+300,2021,Mumbai Indians,Krunal Pandya,4.0,3,37,9.25
+301,2021,Chennai Super Kings,Deepak Chahar,3.0,3,24,8.0
+301,2021,Chennai Super Kings,Ravindra Jadeja,4.0,6,31,7.75
+301,2021,Chennai Super Kings,Dwayne Bravo,3.0,1,27,9.0
+301,2021,Kolkata Knight Riders,Sunil Narine,4.0,4,30,7.5
+301,2021,Kolkata Knight Riders,Pat Cummins,4.0,4,35,8.75
+301,2021,Kolkata Knight Riders,Varun Chakravarthy,2.0,2,10,5.0
+302,2021,Chennai Super Kings,Deepak Chahar,3.0,3,23,7.67
+302,2021,Chennai Super Kings,Ravindra Jadeja,2.0,2,23,11.5
+302,2021,Chennai Super Kings,Dwayne Bravo,4.0,4,30,7.5
+302,2021,Punjab Kings,Mohammed Shami,2.0,2,16,8.0
+302,2021,Punjab Kings,Arshdeep Singh,4.0,4,37,9.25
+302,2021,Punjab Kings,Rahul Chahar,4.0,4,28,7.0
+303,2021,Sunrisers Hyderabad,Bhuvneshwar Kumar,2.0,1,6,3.0
+303,2021,Sunrisers Hyderabad,T Natarajan,3.0,2,44,14.67
+303,2021,Sunrisers Hyderabad,Rashid Khan,4.0,5,22,5.5
+303,2021,Kolkata Knight Riders,Sunil Narine,4.0,2,27,6.75
+303,2021,Kolkata Knight Riders,Pat Cummins,3.0,3,27,9.0
+303,2021,Kolkata Knight Riders,Varun Chakravarthy,4.0,5,25,6.25
+304,2021,Chennai Super Kings,Deepak Chahar,4.0,3,31,7.75
+304,2021,Chennai Super Kings,Ravindra Jadeja,4.0,3,25,6.25
+304,2021,Chennai Super Kings,Dwayne Bravo,4.0,3,41,10.25
+304,2021,Rajasthan Royals,Trent Boult,4.0,3,31,7.75
+304,2021,Rajasthan Royals,Yuzvendra Chahal,2.0,1,15,7.5
+304,2021,Rajasthan Royals,Prasidh Krishna,4.0,5,40,10.0
+305,2021,Mumbai Indians,Jasprit Bumrah,4.0,3,27,6.75
+305,2021,Mumbai Indians,Trent Boult,4.0,4,27,6.75
+305,2021,Mumbai Indians,Krunal Pandya,4.0,4,31,7.75
+305,2021,Punjab Kings,Mohammed Shami,4.0,3,36,9.0
+305,2021,Punjab Kings,Arshdeep Singh,4.0,2,35,8.75
+305,2021,Punjab Kings,Rahul Chahar,3.0,2,26,8.67
+306,2021,Kolkata Knight Riders,Sunil Narine,3.0,3,22,7.33
+306,2021,Kolkata Knight Riders,Pat Cummins,4.0,3,36,9.0
+306,2021,Kolkata Knight Riders,Varun Chakravarthy,4.0,5,28,7.0
+306,2021,Delhi Capitals,Kagiso Rabada,2.0,0,16,8.0
+306,2021,Delhi Capitals,Axar Patel,4.0,3,25,6.25
+306,2021,Delhi Capitals,Anrich Nortje,4.0,4,40,10.0
+307,2021,Kolkata Knight Riders,Sunil Narine,4.0,4,21,5.25
+307,2021,Kolkata Knight Riders,Pat Cummins,4.0,4,31,7.75
+307,2021,Kolkata Knight Riders,Varun Chakravarthy,3.0,3,21,7.0
+307,2021,Mumbai Indians,Jasprit Bumrah,2.0,1,12,6.0
+307,2021,Mumbai Indians,Trent Boult,4.0,4,35,8.75
+307,2021,Mumbai Indians,Krunal Pandya,4.0,3,32,8.0
+308,2021,Delhi Capitals,Kagiso Rabada,4.0,6,44,11.0
+308,2021,Delhi Capitals,Axar Patel,4.0,3,34,8.5
+308,2021,Delhi Capitals,Anrich Nortje,2.0,2,14,7.0
+308,2021,Chennai Super Kings,Deepak Chahar,4.0,4,31,7.75
+308,2021,Chennai Super Kings,Ravindra Jadeja,3.0,2,23,7.67
+308,2021,Chennai Super Kings,Dwayne Bravo,4.0,5,41,10.25
+309,2021,Punjab Kings,Mohammed Shami,3.0,2,24,8.0
+309,2021,Punjab Kings,Arshdeep Singh,4.0,4,33,8.25
+309,2021,Punjab Kings,Rahul Chahar,4.0,4,32,8.0
+309,2021,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,3,28,7.0
+309,2021,Sunrisers Hyderabad,T Natarajan,4.0,2,42,10.5
+309,2021,Sunrisers Hyderabad,Rashid Khan,3.0,4,15,5.0
+310,2021,Mumbai Indians,Jasprit Bumrah,4.0,4,35,8.75
+310,2021,Mumbai Indians,Trent Boult,3.0,2,21,7.0
+310,2021,Mumbai Indians,Krunal Pandya,4.0,2,35,8.75
+310,2021,Chennai Super Kings,Deepak Chahar,2.0,2,15,7.5
+310,2021,Chennai Super Kings,Ravindra Jadeja,4.0,3,36,9.0
+310,2021,Chennai Super Kings,Dwayne Bravo,4.0,4,38,9.5
+311,2021,Chennai Super Kings,Deepak Chahar,3.0,3,16,5.33
+311,2021,Chennai Super Kings,Ravindra Jadeja,4.0,3,31,7.75
+311,2021,Chennai Super Kings,Dwayne Bravo,3.0,3,24,8.0
+311,2021,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,3,25,6.25
+311,2021,Sunrisers Hyderabad,T Natarajan,4.0,3,32,8.0
+311,2021,Sunrisers Hyderabad,Rashid Khan,4.0,5,31,7.75
+312,2021,Royal Challengers Bangalore,Mohammed Siraj,3.0,2,18,6.0
+312,2021,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,4,20,5.0
+312,2021,Royal Challengers Bangalore,Harshal Patel,3.0,4,28,9.33
+312,2021,Punjab Kings,Mohammed Shami,4.0,4,31,7.75
+312,2021,Punjab Kings,Arshdeep Singh,4.0,3,28,7.0
+312,2021,Punjab Kings,Rahul Chahar,4.0,3,31,7.75
+313,2021,Mumbai Indians,Jasprit Bumrah,4.0,4,26,6.5
+313,2021,Mumbai Indians,Trent Boult,3.0,3,25,8.33
+313,2021,Mumbai Indians,Krunal Pandya,2.0,0,19,9.5
+313,2021,Chennai Super Kings,Deepak Chahar,4.0,4,27,6.75
+313,2021,Chennai Super Kings,Ravindra Jadeja,4.0,3,30,7.5
+313,2021,Chennai Super Kings,Dwayne Bravo,4.0,2,38,9.5
+314,2021,Kolkata Knight Riders,Sunil Narine,2.0,1,12,6.0
+314,2021,Kolkata Knight Riders,Pat Cummins,4.0,3,34,8.5
+314,2021,Kolkata Knight Riders,Varun Chakravarthy,4.0,3,32,8.0
+314,2021,Royal Challengers Bangalore,Mohammed Siraj,3.0,2,27,9.0
+314,2021,Royal Challengers Bangalore,Yuzvendra Chahal,2.0,2,16,8.0
+314,2021,Royal Challengers Bangalore,Harshal Patel,4.0,5,38,9.5
+315,2021,Delhi Capitals,Kagiso Rabada,4.0,4,31,7.75
+315,2021,Delhi Capitals,Axar Patel,4.0,3,28,7.0
+315,2021,Delhi Capitals,Anrich Nortje,4.0,4,34,8.5
+315,2021,Royal Challengers Bangalore,Mohammed Siraj,4.0,3,35,8.75
+315,2021,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,4,21,5.25
+315,2021,Royal Challengers Bangalore,Harshal Patel,4.0,6,42,10.5
+316,2021,Delhi Capitals,Kagiso Rabada,3.0,4,23,7.67
+316,2021,Delhi Capitals,Axar Patel,3.0,2,25,8.33
+316,2021,Delhi Capitals,Anrich Nortje,4.0,3,41,10.25
+316,2021,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,4,29,7.25
+316,2021,Sunrisers Hyderabad,T Natarajan,4.0,4,36,9.0
+316,2021,Sunrisers Hyderabad,Rashid Khan,3.0,5,18,6.0
+317,2021,Punjab Kings,Mohammed Shami,4.0,5,31,7.75
+317,2021,Punjab Kings,Arshdeep Singh,4.0,4,37,9.25
+317,2021,Punjab Kings,Rahul Chahar,4.0,3,31,7.75
+317,2021,Mumbai Indians,Jasprit Bumrah,4.0,6,29,7.25
+317,2021,Mumbai Indians,Trent Boult,2.0,0,15,7.5
+317,2021,Mumbai Indians,Krunal Pandya,4.0,3,33,8.25
+318,2021,Kolkata Knight Riders,Sunil Narine,4.0,4,25,6.25
+318,2021,Kolkata Knight Riders,Pat Cummins,4.0,2,35,8.75
+318,2021,Kolkata Knight Riders,Varun Chakravarthy,3.0,4,25,8.33
+318,2021,Sunrisers Hyderabad,Bhuvneshwar Kumar,2.0,3,15,7.5
+318,2021,Sunrisers Hyderabad,T Natarajan,4.0,2,35,8.75
+318,2021,Sunrisers Hyderabad,Rashid Khan,3.0,3,21,7.0
+319,2021,Chennai Super Kings,Deepak Chahar,2.0,1,17,8.5
+319,2021,Chennai Super Kings,Ravindra Jadeja,4.0,3,22,5.5
+319,2021,Chennai Super Kings,Dwayne Bravo,3.0,3,24,8.0
+319,2021,Kolkata Knight Riders,Sunil Narine,4.0,4,27,6.75
+319,2021,Kolkata Knight Riders,Pat Cummins,3.0,3,27,9.0
+319,2021,Kolkata Knight Riders,Varun Chakravarthy,4.0,6,24,6.0
+320,2021,Chennai Super Kings,Deepak Chahar,3.0,3,30,10.0
+320,2021,Chennai Super Kings,Ravindra Jadeja,4.0,3,37,9.25
+320,2021,Chennai Super Kings,Dwayne Bravo,4.0,4,35,8.75
+320,2021,Delhi Capitals,Kagiso Rabada,4.0,3,33,8.25
+320,2021,Delhi Capitals,Axar Patel,2.0,0,11,5.5
+320,2021,Delhi Capitals,Anrich Nortje,4.0,3,35,8.75
+321,2021,Rajasthan Royals,Trent Boult,3.0,2,29,9.67
+321,2021,Rajasthan Royals,Yuzvendra Chahal,4.0,4,27,6.75
+321,2021,Rajasthan Royals,Prasidh Krishna,2.0,2,15,7.5
+321,2021,Punjab Kings,Mohammed Shami,3.0,4,24,8.0
+321,2021,Punjab Kings,Arshdeep Singh,4.0,3,37,9.25
+321,2021,Punjab Kings,Rahul Chahar,3.0,2,27,9.0
+322,2021,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,5,31,7.75
+322,2021,Sunrisers Hyderabad,T Natarajan,4.0,4,36,9.0
+322,2021,Sunrisers Hyderabad,Rashid Khan,2.0,3,20,10.0
+322,2021,Chennai Super Kings,Deepak Chahar,4.0,3,33,8.25
+322,2021,Chennai Super Kings,Ravindra Jadeja,4.0,4,35,8.75
+322,2021,Chennai Super Kings,Dwayne Bravo,4.0,2,39,9.75
+323,2021,Punjab Kings,Mohammed Shami,2.0,1,15,7.5
+323,2021,Punjab Kings,Arshdeep Singh,2.0,2,13,6.5
+323,2021,Punjab Kings,Rahul Chahar,4.0,5,28,7.0
+323,2021,Rajasthan Royals,Trent Boult,4.0,4,33,8.25
+323,2021,Rajasthan Royals,Yuzvendra Chahal,4.0,5,29,7.25
+323,2021,Rajasthan Royals,Prasidh Krishna,4.0,3,38,9.5
+324,2021,Kolkata Knight Riders,Sunil Narine,3.0,3,20,6.67
+324,2021,Kolkata Knight Riders,Pat Cummins,4.0,3,26,6.5
+324,2021,Kolkata Knight Riders,Varun Chakravarthy,2.0,2,9,4.5
+324,2021,Punjab Kings,Mohammed Shami,4.0,4,36,9.0
+324,2021,Punjab Kings,Arshdeep Singh,4.0,5,39,9.75
+324,2021,Punjab Kings,Rahul Chahar,4.0,3,25,6.25
+325,2021,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,4,37,9.25
+325,2021,Sunrisers Hyderabad,T Natarajan,4.0,4,36,9.0
+325,2021,Sunrisers Hyderabad,Rashid Khan,4.0,4,28,7.0
+325,2021,Rajasthan Royals,Trent Boult,4.0,4,32,8.0
+325,2021,Rajasthan Royals,Yuzvendra Chahal,3.0,3,31,10.33
+325,2021,Rajasthan Royals,Prasidh Krishna,4.0,3,35,8.75
+326,2021,Delhi Capitals,Kagiso Rabada,3.0,3,28,9.33
+326,2021,Delhi Capitals,Axar Patel,4.0,3,33,8.25
+326,2021,Delhi Capitals,Anrich Nortje,4.0,3,34,8.5
+326,2021,Royal Challengers Bangalore,Mohammed Siraj,3.0,3,25,8.33
+326,2021,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,5,30,7.5
+326,2021,Royal Challengers Bangalore,Harshal Patel,3.0,6,24,8.0
+327,2021,Delhi Capitals,Kagiso Rabada,2.0,2,8,4.0
+327,2021,Delhi Capitals,Axar Patel,2.0,0,18,9.0
+327,2021,Delhi Capitals,Anrich Nortje,2.0,1,9,4.5
+327,2021,Rajasthan Royals,Trent Boult,4.0,4,36,9.0
+327,2021,Rajasthan Royals,Yuzvendra Chahal,2.0,2,10,5.0
+327,2021,Rajasthan Royals,Prasidh Krishna,4.0,3,35,8.75
+328,2021,Chennai Super Kings,Deepak Chahar,3.0,2,21,7.0
+328,2021,Chennai Super Kings,Ravindra Jadeja,2.0,3,16,8.0
+328,2021,Chennai Super Kings,Dwayne Bravo,2.0,1,19,9.5
+328,2021,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,4,30,7.5
+328,2021,Sunrisers Hyderabad,T Natarajan,3.0,2,29,9.67
+328,2021,Sunrisers Hyderabad,Rashid Khan,2.0,3,11,5.5
+329,2021,Punjab Kings,Mohammed Shami,4.0,4,23,5.75
+329,2021,Punjab Kings,Arshdeep Singh,3.0,2,30,10.0
+329,2021,Punjab Kings,Rahul Chahar,3.0,2,14,4.67
+329,2021,Chennai Super Kings,Deepak Chahar,4.0,4,33,8.25
+329,2021,Chennai Super Kings,Ravindra Jadeja,4.0,2,26,6.5
+329,2021,Chennai Super Kings,Dwayne Bravo,4.0,3,35,8.75
+330,2021,Delhi Capitals,Kagiso Rabada,4.0,5,35,8.75
+330,2021,Delhi Capitals,Axar Patel,4.0,3,31,7.75
+330,2021,Delhi Capitals,Anrich Nortje,4.0,5,38,9.5
+330,2021,Sunrisers Hyderabad,Bhuvneshwar Kumar,2.0,2,18,9.0
+330,2021,Sunrisers Hyderabad,T Natarajan,4.0,2,31,7.75
+330,2021,Sunrisers Hyderabad,Rashid Khan,2.0,3,11,5.5
+331,2021,Rajasthan Royals,Trent Boult,4.0,5,30,7.5
+331,2021,Rajasthan Royals,Yuzvendra Chahal,2.0,2,18,9.0
+331,2021,Rajasthan Royals,Prasidh Krishna,2.0,2,23,11.5
+331,2021,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,4,23,5.75
+331,2021,Sunrisers Hyderabad,T Natarajan,4.0,3,38,9.5
+331,2021,Sunrisers Hyderabad,Rashid Khan,2.0,1,16,8.0
+332,2021,Mumbai Indians,Jasprit Bumrah,2.0,2,20,10.0
+332,2021,Mumbai Indians,Trent Boult,4.0,4,28,7.0
+332,2021,Mumbai Indians,Krunal Pandya,4.0,3,31,7.75
+332,2021,Sunrisers Hyderabad,Bhuvneshwar Kumar,2.0,2,12,6.0
+332,2021,Sunrisers Hyderabad,T Natarajan,4.0,4,35,8.75
+332,2021,Sunrisers Hyderabad,Rashid Khan,4.0,4,32,8.0
+333,2021,Royal Challengers Bangalore,Mohammed Siraj,2.0,1,12,6.0
+333,2021,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,5,33,8.25
+333,2021,Royal Challengers Bangalore,Harshal Patel,4.0,5,29,7.25
+333,2021,Punjab Kings,Mohammed Shami,4.0,4,32,8.0
+333,2021,Punjab Kings,Arshdeep Singh,2.0,2,17,8.5
+333,2021,Punjab Kings,Rahul Chahar,4.0,3,24,6.0
+334,2021,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,4,29,7.25
+334,2021,Sunrisers Hyderabad,T Natarajan,3.0,2,22,7.33
+334,2021,Sunrisers Hyderabad,Rashid Khan,4.0,3,21,5.25
+334,2021,Kolkata Knight Riders,Sunil Narine,2.0,2,15,7.5
+334,2021,Kolkata Knight Riders,Pat Cummins,4.0,4,35,8.75
+334,2021,Kolkata Knight Riders,Varun Chakravarthy,4.0,3,22,5.5
+335,2021,Chennai Super Kings,Deepak Chahar,4.0,2,36,9.0
+335,2021,Chennai Super Kings,Ravindra Jadeja,4.0,2,28,7.0
+335,2021,Chennai Super Kings,Dwayne Bravo,4.0,3,37,9.25
+335,2021,Kolkata Knight Riders,Sunil Narine,4.0,4,25,6.25
+335,2021,Kolkata Knight Riders,Pat Cummins,2.0,1,17,8.5
+335,2021,Kolkata Knight Riders,Varun Chakravarthy,4.0,4,28,7.0
+336,2021,Sunrisers Hyderabad,Bhuvneshwar Kumar,3.0,2,26,8.67
+336,2021,Sunrisers Hyderabad,T Natarajan,4.0,4,34,8.5
+336,2021,Sunrisers Hyderabad,Rashid Khan,4.0,5,29,7.25
+336,2021,Punjab Kings,Mohammed Shami,4.0,3,25,6.25
+336,2021,Punjab Kings,Arshdeep Singh,4.0,3,29,7.25
+336,2021,Punjab Kings,Rahul Chahar,2.0,2,10,5.0
+337,2022,Sunrisers Hyderabad,Bhuvneshwar Kumar,3.0,4,24,8.0
+337,2022,Sunrisers Hyderabad,T Natarajan,4.0,3,34,8.5
+337,2022,Sunrisers Hyderabad,Rashid Khan,4.0,4,25,6.25
+337,2022,Chennai Super Kings,Deepak Chahar,4.0,3,29,7.25
+337,2022,Chennai Super Kings,Ravindra Jadeja,4.0,3,27,6.75
+337,2022,Chennai Super Kings,Dwayne Bravo,4.0,3,34,8.5
+338,2022,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,3,34,8.5
+338,2022,Sunrisers Hyderabad,T Natarajan,2.0,1,19,9.5
+338,2022,Sunrisers Hyderabad,Rashid Khan,2.0,1,16,8.0
+338,2022,Mumbai Indians,Jasprit Bumrah,4.0,4,33,8.25
+338,2022,Mumbai Indians,Trent Boult,3.0,4,32,10.67
+338,2022,Mumbai Indians,Krunal Pandya,4.0,3,34,8.5
+339,2022,Delhi Capitals,Kagiso Rabada,4.0,4,31,7.75
+339,2022,Delhi Capitals,Axar Patel,4.0,4,32,8.0
+339,2022,Delhi Capitals,Anrich Nortje,4.0,5,38,9.5
+339,2022,Rajasthan Royals,Trent Boult,4.0,4,29,7.25
+339,2022,Rajasthan Royals,Yuzvendra Chahal,4.0,5,25,6.25
+339,2022,Rajasthan Royals,Prasidh Krishna,4.0,4,35,8.75
+340,2022,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,4,32,8.0
+340,2022,Sunrisers Hyderabad,T Natarajan,4.0,5,34,8.5
+340,2022,Sunrisers Hyderabad,Rashid Khan,4.0,3,24,6.0
+340,2022,Rajasthan Royals,Trent Boult,3.0,2,25,8.33
+340,2022,Rajasthan Royals,Yuzvendra Chahal,4.0,5,30,7.5
+340,2022,Rajasthan Royals,Prasidh Krishna,3.0,2,21,7.0
+341,2022,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,3,31,7.75
+341,2022,Sunrisers Hyderabad,T Natarajan,4.0,3,36,9.0
+341,2022,Sunrisers Hyderabad,Rashid Khan,4.0,5,21,5.25
+341,2022,Delhi Capitals,Kagiso Rabada,4.0,5,27,6.75
+341,2022,Delhi Capitals,Axar Patel,4.0,4,31,7.75
+341,2022,Delhi Capitals,Anrich Nortje,3.0,3,29,9.67
+342,2022,Chennai Super Kings,Deepak Chahar,4.0,4,30,7.5
+342,2022,Chennai Super Kings,Ravindra Jadeja,2.0,2,18,9.0
+342,2022,Chennai Super Kings,Dwayne Bravo,4.0,4,45,11.25
+342,2022,Kolkata Knight Riders,Sunil Narine,4.0,3,26,6.5
+342,2022,Kolkata Knight Riders,Pat Cummins,4.0,5,37,9.25
+342,2022,Kolkata Knight Riders,Varun Chakravarthy,4.0,3,25,6.25
+343,2022,Royal Challengers Bangalore,Mohammed Siraj,4.0,4,32,8.0
+343,2022,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,4,28,7.0
+343,2022,Royal Challengers Bangalore,Harshal Patel,3.0,4,21,7.0
+343,2022,Kolkata Knight Riders,Sunil Narine,4.0,4,27,6.75
+343,2022,Kolkata Knight Riders,Pat Cummins,4.0,3,32,8.0
+343,2022,Kolkata Knight Riders,Varun Chakravarthy,4.0,2,21,5.25
+344,2022,Chennai Super Kings,Deepak Chahar,2.0,2,17,8.5
+344,2022,Chennai Super Kings,Ravindra Jadeja,4.0,3,31,7.75
+344,2022,Chennai Super Kings,Dwayne Bravo,2.0,0,21,10.5
+344,2022,Kolkata Knight Riders,Sunil Narine,4.0,3,29,7.25
+344,2022,Kolkata Knight Riders,Pat Cummins,3.0,2,26,8.67
+344,2022,Kolkata Knight Riders,Varun Chakravarthy,2.0,2,6,3.0
+345,2022,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,2,26,6.5
+345,2022,Sunrisers Hyderabad,T Natarajan,4.0,4,36,9.0
+345,2022,Sunrisers Hyderabad,Rashid Khan,2.0,3,10,5.0
+345,2022,Kolkata Knight Riders,Sunil Narine,4.0,5,25,6.25
+345,2022,Kolkata Knight Riders,Pat Cummins,2.0,2,15,7.5
+345,2022,Kolkata Knight Riders,Varun Chakravarthy,4.0,4,32,8.0
+346,2022,Kolkata Knight Riders,Sunil Narine,4.0,4,31,7.75
+346,2022,Kolkata Knight Riders,Pat Cummins,4.0,3,36,9.0
+346,2022,Kolkata Knight Riders,Varun Chakravarthy,4.0,4,29,7.25
+346,2022,Rajasthan Royals,Trent Boult,4.0,4,34,8.5
+346,2022,Rajasthan Royals,Yuzvendra Chahal,4.0,4,29,7.25
+346,2022,Rajasthan Royals,Prasidh Krishna,4.0,4,32,8.0
+347,2022,Rajasthan Royals,Trent Boult,4.0,3,32,8.0
+347,2022,Rajasthan Royals,Yuzvendra Chahal,4.0,5,21,5.25
+347,2022,Rajasthan Royals,Prasidh Krishna,4.0,3,36,9.0
+347,2022,Kolkata Knight Riders,Sunil Narine,2.0,2,15,7.5
+347,2022,Kolkata Knight Riders,Pat Cummins,2.0,4,17,8.5
+347,2022,Kolkata Knight Riders,Varun Chakravarthy,4.0,4,21,5.25
+348,2022,Delhi Capitals,Kagiso Rabada,4.0,4,35,8.75
+348,2022,Delhi Capitals,Axar Patel,2.0,3,18,9.0
+348,2022,Delhi Capitals,Anrich Nortje,4.0,2,35,8.75
+348,2022,Rajasthan Royals,Trent Boult,4.0,4,33,8.25
+348,2022,Rajasthan Royals,Yuzvendra Chahal,3.0,4,18,6.0
+348,2022,Rajasthan Royals,Prasidh Krishna,4.0,3,39,9.75
+349,2022,Sunrisers Hyderabad,Bhuvneshwar Kumar,3.0,2,20,6.67
+349,2022,Sunrisers Hyderabad,T Natarajan,4.0,3,39,9.75
+349,2022,Sunrisers Hyderabad,Rashid Khan,4.0,5,28,7.0
+349,2022,Kolkata Knight Riders,Sunil Narine,2.0,1,11,5.5
+349,2022,Kolkata Knight Riders,Pat Cummins,3.0,3,31,10.33
+349,2022,Kolkata Knight Riders,Varun Chakravarthy,3.0,3,19,6.33
+350,2022,Kolkata Knight Riders,Sunil Narine,3.0,3,14,4.67
+350,2022,Kolkata Knight Riders,Pat Cummins,2.0,2,16,8.0
+350,2022,Kolkata Knight Riders,Varun Chakravarthy,4.0,6,27,6.75
+350,2022,Mumbai Indians,Jasprit Bumrah,3.0,3,17,5.67
+350,2022,Mumbai Indians,Trent Boult,4.0,4,33,8.25
+350,2022,Mumbai Indians,Krunal Pandya,2.0,2,22,11.0
+351,2022,Mumbai Indians,Jasprit Bumrah,4.0,4,24,6.0
+351,2022,Mumbai Indians,Trent Boult,4.0,4,38,9.5
+351,2022,Mumbai Indians,Krunal Pandya,3.0,4,24,8.0
+351,2022,Punjab Kings,Mohammed Shami,4.0,5,34,8.5
+351,2022,Punjab Kings,Arshdeep Singh,3.0,3,32,10.67
+351,2022,Punjab Kings,Rahul Chahar,4.0,3,35,8.75
+352,2022,Royal Challengers Bangalore,Mohammed Siraj,3.0,1,23,7.67
+352,2022,Royal Challengers Bangalore,Yuzvendra Chahal,3.0,3,23,7.67
+352,2022,Royal Challengers Bangalore,Harshal Patel,4.0,5,34,8.5
+352,2022,Kolkata Knight Riders,Sunil Narine,2.0,3,14,7.0
+352,2022,Kolkata Knight Riders,Pat Cummins,3.0,3,20,6.67
+352,2022,Kolkata Knight Riders,Varun Chakravarthy,2.0,2,17,8.5
+353,2022,Rajasthan Royals,Trent Boult,2.0,2,16,8.0
+353,2022,Rajasthan Royals,Yuzvendra Chahal,3.0,3,27,9.0
+353,2022,Rajasthan Royals,Prasidh Krishna,4.0,3,39,9.75
+353,2022,Royal Challengers Bangalore,Mohammed Siraj,4.0,2,23,5.75
+353,2022,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,3,32,8.0
+353,2022,Royal Challengers Bangalore,Harshal Patel,3.0,3,25,8.33
+354,2022,Mumbai Indians,Jasprit Bumrah,4.0,5,31,7.75
+354,2022,Mumbai Indians,Trent Boult,3.0,3,31,10.33
+354,2022,Mumbai Indians,Krunal Pandya,4.0,3,36,9.0
+354,2022,Sunrisers Hyderabad,Bhuvneshwar Kumar,3.0,2,19,6.33
+354,2022,Sunrisers Hyderabad,T Natarajan,2.0,1,20,10.0
+354,2022,Sunrisers Hyderabad,Rashid Khan,2.0,2,14,7.0
+355,2022,Mumbai Indians,Jasprit Bumrah,4.0,5,21,5.25
+355,2022,Mumbai Indians,Trent Boult,4.0,4,33,8.25
+355,2022,Mumbai Indians,Krunal Pandya,2.0,1,19,9.5
+355,2022,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,6,30,7.5
+355,2022,Sunrisers Hyderabad,T Natarajan,2.0,1,17,8.5
+355,2022,Sunrisers Hyderabad,Rashid Khan,2.0,2,11,5.5
+356,2022,Punjab Kings,Mohammed Shami,3.0,2,32,10.67
+356,2022,Punjab Kings,Arshdeep Singh,4.0,3,35,8.75
+356,2022,Punjab Kings,Rahul Chahar,2.0,1,17,8.5
+356,2022,Chennai Super Kings,Deepak Chahar,4.0,5,31,7.75
+356,2022,Chennai Super Kings,Ravindra Jadeja,4.0,3,35,8.75
+356,2022,Chennai Super Kings,Dwayne Bravo,2.0,0,20,10.0
+357,2022,Punjab Kings,Mohammed Shami,4.0,5,30,7.5
+357,2022,Punjab Kings,Arshdeep Singh,4.0,4,29,7.25
+357,2022,Punjab Kings,Rahul Chahar,4.0,5,32,8.0
+357,2022,Rajasthan Royals,Trent Boult,4.0,4,28,7.0
+357,2022,Rajasthan Royals,Yuzvendra Chahal,4.0,5,25,6.25
+357,2022,Rajasthan Royals,Prasidh Krishna,4.0,2,28,7.0
+358,2022,Royal Challengers Bangalore,Mohammed Siraj,3.0,2,23,7.67
+358,2022,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,4,35,8.75
+358,2022,Royal Challengers Bangalore,Harshal Patel,3.0,4,30,10.0
+358,2022,Mumbai Indians,Jasprit Bumrah,4.0,4,36,9.0
+358,2022,Mumbai Indians,Trent Boult,4.0,4,39,9.75
+358,2022,Mumbai Indians,Krunal Pandya,4.0,1,28,7.0
+359,2022,Kolkata Knight Riders,Sunil Narine,3.0,2,19,6.33
+359,2022,Kolkata Knight Riders,Pat Cummins,4.0,4,39,9.75
+359,2022,Kolkata Knight Riders,Varun Chakravarthy,3.0,2,22,7.33
+359,2022,Royal Challengers Bangalore,Mohammed Siraj,4.0,3,36,9.0
+359,2022,Royal Challengers Bangalore,Yuzvendra Chahal,3.0,3,20,6.67
+359,2022,Royal Challengers Bangalore,Harshal Patel,3.0,4,21,7.0
+360,2022,Rajasthan Royals,Trent Boult,4.0,5,30,7.5
+360,2022,Rajasthan Royals,Yuzvendra Chahal,4.0,6,24,6.0
+360,2022,Rajasthan Royals,Prasidh Krishna,4.0,4,32,8.0
+360,2022,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,4,25,6.25
+360,2022,Sunrisers Hyderabad,T Natarajan,4.0,3,35,8.75
+360,2022,Sunrisers Hyderabad,Rashid Khan,4.0,4,22,5.5
+361,2022,Royal Challengers Bangalore,Mohammed Siraj,4.0,5,29,7.25
+361,2022,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,3,26,6.5
+361,2022,Royal Challengers Bangalore,Harshal Patel,4.0,7,31,7.75
+361,2022,Delhi Capitals,Kagiso Rabada,2.0,1,19,9.5
+361,2022,Delhi Capitals,Axar Patel,4.0,3,26,6.5
+361,2022,Delhi Capitals,Anrich Nortje,4.0,4,34,8.5
+362,2022,Punjab Kings,Mohammed Shami,4.0,3,30,7.5
+362,2022,Punjab Kings,Arshdeep Singh,3.0,2,29,9.67
+362,2022,Punjab Kings,Rahul Chahar,4.0,3,24,6.0
+362,2022,Sunrisers Hyderabad,Bhuvneshwar Kumar,3.0,1,25,8.33
+362,2022,Sunrisers Hyderabad,T Natarajan,2.0,2,24,12.0
+362,2022,Sunrisers Hyderabad,Rashid Khan,4.0,3,23,5.75
+363,2022,Chennai Super Kings,Deepak Chahar,3.0,2,20,6.67
+363,2022,Chennai Super Kings,Ravindra Jadeja,4.0,3,30,7.5
+363,2022,Chennai Super Kings,Dwayne Bravo,2.0,2,17,8.5
+363,2022,Punjab Kings,Mohammed Shami,4.0,5,29,7.25
+363,2022,Punjab Kings,Arshdeep Singh,2.0,2,19,9.5
+363,2022,Punjab Kings,Rahul Chahar,3.0,2,17,5.67
+364,2022,Kolkata Knight Riders,Sunil Narine,4.0,6,33,8.25
+364,2022,Kolkata Knight Riders,Pat Cummins,2.0,1,17,8.5
+364,2022,Kolkata Knight Riders,Varun Chakravarthy,2.0,2,17,8.5
+364,2022,Delhi Capitals,Kagiso Rabada,4.0,5,31,7.75
+364,2022,Delhi Capitals,Axar Patel,4.0,4,39,9.75
+364,2022,Delhi Capitals,Anrich Nortje,2.0,2,18,9.0
+365,2022,Mumbai Indians,Jasprit Bumrah,4.0,6,31,7.75
+365,2022,Mumbai Indians,Trent Boult,4.0,4,32,8.0
+365,2022,Mumbai Indians,Krunal Pandya,4.0,3,32,8.0
+365,2022,Chennai Super Kings,Deepak Chahar,3.0,2,25,8.33
+365,2022,Chennai Super Kings,Ravindra Jadeja,3.0,3,22,7.33
+365,2022,Chennai Super Kings,Dwayne Bravo,2.0,3,18,9.0
+366,2022,Mumbai Indians,Jasprit Bumrah,2.0,2,9,4.5
+366,2022,Mumbai Indians,Trent Boult,4.0,4,38,9.5
+366,2022,Mumbai Indians,Krunal Pandya,4.0,2,33,8.25
+366,2022,Rajasthan Royals,Trent Boult,4.0,6,30,7.5
+366,2022,Rajasthan Royals,Yuzvendra Chahal,4.0,4,28,7.0
+366,2022,Rajasthan Royals,Prasidh Krishna,4.0,2,37,9.25
+367,2022,Punjab Kings,Mohammed Shami,2.0,1,19,9.5
+367,2022,Punjab Kings,Arshdeep Singh,3.0,3,29,9.67
+367,2022,Punjab Kings,Rahul Chahar,4.0,3,31,7.75
+367,2022,Delhi Capitals,Kagiso Rabada,4.0,5,25,6.25
+367,2022,Delhi Capitals,Axar Patel,2.0,2,16,8.0
+367,2022,Delhi Capitals,Anrich Nortje,4.0,4,35,8.75
+368,2022,Kolkata Knight Riders,Sunil Narine,4.0,5,24,6.0
+368,2022,Kolkata Knight Riders,Pat Cummins,4.0,3,34,8.5
+368,2022,Kolkata Knight Riders,Varun Chakravarthy,4.0,5,31,7.75
+368,2022,Punjab Kings,Mohammed Shami,4.0,4,26,6.5
+368,2022,Punjab Kings,Arshdeep Singh,4.0,4,31,7.75
+368,2022,Punjab Kings,Rahul Chahar,3.0,3,19,6.33
+369,2022,Chennai Super Kings,Deepak Chahar,3.0,3,31,10.33
+369,2022,Chennai Super Kings,Ravindra Jadeja,3.0,2,27,9.0
+369,2022,Chennai Super Kings,Dwayne Bravo,2.0,2,16,8.0
+369,2022,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,3,34,8.5
+369,2022,Sunrisers Hyderabad,T Natarajan,4.0,4,37,9.25
+369,2022,Sunrisers Hyderabad,Rashid Khan,3.0,3,22,7.33
+370,2022,Rajasthan Royals,Trent Boult,2.0,3,13,6.5
+370,2022,Rajasthan Royals,Yuzvendra Chahal,4.0,6,26,6.5
+370,2022,Rajasthan Royals,Prasidh Krishna,4.0,4,40,10.0
+370,2022,Sunrisers Hyderabad,Bhuvneshwar Kumar,3.0,4,25,8.33
+370,2022,Sunrisers Hyderabad,T Natarajan,4.0,4,33,8.25
+370,2022,Sunrisers Hyderabad,Rashid Khan,4.0,5,23,5.75
+371,2022,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,4,23,5.75
+371,2022,Sunrisers Hyderabad,T Natarajan,2.0,2,15,7.5
+371,2022,Sunrisers Hyderabad,Rashid Khan,3.0,3,11,3.67
+371,2022,Punjab Kings,Mohammed Shami,2.0,2,10,5.0
+371,2022,Punjab Kings,Arshdeep Singh,4.0,4,36,9.0
+371,2022,Punjab Kings,Rahul Chahar,4.0,3,31,7.75
+372,2022,Sunrisers Hyderabad,Bhuvneshwar Kumar,3.0,3,17,5.67
+372,2022,Sunrisers Hyderabad,T Natarajan,2.0,2,17,8.5
+372,2022,Sunrisers Hyderabad,Rashid Khan,2.0,3,12,6.0
+372,2022,Kolkata Knight Riders,Sunil Narine,2.0,2,18,9.0
+372,2022,Kolkata Knight Riders,Pat Cummins,2.0,1,16,8.0
+372,2022,Kolkata Knight Riders,Varun Chakravarthy,2.0,1,8,4.0
+373,2022,Kolkata Knight Riders,Sunil Narine,4.0,4,27,6.75
+373,2022,Kolkata Knight Riders,Pat Cummins,4.0,4,29,7.25
+373,2022,Kolkata Knight Riders,Varun Chakravarthy,4.0,4,27,6.75
+373,2022,Delhi Capitals,Kagiso Rabada,3.0,2,24,8.0
+373,2022,Delhi Capitals,Axar Patel,4.0,4,33,8.25
+373,2022,Delhi Capitals,Anrich Nortje,3.0,3,24,8.0
+374,2022,Kolkata Knight Riders,Sunil Narine,4.0,3,32,8.0
+374,2022,Kolkata Knight Riders,Pat Cummins,4.0,4,37,9.25
+374,2022,Kolkata Knight Riders,Varun Chakravarthy,4.0,3,31,7.75
+374,2022,Royal Challengers Bangalore,Mohammed Siraj,4.0,4,28,7.0
+374,2022,Royal Challengers Bangalore,Yuzvendra Chahal,2.0,1,12,6.0
+374,2022,Royal Challengers Bangalore,Harshal Patel,3.0,3,23,7.67
+375,2022,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,5,32,8.0
+375,2022,Sunrisers Hyderabad,T Natarajan,4.0,4,28,7.0
+375,2022,Sunrisers Hyderabad,Rashid Khan,2.0,2,11,5.5
+375,2022,Royal Challengers Bangalore,Mohammed Siraj,4.0,5,40,10.0
+375,2022,Royal Challengers Bangalore,Yuzvendra Chahal,3.0,4,29,9.67
+375,2022,Royal Challengers Bangalore,Harshal Patel,2.0,2,12,6.0
+376,2022,Royal Challengers Bangalore,Mohammed Siraj,2.0,3,17,8.5
+376,2022,Royal Challengers Bangalore,Yuzvendra Chahal,2.0,2,20,10.0
+376,2022,Royal Challengers Bangalore,Harshal Patel,3.0,4,28,9.33
+376,2022,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,5,32,8.0
+376,2022,Sunrisers Hyderabad,T Natarajan,4.0,3,32,8.0
+376,2022,Sunrisers Hyderabad,Rashid Khan,4.0,5,25,6.25
+377,2022,Punjab Kings,Mohammed Shami,4.0,4,30,7.5
+377,2022,Punjab Kings,Arshdeep Singh,4.0,4,35,8.75
+377,2022,Punjab Kings,Rahul Chahar,4.0,3,26,6.5
+377,2022,Rajasthan Royals,Trent Boult,4.0,5,28,7.0
+377,2022,Rajasthan Royals,Yuzvendra Chahal,3.0,5,23,7.67
+377,2022,Rajasthan Royals,Prasidh Krishna,4.0,2,33,8.25
+378,2022,Delhi Capitals,Kagiso Rabada,4.0,5,33,8.25
+378,2022,Delhi Capitals,Axar Patel,4.0,3,34,8.5
+378,2022,Delhi Capitals,Anrich Nortje,4.0,3,29,7.25
+378,2022,Royal Challengers Bangalore,Mohammed Siraj,4.0,4,29,7.25
+378,2022,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,5,26,6.5
+378,2022,Royal Challengers Bangalore,Harshal Patel,4.0,4,34,8.5
+379,2022,Chennai Super Kings,Deepak Chahar,3.0,3,28,9.33
+379,2022,Chennai Super Kings,Ravindra Jadeja,4.0,4,30,7.5
+379,2022,Chennai Super Kings,Dwayne Bravo,4.0,4,33,8.25
+379,2022,Punjab Kings,Mohammed Shami,4.0,4,31,7.75
+379,2022,Punjab Kings,Arshdeep Singh,3.0,4,20,6.67
+379,2022,Punjab Kings,Rahul Chahar,4.0,3,29,7.25
+380,2022,Sunrisers Hyderabad,Bhuvneshwar Kumar,3.0,3,22,7.33
+380,2022,Sunrisers Hyderabad,T Natarajan,4.0,4,41,10.25
+380,2022,Sunrisers Hyderabad,Rashid Khan,4.0,4,26,6.5
+380,2022,Mumbai Indians,Jasprit Bumrah,4.0,5,35,8.75
+380,2022,Mumbai Indians,Trent Boult,4.0,5,31,7.75
+380,2022,Mumbai Indians,Krunal Pandya,4.0,3,36,9.0
+381,2022,Royal Challengers Bangalore,Mohammed Siraj,4.0,4,30,7.5
+381,2022,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,4,32,8.0
+381,2022,Royal Challengers Bangalore,Harshal Patel,2.0,2,26,13.0
+381,2022,Punjab Kings,Mohammed Shami,3.0,4,22,7.33
+381,2022,Punjab Kings,Arshdeep Singh,4.0,4,34,8.5
+381,2022,Punjab Kings,Rahul Chahar,3.0,2,24,8.0
+382,2022,Rajasthan Royals,Trent Boult,4.0,4,28,7.0
+382,2022,Rajasthan Royals,Yuzvendra Chahal,4.0,5,25,6.25
+382,2022,Rajasthan Royals,Prasidh Krishna,4.0,3,38,9.5
+382,2022,Delhi Capitals,Kagiso Rabada,4.0,5,34,8.5
+382,2022,Delhi Capitals,Axar Patel,4.0,4,25,6.25
+382,2022,Delhi Capitals,Anrich Nortje,4.0,3,31,7.75
+383,2022,Chennai Super Kings,Deepak Chahar,4.0,5,30,7.5
+383,2022,Chennai Super Kings,Ravindra Jadeja,3.0,3,18,6.0
+383,2022,Chennai Super Kings,Dwayne Bravo,3.0,2,27,9.0
+383,2022,Rajasthan Royals,Trent Boult,3.0,3,28,9.33
+383,2022,Rajasthan Royals,Yuzvendra Chahal,4.0,6,30,7.5
+383,2022,Rajasthan Royals,Prasidh Krishna,4.0,3,38,9.5
+384,2022,Punjab Kings,Mohammed Shami,4.0,4,44,11.0
+384,2022,Punjab Kings,Arshdeep Singh,4.0,4,39,9.75
+384,2022,Punjab Kings,Rahul Chahar,4.0,2,28,7.0
+384,2022,Sunrisers Hyderabad,Bhuvneshwar Kumar,2.0,3,13,6.5
+384,2022,Sunrisers Hyderabad,T Natarajan,2.0,2,12,6.0
+384,2022,Sunrisers Hyderabad,Rashid Khan,4.0,4,28,7.0
+385,2022,Chennai Super Kings,Deepak Chahar,4.0,2,36,9.0
+385,2022,Chennai Super Kings,Ravindra Jadeja,4.0,2,24,6.0
+385,2022,Chennai Super Kings,Dwayne Bravo,3.0,3,25,8.33
+385,2022,Delhi Capitals,Kagiso Rabada,4.0,4,30,7.5
+385,2022,Delhi Capitals,Axar Patel,2.0,1,18,9.0
+385,2022,Delhi Capitals,Anrich Nortje,4.0,4,39,9.75
+386,2022,Delhi Capitals,Kagiso Rabada,4.0,4,29,7.25
+386,2022,Delhi Capitals,Axar Patel,4.0,3,29,7.25
+386,2022,Delhi Capitals,Anrich Nortje,4.0,4,38,9.5
+386,2022,Chennai Super Kings,Deepak Chahar,4.0,3,33,8.25
+386,2022,Chennai Super Kings,Ravindra Jadeja,3.0,4,21,7.0
+386,2022,Chennai Super Kings,Dwayne Bravo,4.0,3,45,11.25
+387,2022,Mumbai Indians,Jasprit Bumrah,4.0,6,27,6.75
+387,2022,Mumbai Indians,Trent Boult,4.0,7,35,8.75
+387,2022,Mumbai Indians,Krunal Pandya,4.0,2,34,8.5
+387,2022,Punjab Kings,Mohammed Shami,4.0,4,33,8.25
+387,2022,Punjab Kings,Arshdeep Singh,4.0,3,31,7.75
+387,2022,Punjab Kings,Rahul Chahar,3.0,4,18,6.0
+388,2022,Mumbai Indians,Jasprit Bumrah,4.0,4,29,7.25
+388,2022,Mumbai Indians,Trent Boult,4.0,5,27,6.75
+388,2022,Mumbai Indians,Krunal Pandya,4.0,2,38,9.5
+388,2022,Kolkata Knight Riders,Sunil Narine,3.0,3,20,6.67
+388,2022,Kolkata Knight Riders,Pat Cummins,4.0,3,31,7.75
+388,2022,Kolkata Knight Riders,Varun Chakravarthy,2.0,3,7,3.5
+389,2022,Punjab Kings,Mohammed Shami,4.0,4,30,7.5
+389,2022,Punjab Kings,Arshdeep Singh,2.0,0,17,8.5
+389,2022,Punjab Kings,Rahul Chahar,3.0,3,20,6.67
+389,2022,Royal Challengers Bangalore,Mohammed Siraj,4.0,4,35,8.75
+389,2022,Royal Challengers Bangalore,Yuzvendra Chahal,3.0,3,22,7.33
+389,2022,Royal Challengers Bangalore,Harshal Patel,3.0,2,28,9.33
+390,2022,Punjab Kings,Mohammed Shami,4.0,4,38,9.5
+390,2022,Punjab Kings,Arshdeep Singh,4.0,3,37,9.25
+390,2022,Punjab Kings,Rahul Chahar,4.0,4,28,7.0
+390,2022,Kolkata Knight Riders,Sunil Narine,4.0,3,29,7.25
+390,2022,Kolkata Knight Riders,Pat Cummins,4.0,5,36,9.0
+390,2022,Kolkata Knight Riders,Varun Chakravarthy,4.0,5,30,7.5
+391,2022,Royal Challengers Bangalore,Mohammed Siraj,4.0,4,35,8.75
+391,2022,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,4,35,8.75
+391,2022,Royal Challengers Bangalore,Harshal Patel,4.0,4,36,9.0
+391,2022,Delhi Capitals,Kagiso Rabada,4.0,3,31,7.75
+391,2022,Delhi Capitals,Axar Patel,3.0,3,26,8.67
+391,2022,Delhi Capitals,Anrich Nortje,4.0,4,38,9.5
+392,2022,Chennai Super Kings,Deepak Chahar,4.0,2,36,9.0
+392,2022,Chennai Super Kings,Ravindra Jadeja,2.0,2,15,7.5
+392,2022,Chennai Super Kings,Dwayne Bravo,4.0,3,35,8.75
+392,2022,Punjab Kings,Mohammed Shami,4.0,3,33,8.25
+392,2022,Punjab Kings,Arshdeep Singh,2.0,3,15,7.5
+392,2022,Punjab Kings,Rahul Chahar,4.0,4,28,7.0
+393,2022,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,3,28,7.0
+393,2022,Sunrisers Hyderabad,T Natarajan,4.0,4,30,7.5
+393,2022,Sunrisers Hyderabad,Rashid Khan,4.0,3,26,6.5
+393,2022,Royal Challengers Bangalore,Mohammed Siraj,2.0,0,18,9.0
+393,2022,Royal Challengers Bangalore,Yuzvendra Chahal,3.0,4,15,5.0
+393,2022,Royal Challengers Bangalore,Harshal Patel,2.0,2,14,7.0
+394,2022,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,4,35,8.75
+394,2022,Sunrisers Hyderabad,T Natarajan,4.0,3,36,9.0
+394,2022,Sunrisers Hyderabad,Rashid Khan,4.0,5,19,4.75
+394,2022,Kolkata Knight Riders,Sunil Narine,2.0,2,14,7.0
+394,2022,Kolkata Knight Riders,Pat Cummins,4.0,3,27,6.75
+394,2022,Kolkata Knight Riders,Varun Chakravarthy,2.0,2,13,6.5
+395,2022,Chennai Super Kings,Deepak Chahar,3.0,2,22,7.33
+395,2022,Chennai Super Kings,Ravindra Jadeja,4.0,3,33,8.25
+395,2022,Chennai Super Kings,Dwayne Bravo,4.0,3,34,8.5
+395,2022,Delhi Capitals,Kagiso Rabada,4.0,5,33,8.25
+395,2022,Delhi Capitals,Axar Patel,3.0,4,20,6.67
+395,2022,Delhi Capitals,Anrich Nortje,2.0,1,23,11.5
+396,2022,Rajasthan Royals,Trent Boult,4.0,4,33,8.25
+396,2022,Rajasthan Royals,Yuzvendra Chahal,3.0,3,23,7.67
+396,2022,Rajasthan Royals,Prasidh Krishna,2.0,2,22,11.0
+396,2022,Royal Challengers Bangalore,Mohammed Siraj,4.0,4,26,6.5
+396,2022,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,5,31,7.75
+396,2022,Royal Challengers Bangalore,Harshal Patel,4.0,6,46,11.5
+397,2023,Kolkata Knight Riders,Sunil Narine,2.0,1,8,4.0
+397,2023,Kolkata Knight Riders,Pat Cummins,3.0,4,32,10.67
+397,2023,Kolkata Knight Riders,Varun Chakravarthy,4.0,5,25,6.25
+397,2023,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,5,25,6.25
+397,2023,Sunrisers Hyderabad,T Natarajan,4.0,3,39,9.75
+397,2023,Sunrisers Hyderabad,Rashid Khan,3.0,2,15,5.0
+398,2023,Chennai Super Kings,Deepak Chahar,4.0,3,32,8.0
+398,2023,Chennai Super Kings,Ravindra Jadeja,2.0,0,10,5.0
+398,2023,Chennai Super Kings,Dwayne Bravo,3.0,3,28,9.33
+398,2023,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,3,36,9.0
+398,2023,Sunrisers Hyderabad,T Natarajan,4.0,3,38,9.5
+398,2023,Sunrisers Hyderabad,Rashid Khan,4.0,4,24,6.0
+399,2023,Kolkata Knight Riders,Sunil Narine,4.0,2,28,7.0
+399,2023,Kolkata Knight Riders,Pat Cummins,4.0,2,31,7.75
+399,2023,Kolkata Knight Riders,Varun Chakravarthy,4.0,4,25,6.25
+399,2023,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,3,28,7.0
+399,2023,Sunrisers Hyderabad,T Natarajan,4.0,3,37,9.25
+399,2023,Sunrisers Hyderabad,Rashid Khan,4.0,5,28,7.0
+400,2023,Mumbai Indians,Jasprit Bumrah,4.0,4,30,7.5
+400,2023,Mumbai Indians,Trent Boult,4.0,4,30,7.5
+400,2023,Mumbai Indians,Krunal Pandya,3.0,2,31,10.33
+400,2023,Chennai Super Kings,Deepak Chahar,4.0,5,35,8.75
+400,2023,Chennai Super Kings,Ravindra Jadeja,4.0,4,35,8.75
+400,2023,Chennai Super Kings,Dwayne Bravo,4.0,5,30,7.5
+401,2023,Mumbai Indians,Jasprit Bumrah,4.0,5,33,8.25
+401,2023,Mumbai Indians,Trent Boult,4.0,4,32,8.0
+401,2023,Mumbai Indians,Krunal Pandya,3.0,2,25,8.33
+401,2023,Rajasthan Royals,Trent Boult,4.0,6,40,10.0
+401,2023,Rajasthan Royals,Yuzvendra Chahal,3.0,2,31,10.33
+401,2023,Rajasthan Royals,Prasidh Krishna,4.0,3,32,8.0
+402,2023,Mumbai Indians,Jasprit Bumrah,4.0,5,26,6.5
+402,2023,Mumbai Indians,Trent Boult,2.0,2,15,7.5
+402,2023,Mumbai Indians,Krunal Pandya,2.0,2,23,11.5
+402,2023,Punjab Kings,Mohammed Shami,3.0,3,26,8.67
+402,2023,Punjab Kings,Arshdeep Singh,2.0,2,13,6.5
+402,2023,Punjab Kings,Rahul Chahar,4.0,3,28,7.0
+403,2023,Kolkata Knight Riders,Sunil Narine,3.0,1,13,4.33
+403,2023,Kolkata Knight Riders,Pat Cummins,2.0,1,14,7.0
+403,2023,Kolkata Knight Riders,Varun Chakravarthy,3.0,4,20,6.67
+403,2023,Chennai Super Kings,Deepak Chahar,4.0,3,29,7.25
+403,2023,Chennai Super Kings,Ravindra Jadeja,4.0,5,28,7.0
+403,2023,Chennai Super Kings,Dwayne Bravo,4.0,4,36,9.0
+404,2023,Rajasthan Royals,Trent Boult,4.0,4,36,9.0
+404,2023,Rajasthan Royals,Yuzvendra Chahal,4.0,7,32,8.0
+404,2023,Rajasthan Royals,Prasidh Krishna,4.0,3,36,9.0
+404,2023,Royal Challengers Bangalore,Mohammed Siraj,4.0,3,29,7.25
+404,2023,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,4,26,6.5
+404,2023,Royal Challengers Bangalore,Harshal Patel,3.0,5,32,10.67
+405,2023,Royal Challengers Bangalore,Mohammed Siraj,2.0,0,19,9.5
+405,2023,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,6,24,6.0
+405,2023,Royal Challengers Bangalore,Harshal Patel,2.0,3,20,10.0
+405,2023,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,3,31,7.75
+405,2023,Sunrisers Hyderabad,T Natarajan,3.0,2,27,9.0
+405,2023,Sunrisers Hyderabad,Rashid Khan,4.0,6,26,6.5
+406,2023,Sunrisers Hyderabad,Bhuvneshwar Kumar,3.0,3,15,5.0
+406,2023,Sunrisers Hyderabad,T Natarajan,3.0,3,23,7.67
+406,2023,Sunrisers Hyderabad,Rashid Khan,4.0,5,29,7.25
+406,2023,Punjab Kings,Mohammed Shami,3.0,3,29,9.67
+406,2023,Punjab Kings,Arshdeep Singh,4.0,5,31,7.75
+406,2023,Punjab Kings,Rahul Chahar,4.0,4,35,8.75
+407,2023,Punjab Kings,Mohammed Shami,2.0,0,20,10.0
+407,2023,Punjab Kings,Arshdeep Singh,4.0,5,32,8.0
+407,2023,Punjab Kings,Rahul Chahar,3.0,2,25,8.33
+407,2023,Royal Challengers Bangalore,Mohammed Siraj,4.0,4,24,6.0
+407,2023,Royal Challengers Bangalore,Yuzvendra Chahal,2.0,2,17,8.5
+407,2023,Royal Challengers Bangalore,Harshal Patel,3.0,4,28,9.33
+408,2023,Delhi Capitals,Kagiso Rabada,4.0,6,28,7.0
+408,2023,Delhi Capitals,Axar Patel,2.0,0,12,6.0
+408,2023,Delhi Capitals,Anrich Nortje,3.0,3,30,10.0
+408,2023,Punjab Kings,Mohammed Shami,3.0,1,26,8.67
+408,2023,Punjab Kings,Arshdeep Singh,4.0,4,38,9.5
+408,2023,Punjab Kings,Rahul Chahar,3.0,2,25,8.33
+409,2023,Kolkata Knight Riders,Sunil Narine,2.0,2,12,6.0
+409,2023,Kolkata Knight Riders,Pat Cummins,3.0,3,28,9.33
+409,2023,Kolkata Knight Riders,Varun Chakravarthy,3.0,3,20,6.67
+409,2023,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,5,35,8.75
+409,2023,Sunrisers Hyderabad,T Natarajan,3.0,3,29,9.67
+409,2023,Sunrisers Hyderabad,Rashid Khan,2.0,1,10,5.0
+410,2023,Royal Challengers Bangalore,Mohammed Siraj,4.0,5,35,8.75
+410,2023,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,5,36,9.0
+410,2023,Royal Challengers Bangalore,Harshal Patel,3.0,3,20,6.67
+410,2023,Chennai Super Kings,Deepak Chahar,4.0,4,30,7.5
+410,2023,Chennai Super Kings,Ravindra Jadeja,3.0,2,25,8.33
+410,2023,Chennai Super Kings,Dwayne Bravo,4.0,2,40,10.0
+411,2023,Chennai Super Kings,Deepak Chahar,4.0,3,30,7.5
+411,2023,Chennai Super Kings,Ravindra Jadeja,2.0,2,21,10.5
+411,2023,Chennai Super Kings,Dwayne Bravo,4.0,3,31,7.75
+411,2023,Delhi Capitals,Kagiso Rabada,2.0,0,20,10.0
+411,2023,Delhi Capitals,Axar Patel,2.0,1,7,3.5
+411,2023,Delhi Capitals,Anrich Nortje,2.0,2,13,6.5
+412,2023,Delhi Capitals,Kagiso Rabada,4.0,5,36,9.0
+412,2023,Delhi Capitals,Axar Patel,4.0,4,26,6.5
+412,2023,Delhi Capitals,Anrich Nortje,3.0,3,25,8.33
+412,2023,Rajasthan Royals,Trent Boult,4.0,5,38,9.5
+412,2023,Rajasthan Royals,Yuzvendra Chahal,4.0,4,27,6.75
+412,2023,Rajasthan Royals,Prasidh Krishna,4.0,3,32,8.0
+413,2023,Royal Challengers Bangalore,Mohammed Siraj,3.0,4,27,9.0
+413,2023,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,4,34,8.5
+413,2023,Royal Challengers Bangalore,Harshal Patel,4.0,5,37,9.25
+413,2023,Chennai Super Kings,Deepak Chahar,4.0,3,32,8.0
+413,2023,Chennai Super Kings,Ravindra Jadeja,3.0,2,15,5.0
+413,2023,Chennai Super Kings,Dwayne Bravo,4.0,5,34,8.5
+414,2023,Sunrisers Hyderabad,Bhuvneshwar Kumar,3.0,4,25,8.33
+414,2023,Sunrisers Hyderabad,T Natarajan,4.0,4,30,7.5
+414,2023,Sunrisers Hyderabad,Rashid Khan,4.0,4,30,7.5
+414,2023,Delhi Capitals,Kagiso Rabada,2.0,5,20,10.0
+414,2023,Delhi Capitals,Axar Patel,2.0,3,14,7.0
+414,2023,Delhi Capitals,Anrich Nortje,3.0,3,30,10.0
+415,2023,Punjab Kings,Mohammed Shami,4.0,4,29,7.25
+415,2023,Punjab Kings,Arshdeep Singh,4.0,3,30,7.5
+415,2023,Punjab Kings,Rahul Chahar,3.0,2,12,4.0
+415,2023,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,5,35,8.75
+415,2023,Sunrisers Hyderabad,T Natarajan,4.0,3,35,8.75
+415,2023,Sunrisers Hyderabad,Rashid Khan,2.0,2,13,6.5
+416,2023,Mumbai Indians,Jasprit Bumrah,2.0,3,15,7.5
+416,2023,Mumbai Indians,Trent Boult,4.0,4,35,8.75
+416,2023,Mumbai Indians,Krunal Pandya,3.0,2,29,9.67
+416,2023,Delhi Capitals,Kagiso Rabada,4.0,4,32,8.0
+416,2023,Delhi Capitals,Axar Patel,4.0,3,31,7.75
+416,2023,Delhi Capitals,Anrich Nortje,4.0,2,35,8.75
+417,2023,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,3,28,7.0
+417,2023,Sunrisers Hyderabad,T Natarajan,4.0,4,26,6.5
+417,2023,Sunrisers Hyderabad,Rashid Khan,3.0,2,17,5.67
+417,2023,Kolkata Knight Riders,Sunil Narine,3.0,3,18,6.0
+417,2023,Kolkata Knight Riders,Pat Cummins,2.0,1,21,10.5
+417,2023,Kolkata Knight Riders,Varun Chakravarthy,3.0,2,20,6.67
+418,2023,Royal Challengers Bangalore,Mohammed Siraj,4.0,5,27,6.75
+418,2023,Royal Challengers Bangalore,Yuzvendra Chahal,2.0,1,11,5.5
+418,2023,Royal Challengers Bangalore,Harshal Patel,2.0,4,22,11.0
+418,2023,Rajasthan Royals,Trent Boult,4.0,4,37,9.25
+418,2023,Rajasthan Royals,Yuzvendra Chahal,4.0,5,30,7.5
+418,2023,Rajasthan Royals,Prasidh Krishna,4.0,2,33,8.25
+419,2023,Kolkata Knight Riders,Sunil Narine,4.0,3,24,6.0
+419,2023,Kolkata Knight Riders,Pat Cummins,4.0,3,39,9.75
+419,2023,Kolkata Knight Riders,Varun Chakravarthy,4.0,4,26,6.5
+419,2023,Delhi Capitals,Kagiso Rabada,4.0,4,32,8.0
+419,2023,Delhi Capitals,Axar Patel,3.0,3,19,6.33
+419,2023,Delhi Capitals,Anrich Nortje,4.0,5,35,8.75
+420,2023,Kolkata Knight Riders,Sunil Narine,4.0,4,28,7.0
+420,2023,Kolkata Knight Riders,Pat Cummins,4.0,3,32,8.0
+420,2023,Kolkata Knight Riders,Varun Chakravarthy,4.0,4,30,7.5
+420,2023,Mumbai Indians,Jasprit Bumrah,2.0,3,18,9.0
+420,2023,Mumbai Indians,Trent Boult,4.0,4,35,8.75
+420,2023,Mumbai Indians,Krunal Pandya,4.0,3,38,9.5
+421,2023,Royal Challengers Bangalore,Mohammed Siraj,3.0,3,22,7.33
+421,2023,Royal Challengers Bangalore,Yuzvendra Chahal,2.0,2,20,10.0
+421,2023,Royal Challengers Bangalore,Harshal Patel,3.0,5,21,7.0
+421,2023,Chennai Super Kings,Deepak Chahar,3.0,2,23,7.67
+421,2023,Chennai Super Kings,Ravindra Jadeja,4.0,4,26,6.5
+421,2023,Chennai Super Kings,Dwayne Bravo,3.0,3,29,9.67
+422,2023,Sunrisers Hyderabad,Bhuvneshwar Kumar,3.0,2,23,7.67
+422,2023,Sunrisers Hyderabad,T Natarajan,2.0,0,19,9.5
+422,2023,Sunrisers Hyderabad,Rashid Khan,3.0,4,20,6.67
+422,2023,Chennai Super Kings,Deepak Chahar,4.0,4,30,7.5
+422,2023,Chennai Super Kings,Ravindra Jadeja,3.0,1,26,8.67
+422,2023,Chennai Super Kings,Dwayne Bravo,4.0,6,41,10.25
+423,2023,Royal Challengers Bangalore,Mohammed Siraj,4.0,5,27,6.75
+423,2023,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,5,28,7.0
+423,2023,Royal Challengers Bangalore,Harshal Patel,4.0,5,27,6.75
+423,2023,Punjab Kings,Mohammed Shami,3.0,3,24,8.0
+423,2023,Punjab Kings,Arshdeep Singh,3.0,4,23,7.67
+423,2023,Punjab Kings,Rahul Chahar,2.0,1,13,6.5
+424,2023,Rajasthan Royals,Trent Boult,4.0,4,29,7.25
+424,2023,Rajasthan Royals,Yuzvendra Chahal,3.0,4,27,9.0
+424,2023,Rajasthan Royals,Prasidh Krishna,3.0,1,29,9.67
+424,2023,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,3,31,7.75
+424,2023,Sunrisers Hyderabad,T Natarajan,4.0,2,30,7.5
+424,2023,Sunrisers Hyderabad,Rashid Khan,4.0,4,31,7.75
+425,2023,Kolkata Knight Riders,Sunil Narine,4.0,3,20,5.0
+425,2023,Kolkata Knight Riders,Pat Cummins,3.0,2,26,8.67
+425,2023,Kolkata Knight Riders,Varun Chakravarthy,3.0,4,18,6.0
+425,2023,Rajasthan Royals,Trent Boult,4.0,5,27,6.75
+425,2023,Rajasthan Royals,Yuzvendra Chahal,4.0,5,28,7.0
+425,2023,Rajasthan Royals,Prasidh Krishna,4.0,3,29,7.25
+426,2023,Sunrisers Hyderabad,Bhuvneshwar Kumar,3.0,2,19,6.33
+426,2023,Sunrisers Hyderabad,T Natarajan,4.0,2,35,8.75
+426,2023,Sunrisers Hyderabad,Rashid Khan,4.0,6,20,5.0
+426,2023,Punjab Kings,Mohammed Shami,4.0,4,30,7.5
+426,2023,Punjab Kings,Arshdeep Singh,3.0,3,27,9.0
+426,2023,Punjab Kings,Rahul Chahar,4.0,3,32,8.0
+427,2023,Royal Challengers Bangalore,Mohammed Siraj,4.0,3,32,8.0
+427,2023,Royal Challengers Bangalore,Yuzvendra Chahal,2.0,2,20,10.0
+427,2023,Royal Challengers Bangalore,Harshal Patel,4.0,5,36,9.0
+427,2023,Mumbai Indians,Jasprit Bumrah,3.0,3,22,7.33
+427,2023,Mumbai Indians,Trent Boult,4.0,3,26,6.5
+427,2023,Mumbai Indians,Krunal Pandya,3.0,1,29,9.67
+428,2023,Kolkata Knight Riders,Sunil Narine,4.0,4,32,8.0
+428,2023,Kolkata Knight Riders,Pat Cummins,2.0,2,15,7.5
+428,2023,Kolkata Knight Riders,Varun Chakravarthy,4.0,4,26,6.5
+428,2023,Mumbai Indians,Jasprit Bumrah,4.0,2,33,8.25
+428,2023,Mumbai Indians,Trent Boult,4.0,3,28,7.0
+428,2023,Mumbai Indians,Krunal Pandya,4.0,2,31,7.75
+429,2023,Delhi Capitals,Kagiso Rabada,3.0,4,25,8.33
+429,2023,Delhi Capitals,Axar Patel,4.0,4,28,7.0
+429,2023,Delhi Capitals,Anrich Nortje,2.0,1,10,5.0
+429,2023,Rajasthan Royals,Trent Boult,3.0,3,31,10.33
+429,2023,Rajasthan Royals,Yuzvendra Chahal,4.0,5,29,7.25
+429,2023,Rajasthan Royals,Prasidh Krishna,4.0,3,28,7.0
+430,2023,Royal Challengers Bangalore,Mohammed Siraj,3.0,2,18,6.0
+430,2023,Royal Challengers Bangalore,Yuzvendra Chahal,3.0,5,23,7.67
+430,2023,Royal Challengers Bangalore,Harshal Patel,2.0,3,19,9.5
+430,2023,Kolkata Knight Riders,Sunil Narine,4.0,5,24,6.0
+430,2023,Kolkata Knight Riders,Pat Cummins,4.0,3,39,9.75
+430,2023,Kolkata Knight Riders,Varun Chakravarthy,4.0,4,30,7.5
+431,2023,Sunrisers Hyderabad,Bhuvneshwar Kumar,4.0,2,29,7.25
+431,2023,Sunrisers Hyderabad,T Natarajan,4.0,4,39,9.75
+431,2023,Sunrisers Hyderabad,Rashid Khan,4.0,5,28,7.0
+431,2023,Chennai Super Kings,Deepak Chahar,4.0,3,27,6.75
+431,2023,Chennai Super Kings,Ravindra Jadeja,2.0,1,10,5.0
+431,2023,Chennai Super Kings,Dwayne Bravo,4.0,4,33,8.25
+432,2023,Chennai Super Kings,Deepak Chahar,4.0,4,26,6.5
+432,2023,Chennai Super Kings,Ravindra Jadeja,4.0,3,29,7.25
+432,2023,Chennai Super Kings,Dwayne Bravo,4.0,4,41,10.25
+432,2023,Mumbai Indians,Jasprit Bumrah,4.0,5,25,6.25
+432,2023,Mumbai Indians,Trent Boult,4.0,5,31,7.75
+432,2023,Mumbai Indians,Krunal Pandya,4.0,2,41,10.25
+433,2023,Chennai Super Kings,Deepak Chahar,4.0,4,32,8.0
+433,2023,Chennai Super Kings,Ravindra Jadeja,2.0,1,10,5.0
+433,2023,Chennai Super Kings,Dwayne Bravo,4.0,3,35,8.75
+433,2023,Royal Challengers Bangalore,Mohammed Siraj,4.0,6,29,7.25
+433,2023,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,5,21,5.25
+433,2023,Royal Challengers Bangalore,Harshal Patel,3.0,4,21,7.0
+434,2023,Chennai Super Kings,Deepak Chahar,3.0,1,26,8.67
+434,2023,Chennai Super Kings,Ravindra Jadeja,4.0,5,30,7.5
+434,2023,Chennai Super Kings,Dwayne Bravo,3.0,3,27,9.0
+434,2023,Rajasthan Royals,Trent Boult,4.0,4,34,8.5
+434,2023,Rajasthan Royals,Yuzvendra Chahal,3.0,3,19,6.33
+434,2023,Rajasthan Royals,Prasidh Krishna,2.0,3,23,11.5
+435,2023,Chennai Super Kings,Deepak Chahar,2.0,2,13,6.5
+435,2023,Chennai Super Kings,Ravindra Jadeja,2.0,2,8,4.0
+435,2023,Chennai Super Kings,Dwayne Bravo,4.0,5,35,8.75
+435,2023,Delhi Capitals,Kagiso Rabada,4.0,5,26,6.5
+435,2023,Delhi Capitals,Axar Patel,4.0,4,24,6.0
+435,2023,Delhi Capitals,Anrich Nortje,4.0,4,39,9.75
+436,2023,Sunrisers Hyderabad,Bhuvneshwar Kumar,3.0,4,29,9.67
+436,2023,Sunrisers Hyderabad,T Natarajan,4.0,4,35,8.75
+436,2023,Sunrisers Hyderabad,Rashid Khan,4.0,6,14,3.5
+436,2023,Rajasthan Royals,Trent Boult,4.0,5,33,8.25
+436,2023,Rajasthan Royals,Yuzvendra Chahal,4.0,5,29,7.25
+436,2023,Rajasthan Royals,Prasidh Krishna,4.0,3,36,9.0
+437,2023,Chennai Super Kings,Deepak Chahar,4.0,4,20,5.0
+437,2023,Chennai Super Kings,Ravindra Jadeja,2.0,0,20,10.0
+437,2023,Chennai Super Kings,Dwayne Bravo,3.0,2,36,12.0
+437,2023,Punjab Kings,Mohammed Shami,4.0,5,41,10.25
+437,2023,Punjab Kings,Arshdeep Singh,4.0,4,37,9.25
+437,2023,Punjab Kings,Rahul Chahar,4.0,4,31,7.75
+438,2023,Kolkata Knight Riders,Sunil Narine,4.0,4,35,8.75
+438,2023,Kolkata Knight Riders,Pat Cummins,4.0,3,29,7.25
+438,2023,Kolkata Knight Riders,Varun Chakravarthy,2.0,3,15,7.5
+438,2023,Mumbai Indians,Jasprit Bumrah,3.0,3,12,4.0
+438,2023,Mumbai Indians,Trent Boult,2.0,1,10,5.0
+438,2023,Mumbai Indians,Krunal Pandya,3.0,2,25,8.33
+439,2023,Kolkata Knight Riders,Sunil Narine,2.0,3,17,8.5
+439,2023,Kolkata Knight Riders,Pat Cummins,4.0,3,35,8.75
+439,2023,Kolkata Knight Riders,Varun Chakravarthy,3.0,3,21,7.0
+439,2023,Delhi Capitals,Kagiso Rabada,4.0,3,30,7.5
+439,2023,Delhi Capitals,Axar Patel,2.0,1,16,8.0
+439,2023,Delhi Capitals,Anrich Nortje,4.0,4,28,7.0
+440,2023,Royal Challengers Bangalore,Mohammed Siraj,4.0,5,29,7.25
+440,2023,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,5,31,7.75
+440,2023,Royal Challengers Bangalore,Harshal Patel,2.0,2,20,10.0
+440,2023,Sunrisers Hyderabad,Bhuvneshwar Kumar,2.0,2,15,7.5
+440,2023,Sunrisers Hyderabad,T Natarajan,4.0,3,39,9.75
+440,2023,Sunrisers Hyderabad,Rashid Khan,4.0,4,17,4.25
+441,2023,Royal Challengers Bangalore,Mohammed Siraj,4.0,4,34,8.5
+441,2023,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,5,22,5.5
+441,2023,Royal Challengers Bangalore,Harshal Patel,2.0,2,16,8.0
+441,2023,Rajasthan Royals,Trent Boult,3.0,2,19,6.33
+441,2023,Rajasthan Royals,Yuzvendra Chahal,2.0,2,15,7.5
+441,2023,Rajasthan Royals,Prasidh Krishna,2.0,2,11,5.5
+442,2023,Kolkata Knight Riders,Sunil Narine,3.0,4,14,4.67
+442,2023,Kolkata Knight Riders,Pat Cummins,2.0,1,9,4.5
+442,2023,Kolkata Knight Riders,Varun Chakravarthy,4.0,4,19,4.75
+442,2023,Royal Challengers Bangalore,Mohammed Siraj,4.0,5,34,8.5
+442,2023,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,4,33,8.25
+442,2023,Royal Challengers Bangalore,Harshal Patel,4.0,5,40,10.0
+443,2023,Sunrisers Hyderabad,Bhuvneshwar Kumar,3.0,2,29,9.67
+443,2023,Sunrisers Hyderabad,T Natarajan,4.0,2,32,8.0
+443,2023,Sunrisers Hyderabad,Rashid Khan,4.0,3,22,5.5
+443,2023,Punjab Kings,Mohammed Shami,4.0,5,36,9.0
+443,2023,Punjab Kings,Arshdeep Singh,4.0,2,31,7.75
+443,2023,Punjab Kings,Rahul Chahar,2.0,1,14,7.0
+444,2023,Royal Challengers Bangalore,Mohammed Siraj,2.0,2,16,8.0
+444,2023,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,5,29,7.25
+444,2023,Royal Challengers Bangalore,Harshal Patel,3.0,3,20,6.67
+444,2023,Rajasthan Royals,Trent Boult,4.0,5,43,10.75
+444,2023,Rajasthan Royals,Yuzvendra Chahal,3.0,3,21,7.0
+444,2023,Rajasthan Royals,Prasidh Krishna,3.0,1,18,6.0
+445,2023,Sunrisers Hyderabad,Bhuvneshwar Kumar,3.0,2,20,6.67
+445,2023,Sunrisers Hyderabad,T Natarajan,4.0,4,37,9.25
+445,2023,Sunrisers Hyderabad,Rashid Khan,4.0,4,25,6.25
+445,2023,Punjab Kings,Mohammed Shami,4.0,5,32,8.0
+445,2023,Punjab Kings,Arshdeep Singh,2.0,1,12,6.0
+445,2023,Punjab Kings,Rahul Chahar,2.0,1,17,8.5
+446,2023,Chennai Super Kings,Deepak Chahar,4.0,4,30,7.5
+446,2023,Chennai Super Kings,Ravindra Jadeja,4.0,3,35,8.75
+446,2023,Chennai Super Kings,Dwayne Bravo,4.0,4,38,9.5
+446,2023,Kolkata Knight Riders,Sunil Narine,4.0,4,23,5.75
+446,2023,Kolkata Knight Riders,Pat Cummins,3.0,3,25,8.33
+446,2023,Kolkata Knight Riders,Varun Chakravarthy,4.0,4,23,5.75
+447,2023,Delhi Capitals,Kagiso Rabada,2.0,3,10,5.0
+447,2023,Delhi Capitals,Axar Patel,4.0,4,28,7.0
+447,2023,Delhi Capitals,Anrich Nortje,3.0,4,27,9.0
+447,2023,Chennai Super Kings,Deepak Chahar,4.0,4,33,8.25
+447,2023,Chennai Super Kings,Ravindra Jadeja,4.0,3,26,6.5
+447,2023,Chennai Super Kings,Dwayne Bravo,4.0,3,39,9.75
+448,2023,Rajasthan Royals,Trent Boult,4.0,4,34,8.5
+448,2023,Rajasthan Royals,Yuzvendra Chahal,4.0,6,27,6.75
+448,2023,Rajasthan Royals,Prasidh Krishna,4.0,4,26,6.5
+448,2023,Sunrisers Hyderabad,Bhuvneshwar Kumar,2.0,2,8,4.0
+448,2023,Sunrisers Hyderabad,T Natarajan,2.0,3,16,8.0
+448,2023,Sunrisers Hyderabad,Rashid Khan,4.0,4,33,8.25
+449,2023,Kolkata Knight Riders,Sunil Narine,2.0,2,16,8.0
+449,2023,Kolkata Knight Riders,Pat Cummins,4.0,3,35,8.75
+449,2023,Kolkata Knight Riders,Varun Chakravarthy,4.0,3,23,5.75
+449,2023,Royal Challengers Bangalore,Mohammed Siraj,3.0,2,18,6.0
+449,2023,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,6,32,8.0
+449,2023,Royal Challengers Bangalore,Harshal Patel,4.0,5,44,11.0
+450,2023,Kolkata Knight Riders,Sunil Narine,3.0,3,16,5.33
+450,2023,Kolkata Knight Riders,Pat Cummins,3.0,2,24,8.0
+450,2023,Kolkata Knight Riders,Varun Chakravarthy,2.0,3,14,7.0
+450,2023,Mumbai Indians,Jasprit Bumrah,2.0,2,16,8.0
+450,2023,Mumbai Indians,Trent Boult,4.0,3,30,7.5
+450,2023,Mumbai Indians,Krunal Pandya,3.0,2,24,8.0
+451,2023,Delhi Capitals,Kagiso Rabada,4.0,4,31,7.75
+451,2023,Delhi Capitals,Axar Patel,4.0,3,29,7.25
+451,2023,Delhi Capitals,Anrich Nortje,4.0,3,28,7.0
+451,2023,Royal Challengers Bangalore,Mohammed Siraj,4.0,3,31,7.75
+451,2023,Royal Challengers Bangalore,Yuzvendra Chahal,2.0,2,20,10.0
+451,2023,Royal Challengers Bangalore,Harshal Patel,4.0,5,39,9.75
+452,2023,Delhi Capitals,Kagiso Rabada,4.0,6,24,6.0
+452,2023,Delhi Capitals,Axar Patel,4.0,3,39,9.75
+452,2023,Delhi Capitals,Anrich Nortje,4.0,4,30,7.5
+452,2023,Kolkata Knight Riders,Sunil Narine,4.0,5,31,7.75
+452,2023,Kolkata Knight Riders,Pat Cummins,3.0,2,25,8.33
+452,2023,Kolkata Knight Riders,Varun Chakravarthy,2.0,2,17,8.5
+453,2023,Kolkata Knight Riders,Sunil Narine,4.0,3,29,7.25
+453,2023,Kolkata Knight Riders,Pat Cummins,2.0,2,19,9.5
+453,2023,Kolkata Knight Riders,Varun Chakravarthy,4.0,4,28,7.0
+453,2023,Mumbai Indians,Jasprit Bumrah,4.0,5,30,7.5
+453,2023,Mumbai Indians,Trent Boult,4.0,5,35,8.75
+453,2023,Mumbai Indians,Krunal Pandya,2.0,2,15,7.5
+454,2023,Delhi Capitals,Kagiso Rabada,4.0,4,34,8.5
+454,2023,Delhi Capitals,Axar Patel,4.0,4,30,7.5
+454,2023,Delhi Capitals,Anrich Nortje,2.0,2,18,9.0
+454,2023,Royal Challengers Bangalore,Mohammed Siraj,4.0,5,27,6.75
+454,2023,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,5,28,7.0
+454,2023,Royal Challengers Bangalore,Harshal Patel,4.0,5,41,10.25
+455,2023,Royal Challengers Bangalore,Mohammed Siraj,4.0,6,34,8.5
+455,2023,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,5,33,8.25
+455,2023,Royal Challengers Bangalore,Harshal Patel,4.0,5,41,10.25
+455,2023,Chennai Super Kings,Deepak Chahar,3.0,2,23,7.67
+455,2023,Chennai Super Kings,Ravindra Jadeja,4.0,4,28,7.0
+455,2023,Chennai Super Kings,Dwayne Bravo,3.0,2,25,8.33
+456,2023,Delhi Capitals,Kagiso Rabada,4.0,4,28,7.0
+456,2023,Delhi Capitals,Axar Patel,4.0,2,36,9.0
+456,2023,Delhi Capitals,Anrich Nortje,2.0,3,20,10.0
+456,2023,Royal Challengers Bangalore,Mohammed Siraj,4.0,4,28,7.0
+456,2023,Royal Challengers Bangalore,Yuzvendra Chahal,4.0,4,24,6.0
+456,2023,Royal Challengers Bangalore,Harshal Patel,2.0,2,15,7.5
